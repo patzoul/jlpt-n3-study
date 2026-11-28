@@ -971,7 +971,9 @@
   "level": 2,
   "characters": "礼",
   "meanings": [
-   "thanks"
+   "thanks",
+   "expression of gratitude",
+   "bow"
   ],
   "primaryMeaning": "thanks",
   "readingsOn": [
@@ -990,17 +992,52 @@
   ],
   "exampleWords": [
    {
-    "characters": "礼",
-    "reading": "れい",
-    "meaning": "expression of gratitude"
-   },
-   {
     "characters": "礼儀",
     "reading": "れいぎ",
     "meaning": "manners"
    }
   ],
   "examples": [
+   {
+    "ja": "彼女は礼儀を知っている人だ。",
+    "reading": "かのじょはれいぎをしっているひとだ。",
+    "en": "She is a person who knows her manners.",
+    "source": "authored",
+    "furigana": [
+     [
+      "彼女",
+      "かのじょ"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "礼儀",
+      "れいぎ"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "知",
+      "し"
+     ],
+     [
+      "っている",
+      null
+     ],
+     [
+      "人",
+      "ひと"
+     ],
+     [
+      "だ。",
+      null
+     ]
+    ]
+   },
    {
     "ja": "彼女の親切な助言に対して彼は礼を述べた。",
     "en": "He thanked her for her kind help.",
@@ -1064,6 +1101,9 @@
      ]
     ]
    }
+  ],
+  "aliases": [
+   "v-礼-れい"
   ]
  },
  {

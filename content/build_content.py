@@ -546,8 +546,9 @@ def merge_homographs(items):
 
 # Single-kanji words taught on the kanji card instead of a card of their own.
 # 市 was a kanji card answered "city" and a word card answered "market": two
-# cards with the same front wanting different answers.
-WORDS_ON_KANJI_CARD = {'市'}
+# cards with the same front wanting different answers. 礼 likewise: a kanji
+# card answered "thanks" and a word card answered "bow".
+WORDS_ON_KANJI_CARD = {'市', '礼'}
 
 
 def take_words_for_kanji_cards(vocab_items):
