@@ -24,9 +24,9 @@ Behaviour worth knowing:
   * A day the script did not run is simply skipped; nothing piles up.
   * Position is kept in <folder>/.journal-state.json inside the vault, so it
     travels with the notes.
-  * The dashboard's "Current Focus -> Grammar" list, between the
-    <!-- focus:grammar:start/end --> markers, shows the grammar points from
-    the last 7 notes.
+  * The dashboard's "Current Focus" lists, between the
+    <!-- focus:<type>:start/end --> markers (kanji, vocabulary, grammar),
+    show what the last 7 notes introduced.
 """
 
 import argparse
@@ -48,8 +48,6 @@ STATE_FILE = '.journal-state.json'
 DASHBOARD = 'JLPT N3 Dashboard.md'
 BLOCK_START = '<!-- journal:start -->'
 BLOCK_END = '<!-- journal:end -->'
-FOCUS_START = '<!-- focus:grammar:start -->'
-FOCUS_END = '<!-- focus:grammar:end -->'
 FOCUS_DAYS = 7
 
 
@@ -252,19 +250,43 @@ def progress_block(state, decks, config, today):
     return '\n'.join(lines)
 
 
-def focus_block(state, decks, config):
-    """The grammar points from the last FOCUS_DAYS notes, newest first."""
-    lines = [FOCUS_START, '']
+def focus_markers(name):
+    return f'<!-- focus:{name}:start -->', f'<!-- focus:{name}:end -->'
+
+
+def focus_block(name, state, decks, config):
+    """What the last FOCUS_DAYS notes introduced of one type, newest first.
+
+    Grammar is one point a day, so each gets its own line. Kanji and words come
+    several a day, so each day is one line, keeping a week to seven lines.
+    """
+    start, end = focus_markers(name)
+    lines = [start, '']
     for day in sorted(state['days'], reverse=True)[:FOCUS_DAYS]:
-        begin, stop = state['days'][day]['grammar']
-        for item in decks['grammar'][begin:stop]:
-            lines.append(
-                f'- **{item["characters"]}** · {"; ".join(item["meanings"])} '
-                f'([[{config["folder"]}/{NOTES_DIR}/{day}|{day}]])'
-            )
+        begin, stop = state['days'][day][name]
+        items = decks[name][begin:stop]
+        if not items:
+            continue
+        link = f'[[{config["folder"]}/{NOTES_DIR}/{day}|{day}]]'
+        if name == 'grammar':
+            for item in items:
+                lines.append(
+                    f'- **{item["characters"]}** · {"; ".join(item["meanings"])} ({link})'
+                )
+        elif name == 'kanji':
+            lines.append(f'- {link}: ' + ' · '.join(
+                f'**{item["characters"]}** {item["primaryMeaning"]}' for item in items
+            ))
+        else:
+            lines.append(f'- {link}: ' + ' · '.join(
+                f'**{item["characters"]}** ({item["reading"]}) {item["primaryMeaning"]}'
+                if item['reading'] != item['characters']
+                else f'**{item["characters"]}** {item["primaryMeaning"]}'
+                for item in items
+            ))
     if len(lines) == 2:
         lines.append('- Nothing yet.')
-    lines += ['', FOCUS_END]
+    lines += ['', end]
     return '\n'.join(lines)
 
 
@@ -337,11 +359,12 @@ def main():
     )
     if update_dashboard(root / DASHBOARD, progress_block(state, decks, config, day)):
         print('dashboard: progress block refreshed')
-    # Current Focus -> Grammar, kept to the last week's points. Only written
-    # where the dashboard has the focus markers.
-    if update_dashboard(root / DASHBOARD, focus_block(state, decks, config),
-                        FOCUS_START, FOCUS_END):
-        print('dashboard: grammar focus refreshed')
+    # Current Focus, kept to the last week. Only written where the dashboard
+    # has that type's focus markers.
+    for name in TYPES:
+        if update_dashboard(root / DASHBOARD, focus_block(name, state, decks, config),
+                            *focus_markers(name)):
+            print(f'dashboard: {name} focus refreshed')
 
 
 if __name__ == '__main__':
