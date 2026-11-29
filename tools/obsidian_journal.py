@@ -24,6 +24,9 @@ Behaviour worth knowing:
   * A day the script did not run is simply skipped; nothing piles up.
   * Position is kept in <folder>/.journal-state.json inside the vault, so it
     travels with the notes.
+  * The dashboard's "Current Focus -> Grammar" list, between the
+    <!-- focus:grammar:start/end --> markers, shows the grammar points from
+    the last 7 notes.
 """
 
 import argparse
@@ -45,6 +48,9 @@ STATE_FILE = '.journal-state.json'
 DASHBOARD = 'JLPT N3 Dashboard.md'
 BLOCK_START = '<!-- journal:start -->'
 BLOCK_END = '<!-- journal:end -->'
+FOCUS_START = '<!-- focus:grammar:start -->'
+FOCUS_END = '<!-- focus:grammar:end -->'
+FOCUS_DAYS = 7
 
 
 # ------------------------------------------------------------------ loading
@@ -246,15 +252,31 @@ def progress_block(state, decks, config, today):
     return '\n'.join(lines)
 
 
-def update_dashboard(path, block):
-    """Refresh the generated block, leaving everything else as written."""
+def focus_block(state, decks, config):
+    """The grammar points from the last FOCUS_DAYS notes, newest first."""
+    lines = [FOCUS_START, '']
+    for day in sorted(state['days'], reverse=True)[:FOCUS_DAYS]:
+        begin, stop = state['days'][day]['grammar']
+        for item in decks['grammar'][begin:stop]:
+            lines.append(
+                f'- **{item["characters"]}** · {"; ".join(item["meanings"])} '
+                f'([[{config["folder"]}/{NOTES_DIR}/{day}|{day}]])'
+            )
+    if len(lines) == 2:
+        lines.append('- Nothing yet.')
+    lines += ['', FOCUS_END]
+    return '\n'.join(lines)
+
+
+def update_dashboard(path, block, start=BLOCK_START, end=BLOCK_END):
+    """Refresh a generated block, leaving everything else as written."""
     if not path.exists():
         return False
     text = path.read_text(encoding='utf-8')
-    begin, stop = text.find(BLOCK_START), text.find(BLOCK_END)
+    begin, stop = text.find(start), text.find(end)
     if begin == -1 or stop == -1:
         return False
-    updated = text[:begin] + block + text[stop + len(BLOCK_END):]
+    updated = text[:begin] + block + text[stop + len(end):]
     if updated != text:
         path.write_text(updated, encoding='utf-8', newline='\n')
     return True
@@ -315,6 +337,11 @@ def main():
     )
     if update_dashboard(root / DASHBOARD, progress_block(state, decks, config, day)):
         print('dashboard: progress block refreshed')
+    # Current Focus -> Grammar, kept to the last week's points. Only written
+    # where the dashboard has the focus markers.
+    if update_dashboard(root / DASHBOARD, focus_block(state, decks, config),
+                        FOCUS_START, FOCUS_END):
+        print('dashboard: grammar focus refreshed')
 
 
 if __name__ == '__main__':
