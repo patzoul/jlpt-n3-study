@@ -10,6 +10,7 @@ import {
 import * as store from './store.js';
 import { toKana } from './kana.js';
 import { renderStats } from './stats.js';
+import { renderExam } from './exam-view.js';
 import * as sync from './sync.js';
 
 const state = {
@@ -406,6 +407,13 @@ function render() {
     case 'reviews': root.innerHTML = reviewsView(); break;
     case 'browse': renderBrowse(root); return;
     case 'stats': renderStats(root, state); return;
+    case 'exam':
+      renderExam(root, {
+        subjects: allSubjects,
+        progress: () => state.progress,
+        afterRender: (scope) => bindSentenceReveal(scope),
+      });
+      return;
     case 'settings': root.innerHTML = settingsView(); bindSettings(); return;
     default: root.innerHTML = dashboardView();
   }

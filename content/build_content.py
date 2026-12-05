@@ -6,6 +6,7 @@ Inputs (content/sources/):
     dump_examples.json  Tatoeba sentences parsed out of jlpt-N3-tiered
     dump_wordmeta.json  frequency tier per word, from the same dump
     grammar_n3.json     hand-authored N3 grammar points
+    grammar_exam.json   hand-written fill-in-the-blank choices for each grammar sentence
 
 Outputs (content/):
     kanji.json  vocabulary.json  grammar.json  manifest.json
@@ -25,6 +26,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import furigana  # noqa: E402  (needs the path set above)
+import exam  # noqa: E402
 
 BASE = Path(__file__).resolve().parent.parent
 SRC = BASE / 'content' / 'sources'
@@ -576,6 +578,10 @@ def fold_words_into_kanji(kanji_items, words):
 
 
 def build_grammar(grammar, max_level):
+    blanks = exam.load_blanks()
+    unknown = [key for key in blanks if key not in {e.get('id') for e in grammar}]
+    if unknown:
+        raise SystemExit(f'grammar_exam.json has ids matching no grammar point: {unknown}')
     items = []
     total = len(grammar) or 1
     per_level = max(1, -(-total // max_level))
@@ -596,7 +602,27 @@ def build_grammar(grammar, max_level):
                 for example in entry.get('examples', [])
             ],
         })
+        add_exam_questions(items[-1], blanks.get(items[-1]['id']))
     return items
+
+
+def add_exam_questions(item, entries):
+    """Put the fill-in-the-blank and ★ questions on each grammar sentence."""
+    examples = item['examples']
+    if entries is None:
+        raise SystemExit(f"grammar_exam.json has no entry for {item['id']}")
+    if len(entries) != len(examples):
+        raise SystemExit(
+            f"grammar_exam.json {item['id']}: {len(entries)} entries for "
+            f"{len(examples)} sentences"
+        )
+    for number, (example, entry) in enumerate(zip(examples, entries)):
+        blank = exam.blank_question(example, entry, f"{item['id']}[{number}]")
+        if blank:
+            example['blank'] = blank
+            order = exam.order_question(example['ja'], blank['answer'])
+            if order:
+                example['order'] = order
 
 
 def main():

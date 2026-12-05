@@ -103,6 +103,23 @@ enforced against per-day counters that reset at local midnight. This is the main
 lever for controlling workload; the review forecast on the Progress page shows
 what a given pace will cost you two weeks out.
 
+## Exam practice
+
+The Exam tab asks questions in the formats of the N3 paper, ten to a round,
+drawn either from what you have studied or from the whole syllabus. It is
+practice only: answers there never move a card's SRS stage.
+
+| Question | On the paper | Where it comes from |
+| --- | --- | --- |
+| Grammar: fill the gap | 文法形式の判断 | Each grammar sentence with its grammar form blanked out, and three wrong forms written for that sentence (`sources/grammar_exam.json`) |
+| Grammar: sentence order ★ | 文の組み立て | Four consecutive pieces of a grammar sentence, shuffled; which one goes in the ★ (third) slot |
+| Vocabulary: kanji reading | 漢字読み | A word underlined in its sentence; the wrong readings are the slips the paper tests — a long vowel, a small っ or a dakuten added or dropped |
+
+The grammar questions show the English translation, because a short sentence
+alone can leave two forms grammatical; the reading questions show it only after
+you answer, since it would not help and the paper gives none. Words with two
+readings are never asked, as both would be right.
+
 ## Progress view
 
 Syllabus coverage by type, 60 days of answer history with accuracy, accuracy
@@ -142,6 +159,11 @@ bump; they are revalidated on every load.
   Hand-written sentences carry their own kana transcription, which is the
   authority: it is fitted over the words, so the readings shown are exactly the
   ones written. Each reading is then split against the word's okurigana.
+- `exam.py` puts the exam questions on each grammar sentence: the fill-in
+  choices from `sources/grammar_exam.json`, and the ★ pieces, cut with janome
+  so that each content word starts a piece and the grammar form is always a
+  piece of its own. The build stops if a gap is missing from its sentence or
+  appears twice, or a wrong choice repeats the answer.
 - `validate.py` checks the result: duplicate ids and duplicate card fronts,
   missing fields, unbalanced brackets, sentences that do not contain the word
   they teach, English words left inside Japanese text, and stray characters
@@ -166,6 +188,7 @@ over a Tatoeba one.
 | [jamsinclair/open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks) | The 2,140-word N3 vocabulary list (N5/N4/N2 lists supply example words only) |
 | `jlpt-N3-tiered/` (local) | Tatoeba example sentences and frequency tiers |
 | `content/sources/grammar_n3.json` | Grammar points, written for this app |
+| `content/sources/grammar_exam.json` | Fill-in-the-blank choices for every grammar sentence, written for this app |
 
 Note that `jlpt-N3-tiered/` is a frequency-tiered JMdict dump, not an N3 deck —
 it tags all 69,000 of its entries `N3`. It is used only as a sentence and
@@ -177,7 +200,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-42 tests, no dependencies beyond Node:
+61 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
@@ -188,6 +211,9 @@ npm test
   round-trip, ciphertext leaks nothing, a wrong passphrase or a tampered blob is
   rejected.
 - `worker.test.mjs` — the sync endpoint's HTTP contract against a KV stub.
+- `exam.test.mjs` — every exam question has four different choices with the
+  answer among them once, ★ pieces rebuild their sentence, and no wrong
+  reading is a real reading of the word or an impossible spelling.
 
 ## Your data
 

@@ -641,3 +641,106 @@ pre {
   .prompt-card { padding: 30px 16px; }
   .item-list li .jp { min-width: auto; }
 }
+
+/* ---------------------------------------------------------------- exam */
+
+.exam-kinds { display: grid; gap: 10px; margin: 16px 0; }
+
+.exam-kind {
+  display: grid;
+  gap: 2px;
+  text-align: left;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.exam-kind.selected { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.exam-kind-name { font-weight: 600; }
+
+.segmented {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.segmented button {
+  padding: 8px 14px;
+  border: none;
+  background: var(--surface-2);
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+}
+
+.segmented button.active { background: var(--accent); color: #0d1220; }
+
+.exam-card { padding: 28px 20px; text-align: left; }
+.exam-sentence { font-size: 22px; margin: 0; }
+.exam-english { margin: 12px 0 0; }
+
+.exam-gap { color: var(--accent); letter-spacing: 0.05em; }
+
+.exam-slot {
+  display: inline-block;
+  min-width: 3em;
+  margin: 0 4px;
+  border-bottom: 2px solid var(--muted);
+  text-align: center;
+  color: var(--accent);
+  line-height: 1.4;
+}
+
+.exam-slot.star { border-bottom-color: var(--accent); }
+.exam-word { text-underline-offset: 6px; text-decoration-thickness: 2px; }
+
+.exam-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0; }
+
+.exam-choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 18px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.exam-choice:not(:disabled):hover { border-color: var(--muted); }
+.exam-choice:disabled { cursor: default; }
+.exam-choice.right { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 18%, var(--surface-2)); }
+.exam-choice.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 18%, var(--surface-2)); }
+
+.exam-number {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  background: var(--line);
+  color: var(--muted);
+}
+
+.exam-sentence mark,
+.exam-missed mark { background: color-mix(in srgb, var(--accent) 35%, transparent); color: inherit; border-radius: 3px; padding: 0 2px; }
+
+.exam-missed { list-style: none; padding: 0; display: grid; gap: 14px; }
+.exam-missed li { border-top: 1px solid var(--line); padding-top: 12px; }
+.exam-missed p { margin: 0; }
+
+@media (max-width: 520px) {
+  .exam-choices { grid-template-columns: 1fr; }
+  .exam-sentence { font-size: 19px; }
+}
