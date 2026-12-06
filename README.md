@@ -114,11 +114,23 @@ practice only: answers there never move a card's SRS stage.
 | Grammar: fill the gap | 文法形式の判断 | Each grammar sentence with its grammar form blanked out, and three wrong forms written for that sentence (`sources/grammar_exam.json`) |
 | Grammar: sentence order ★ | 文の組み立て | Four consecutive pieces of a grammar sentence, shuffled; which one goes in the ★ (third) slot |
 | Vocabulary: kanji reading | 漢字読み | A word underlined in its sentence; the wrong readings are the slips the paper tests — a long vowel, a small っ or a dakuten added or dropped |
+| Vocabulary: kanji spelling | 表記 | The word written in kana; the wrong spellings swap one kanji for another that reads the same there (提出 → 低出, 定出), or for a look-alike (貧しい → 貝しい). Never a real N3 word |
+| Vocabulary: word in context | 文脈規定 | The word blanked out of its sentence; the wrong words are N3 words of the same part of speech that share no English meaning with it |
+| Vocabulary: closest meaning | 言い換え類義 | A word underlined; the answer is a word that means the same, from a hand-checked list of pairs (`sources/vocab_synonyms.json`) |
+| Vocabulary: correct usage | 用法 | The word alone and four sentences: its own, and three written for other words of the same kind with this word put in their place. Nouns, verbs and adjectives only |
 
 The grammar questions show the English translation, because a short sentence
-alone can leave two forms grammatical; the reading questions show it only after
-you answer, since it would not help and the paper gives none. Words with two
-readings are never asked, as both would be right.
+alone can leave two forms grammatical; the vocabulary questions show it only
+after you answer, since it would give the answer away and the paper gives none.
+Words with two readings are never asked to be read, as both would be right.
+
+The machine-made questions have known soft spots. A wrong word in the context
+question can occasionally also fit the sentence, and a swapped-in sentence in
+the usage question can occasionally still read naturally, which is why adverbs
+and conjunctions (たしか, つまり), which fit almost anywhere, are left out of
+usage. Gloss overlap alone also makes poor synonym pairs (伸ばす / 伸びる share
+"to extend"), so the paraphrase pairs were picked by hand from those
+candidates.
 
 ## Progress view
 
@@ -159,6 +171,12 @@ bump; they are revalidated on every load.
   Hand-written sentences carry their own kana transcription, which is the
   authority: it is fitted over the words, so the readings shown are exactly the
   ones written. Each reading is then split against the word's okurigana.
+- `exam.py` also gives each vocabulary card an `exam` field: its part of
+  speech (from janome), where it sits in its sentence (only where janome reads
+  it there as the same kind of word, so the noun 眺め is not found inside the
+  verb 眺めた), its wrong spellings, and its paraphrase partners. A word
+  written with one kanji gets only look-alikes that read differently, since a
+  same-reading kanji is often just another way to write it (肌 / 膚).
 - `exam.py` puts the exam questions on each grammar sentence: the fill-in
   choices from `sources/grammar_exam.json`, and the ★ pieces, cut with janome
   so that each content word starts a piece and the grammar form is always a
@@ -189,6 +207,7 @@ over a Tatoeba one.
 | `jlpt-N3-tiered/` (local) | Tatoeba example sentences and frequency tiers |
 | `content/sources/grammar_n3.json` | Grammar points, written for this app |
 | `content/sources/grammar_exam.json` | Fill-in-the-blank choices for every grammar sentence, written for this app |
+| `content/sources/vocab_synonyms.json` | Same-meaning word pairs for the paraphrase question, picked by hand |
 
 Note that `jlpt-N3-tiered/` is a frequency-tiered JMdict dump, not an N3 deck —
 it tags all 69,000 of its entries `N3`. It is used only as a sentence and
@@ -200,7 +219,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-61 tests, no dependencies beyond Node:
+67 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
@@ -212,8 +231,9 @@ npm test
   rejected.
 - `worker.test.mjs` — the sync endpoint's HTTP contract against a KV stub.
 - `exam.test.mjs` — every exam question has four different choices with the
-  answer among them once, ★ pieces rebuild their sentence, and no wrong
-  reading is a real reading of the word or an impossible spelling.
+  answer among them once, ★ pieces rebuild their sentence, no wrong reading
+  is a real reading of the word or an impossible spelling, no wrong spelling
+  is a real word, and no wrong word shares a meaning with the answer.
 
 ## Your data
 

@@ -1,22 +1,33 @@
 // Exam-style practice: questions in the formats of the JLPT N3 paper, built
 // from the decks. Pure logic, no DOM, so it can be tested under Node.
 //
-//   blank    文法形式の判断  pick the grammar form that fills the gap
-//   order    文の組み立て    put four pieces in order; which goes in ★?
-//   reading  漢字読み        pick the reading of the underlined word
+//   blank       文法形式の判断  pick the grammar form that fills the gap
+//   order       文の組み立て    put four pieces in order; which goes in ★?
+//   reading     漢字読み        pick the reading of the underlined word
+//   spelling    表記            pick the kanji for the underlined kana
+//   context     文脈規定        pick the word that fits the gap
+//   paraphrase  言い換え類義    pick the word closest in meaning
+//   usage       用法            pick the sentence that uses the word rightly
 //
-// The blank and order questions come ready-made in grammar.json (see
-// content/exam.py). Reading questions are made here: the wrong readings are
-// the right one with the slips the exam itself tests (a long vowel, a small っ,
-// dakuten, ん) put in or taken out.
+// The grammar questions and the wrong spellings come ready-made in the decks
+// (see content/exam.py). The rest are made here. Wrong readings are the right
+// one with the slips the exam tests (a long vowel, a small っ, dakuten, ん) put
+// in or taken out. Wrong words are N3 words of the same part of speech that
+// share no meaning with the answer, so only one choice can be right.
 
 export const KINDS = {
-  blank: { label: 'Grammar: fill the gap', exam: '文法形式の判断' },
-  order: { label: 'Grammar: sentence order ★', exam: '文の組み立て' },
-  reading: { label: 'Vocabulary: kanji reading', exam: '漢字読み' },
+  blank: { label: 'Grammar: fill the gap', exam: '文法形式の判断', section: 'grammar' },
+  order: { label: 'Grammar: sentence order ★', exam: '文の組み立て', section: 'grammar' },
+  reading: { label: 'Vocabulary: kanji reading', exam: '漢字読み', section: 'vocabulary' },
+  spelling: { label: 'Vocabulary: kanji spelling', exam: '表記', section: 'vocabulary' },
+  context: { label: 'Vocabulary: word in context', exam: '文脈規定', section: 'vocabulary' },
+  paraphrase: { label: 'Vocabulary: closest meaning', exam: '言い換え類義', section: 'vocabulary' },
+  usage: { label: 'Vocabulary: correct usage', exam: '用法', section: 'vocabulary' },
 };
 
 export const ROUND = 10;
+
+const USAGE_POS = new Set(['noun', 'suru-noun', 'verb', 'i-adj', 'na-adj']);
 
 const KANJI = /[㐀-鿿々]/;
 
@@ -151,17 +162,51 @@ function grammarQuestions(subjects, kind) {
   return out;
 }
 
-/** Vocabulary cards whose sentence shows the word as written, with kanji. */
-function readingCandidates(subjects) {
+/** Where the word sits in its sentence: [example, start, end], or null. */
+function placeOf(subject) {
+  const at = subject.exam && subject.exam.at;
+  if (at) {
+    const example = subject.examples[at[0]];
+    return example ? { example, index: at[0], start: at[1], end: at[1] + subject.characters.length } : null;
+  }
+  // Decks built before the exam data: fall back to a plain search.
+  const index = (subject.examples || []).findIndex((e) => e.ja && e.ja.includes(subject.characters));
+  if (index === -1) return null;
+  const example = subject.examples[index];
+  const start = example.ja.indexOf(subject.characters);
+  return { example, index, start, end: start + subject.characters.length };
+}
+
+const meaningsOf = (subject) => (subject.deckMeanings || subject.meanings || [])
+  .map((m) => m.toLowerCase().trim());
+
+/** True when two words share an English gloss: then both could be right. */
+function overlap(a, b) {
+  const mine = new Set(meaningsOf(a));
+  return meaningsOf(b).some((m) => mine.has(m));
+}
+
+function posOf(subject) {
+  return (subject.exam && subject.exam.pos) || 'noun';
+}
+
+/** Vocabulary cards that can make a question of this kind. */
+function vocabCandidates(subjects, kind) {
   const out = [];
   subjects.forEach((subject) => {
     if (subject.type !== 'vocabulary') return;
-    if (!KANJI.test(subject.characters)) return;
-    // A word with two readings has two right answers; leave it out.
-    if ((subject.readings || [subject.reading]).length !== 1) return;
-    const example = (subject.examples || []).find((e) => e.ja && e.ja.includes(subject.characters));
-    if (!example) return;
-    out.push({ subject, example, index: subject.examples.indexOf(example) });
+    const multiple = (subject.readings || [subject.reading]).length !== 1;
+    if (kind === 'reading' && (!KANJI.test(subject.characters) || multiple)) return;
+    if (kind === 'spelling' && !(subject.exam && subject.exam.spelling)) return;
+    if (kind === 'paraphrase' && !(subject.exam && subject.exam.synonyms)) return;
+    if (kind === 'context' && posOf(subject) === 'other') return;
+    // Swapped into another sentence, an adverb or conjunction often still
+    // reads fine (たしか, つまり), so the usage question would have two right
+    // answers. Content words are far more fussy about where they go.
+    if (kind === 'usage' && !USAGE_POS.has(posOf(subject))) return;
+    const place = placeOf(subject);
+    if (!place) return;
+    out.push({ subject, ...place });
   });
   return out;
 }
@@ -178,7 +223,33 @@ function readingsOf(subjects) {
   return map;
 }
 
-function makeQuestion(kind, { subject, example, index }, rng, known) {
+/**
+ * Three words that can stand in a wrong choice: the same part of speech as
+ * the answer, near it in length, and sharing no meaning with it or with
+ * anything else that would make the choice right.
+ */
+function wrongWords(answer, others, deck, rng, avoid = []) {
+  const pos = posOf(answer);
+  const length = answer.characters.length;
+  const bad = [answer, ...avoid];
+  const fits = deck.filter((s) => (
+    s.type === 'vocabulary'
+    && posOf(s) === pos
+    && !bad.some((b) => b.characters === s.characters || overlap(b, s))
+    && !others.includes(s.characters)
+  ));
+  const near = fits.filter((s) => Math.abs(s.characters.length - length) <= 1);
+  const pool = shuffle(near.length >= 3 ? near : fits, rng);
+  const picked = [];
+  for (const s of pool) {
+    if (!picked.some((p) => p.characters === s.characters)) picked.push(s);
+    if (picked.length === 3) break;
+  }
+  return picked;
+}
+
+function makeQuestion(kind, candidate, rng, context) {
+  const { subject, example, index } = candidate;
   const base = { kind, subjectId: subject.id, exampleIndex: index, example };
   if (kind === 'blank') {
     const { answer, wrong } = example.blank;
@@ -191,11 +262,59 @@ function makeQuestion(kind, { subject, example, index }, rng, known) {
       pieces, answer: pieces[star], choices: shuffle(pieces, rng),
     };
   }
-  const answer = subject.reading;
-  const taken = known.get(subject.characters) || new Set([answer]);
-  const wrong = wrongReadings(answer, taken, rng);
+
+  const word = subject.characters;
+  const region = { start: candidate.start, end: candidate.end, word, reading: subject.reading };
+  if (kind === 'reading') {
+    const answer = subject.reading;
+    const taken = context.readings.get(word) || new Set([answer]);
+    const wrong = wrongReadings(answer, taken, rng);
+    if (wrong.length < 3) return null;
+    return { ...base, ...region, answer, choices: shuffle([answer, ...wrong], rng) };
+  }
+  if (kind === 'spelling') {
+    return { ...base, ...region, answer: word, choices: shuffle([word, ...subject.exam.spelling], rng) };
+  }
+  if (kind === 'context') {
+    const wrong = wrongWords(subject, [], context.deck, rng);
+    if (wrong.length < 3) return null;
+    return { ...base, ...region, answer: word, choices: shuffle([word, ...wrong.map((s) => s.characters)], rng) };
+  }
+  if (kind === 'paraphrase') {
+    const partners = subject.exam.synonyms
+      .map((w) => context.byWord.get(w))
+      .filter(Boolean);
+    if (!partners.length) return null;
+    const partner = partners[Math.floor(rng() * partners.length)];
+    const wrong = wrongWords(subject, [word], context.deck, rng, partners);
+    if (wrong.length < 3) return null;
+    return {
+      ...base, ...region, partner: partner.characters, answer: partner.characters,
+      choices: shuffle([partner.characters, ...wrong.map((s) => s.characters)], rng),
+    };
+  }
+  // usage: the word's own sentence, and three sentences written for other
+  // words of the same kind with this word put in their place.
+  const right = example.ja;
+  const wrong = [];
+  const synonyms = (subject.exam && subject.exam.synonyms) || [];
+  for (const other of shuffle(context.byPos.get(posOf(subject)) || [], rng)) {
+    if (other.characters === word || overlap(subject, other) || synonyms.includes(other.characters)) continue;
+    const place = placeOf(other);
+    if (!place || place.example.ja.includes(word)) continue;
+    const ja = place.example.ja;
+    const sentence = ja.slice(0, place.start) + word + ja.slice(place.end);
+    if (sentence !== right && !wrong.includes(sentence)) wrong.push(sentence);
+    if (wrong.length === 3) break;
+  }
   if (wrong.length < 3) return null;
-  return { ...base, word: subject.characters, answer, choices: shuffle([answer, ...wrong], rng) };
+  return { ...base, word, reading: subject.reading, answer: right, choices: shuffle([right, ...wrong], rng) };
+}
+
+function candidatesFor(subjects, kind) {
+  return KINDS[kind].section === 'grammar'
+    ? grammarQuestions(subjects, kind)
+    : vocabCandidates(subjects, kind);
 }
 
 /**
@@ -203,15 +322,27 @@ function makeQuestion(kind, { subject, example, index }, rng, known) {
  *
  * @param {object[]} subjects the cards to draw from
  * @param {string} kind one of KINDS
- * @param {object} [options] count (default ROUND) and rng (default Math.random)
+ * @param {object} [options] count (default ROUND), rng (default Math.random),
+ *   and all, the whole deck, which supplies wrong choices
  * @returns {object[]} questions, each with choices and the right answer
  */
 export function buildRound(subjects, kind, { count = ROUND, rng = Math.random, all = subjects } = {}) {
-  const pool = kind === 'reading' ? readingCandidates(subjects) : grammarQuestions(subjects, kind);
-  const known = readingsOf(all);
+  const deck = all.filter((s) => s.type === 'vocabulary');
+  const byPos = new Map();
+  deck.forEach((s) => {
+    const list = byPos.get(posOf(s)) || [];
+    list.push(s);
+    byPos.set(posOf(s), list);
+  });
+  const context = {
+    deck,
+    byPos,
+    byWord: new Map(deck.map((s) => [s.characters, s])),
+    readings: readingsOf(all),
+  };
   const questions = [];
-  for (const candidate of shuffle(pool, rng)) {
-    const question = makeQuestion(kind, candidate, rng, known);
+  for (const candidate of shuffle(candidatesFor(subjects, kind), rng)) {
+    const question = makeQuestion(kind, candidate, rng, context);
     if (question) questions.push(question);
     if (questions.length === count) break;
   }
@@ -220,7 +351,5 @@ export function buildRound(subjects, kind, { count = ROUND, rng = Math.random, a
 
 /** How many questions of a kind the given cards can make. */
 export function available(subjects, kind) {
-  return kind === 'reading'
-    ? readingCandidates(subjects).length
-    : grammarQuestions(subjects, kind).length;
+  return candidatesFor(subjects, kind).length;
 }

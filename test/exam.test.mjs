@@ -110,3 +110,79 @@ test('a word with two readings is never asked, since both would be right', () =>
     .filter((s) => (s.readings || []).length > 1)
     .forEach((s) => assert.ok(!asked.has(s.id), s.characters));
 });
+
+// ---------------------------------------------------------- vocabulary
+
+test('spelling questions offer only made-up spellings besides the answer', () => {
+  const real = new Set(vocabulary.map((s) => s.characters));
+  const questions = buildRound(vocabulary, 'spelling', { count: Infinity, rng: seeded(7) });
+  assert.ok(questions.length >= 1200, `only ${questions.length} spelling questions`);
+  questions.forEach((q) => {
+    assertChoices(q);
+    assert.equal(q.example.ja.slice(q.start, q.end), q.word, `${q.word} sits where it says`);
+    q.choices.filter((c) => c !== q.answer).forEach((wrong) => {
+      assert.ok(!real.has(wrong), `${wrong} is a real N3 word`);
+      assert.equal([...wrong].length, [...q.word].length, `${wrong} for ${q.word}`);
+    });
+  });
+});
+
+test('one-kanji words are never offered another kanji with their own reading', () => {
+  const skin = vocabulary.find((s) => s.characters === '肌');
+  if (skin && skin.exam.spelling) assert.ok(!skin.exam.spelling.includes('膚'));
+});
+
+const sharesMeaning = (a, b) => {
+  const mine = new Set(a.meanings.map((m) => m.toLowerCase().trim()));
+  return b.meanings.some((m) => mine.has(m.toLowerCase().trim()));
+};
+const byWord = new Map(vocabulary.map((s) => [s.characters, s]));
+
+test('context questions: the wrong words share no meaning with the answer', () => {
+  const questions = buildRound(vocabulary, 'context', { count: 500, rng: seeded(8) });
+  assert.equal(questions.length, 500);
+  questions.forEach((q) => {
+    assertChoices(q);
+    const answer = byWord.get(q.answer);
+    q.choices.filter((c) => c !== q.answer).forEach((wrong) => {
+      const other = byWord.get(wrong);
+      assert.ok(!sharesMeaning(answer, other), `${wrong} could mean ${q.answer}`);
+      assert.equal(other.exam.pos, answer.exam.pos, `${wrong} is not a ${answer.exam.pos}`);
+    });
+  });
+});
+
+test('paraphrase questions: the answer is a listed partner, the rest are not', () => {
+  const questions = buildRound(vocabulary, 'paraphrase', { count: Infinity, rng: seeded(9) });
+  assert.ok(questions.length >= 150, `only ${questions.length} paraphrase questions`);
+  questions.forEach((q) => {
+    assertChoices(q);
+    const subject = byWord.get(q.word);
+    assert.ok(subject.exam.synonyms.includes(q.answer));
+    assert.ok(!q.choices.includes(q.word), 'the word itself is not a choice');
+    q.choices.filter((c) => c !== q.answer).forEach((wrong) => {
+      assert.ok(!subject.exam.synonyms.includes(wrong), `${wrong} is also a partner of ${q.word}`);
+      assert.ok(!sharesMeaning(subject, byWord.get(wrong)), `${wrong} shares a meaning with ${q.word}`);
+    });
+  });
+});
+
+test('usage questions: one real sentence, three with the word swapped in', () => {
+  const questions = buildRound(vocabulary, 'usage', { count: 300, rng: seeded(10) });
+  assert.equal(questions.length, 300);
+  questions.forEach((q) => {
+    assertChoices(q);
+    assert.equal(q.answer, q.example.ja);
+    q.choices.forEach((sentence) => assert.ok(sentence.includes(q.word), sentence));
+    assert.ok(['noun', 'suru-noun', 'verb', 'i-adj', 'na-adj'].includes(byWord.get(q.word).exam.pos));
+  });
+});
+
+test('a word is only placed where the sentence uses it as that word', () => {
+  const view = vocabulary.find((s) => s.characters === '眺め');
+  const [index, start] = view.exam.at || [];
+  if (view.exam.at) {
+    const after = view.examples[index].ja.slice(start + 2, start + 3);
+    assert.notEqual(after, 'た', '眺め placed inside the verb 眺めた');
+  }
+});

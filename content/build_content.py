@@ -7,6 +7,7 @@ Inputs (content/sources/):
     dump_wordmeta.json  frequency tier per word, from the same dump
     grammar_n3.json     hand-authored N3 grammar points
     grammar_exam.json   hand-written fill-in-the-blank choices for each grammar sentence
+    vocab_synonyms.json hand-picked same-meaning word pairs, for the paraphrase question
 
 Outputs (content/):
     kanji.json  vocabulary.json  grammar.json  manifest.json
@@ -668,6 +669,7 @@ def main():
     fold_words_into_kanji(kanji_items, words_on_kanji)
     max_level = max(kanji_levels.values())
     grammar_items = build_grammar(grammar, max_level)
+    exam.add_vocab_exam_data(vocab_items, kanji_all)
 
     for name, items in (
         ('kanji', kanji_items),

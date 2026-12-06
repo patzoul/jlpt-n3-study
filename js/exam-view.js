@@ -89,9 +89,15 @@ function regionOf(question) {
     const start = question.before.length;
     return [start, ja.length - question.after.length];
   }
-  const target = question.kind === 'blank' ? question.gap : question.word;
-  const start = ja.indexOf(target);
-  return [start, start + target.length];
+  if (question.start !== undefined) {
+    return [question.start, question.end];
+  }
+  if (question.kind === 'usage') {
+    const start = ja.indexOf(question.word);
+    return [start, start + question.word.length];
+  }
+  const start = ja.indexOf(question.gap);
+  return [start, start + question.gap.length];
 }
 
 /** The question as the paper shows it. */
@@ -104,8 +110,14 @@ function promptSentence(question) {
     middle = Array.from({ length: question.slots }, (_, i) => (
       `<span class="exam-slot ${i === question.star ? 'star' : ''}">${i === question.star ? '★' : ''}</span>`
     )).join('');
+  } else if (question.kind === 'context') {
+    middle = '<span class="exam-gap">（　　　　）</span>';
+  } else if (question.kind === 'spelling') {
+    // The word in kana: which kanji is it?
+    middle = `<u class="exam-word">${escapeHtml(question.reading)}</u>`;
   } else {
-    // No reading over the word being asked about: that would be the answer.
+    // No reading over the word being asked about: that would be the answer
+    // to the reading question, and a large hint for the others.
     middle = `<u class="exam-word">${escapeHtml(question.word)}</u>`;
   }
   return renderAround(question.example, start, end, middle);
@@ -134,7 +146,7 @@ function pool(source) {
 function menuView() {
   const studied = pool('studied');
   const everything = pool('all');
-  const kinds = Object.entries(KINDS).map(([kind, info]) => {
+  const kindButton = ([kind, info]) => {
     const mine = available(studied, kind);
     const total = available(everything, kind);
     const count = exam.source === 'studied' ? mine : total;
@@ -144,7 +156,11 @@ function menuView() {
         <span class="jp muted">${escapeHtml(info.exam)}</span>
         <span class="muted">${count} question${count === 1 ? '' : 's'}${exam.source === 'studied' ? ` from what you've studied (of ${total})` : ''}</span>
       </button>`;
-  }).join('');
+  };
+  const section = (name, title) => `
+      <h3 class="exam-section">${title}</h3>
+      ${Object.entries(KINDS).filter(([, info]) => info.section === name).map(kindButton).join('')}`;
+  const kinds = section('vocabulary', 'Vocabulary') + section('grammar', 'Grammar');
   const ready = available(pool(exam.source), exam.kind) > 0;
   return `
   <section class="card">
@@ -174,8 +190,15 @@ function questionView() {
     blank: 'Which fits in the gap?',
     order: 'Put the four pieces in order. Which goes in ★?',
     reading: 'How is the underlined word read?',
+    spelling: 'How is the underlined word written?',
+    context: 'Which word fits in the gap?',
+    paraphrase: 'Which is closest in meaning to the underlined word?',
+    usage: 'Which sentence uses this word correctly?',
   }[question.kind];
-  const showEnglish = question.kind !== 'reading' || answered;
+  // The grammar sentences are short enough that two forms can fit without
+  // the translation; for the vocabulary questions it would give the answer.
+  const showEnglish = KINDS[question.kind].section === 'grammar' || answered;
+  const usage = question.kind === 'usage';
 
   const choices = question.choices.map((choice, i) => {
     let state = '';
@@ -197,12 +220,15 @@ function questionView() {
       <span class="ok">${right} right</span>
       <button class="link" data-exam="quit">End round</button>
     </div>
-    <div class="prompt-card type-${question.kind === 'reading' ? 'vocabulary' : 'grammar'} exam-card ${answered ? (exam.picked === correctIndex ? 'correct' : 'incorrect') : ''}">
+    <div class="prompt-card type-${KINDS[question.kind].section} exam-card ${answered ? (exam.picked === correctIndex ? 'correct' : 'incorrect') : ''}">
       <p class="prompt-type">${escapeHtml(KINDS[question.kind].exam)} · ${escapeHtml(ask)}</p>
-      <p class="jp sentence exam-sentence">${answered ? answerSentence(question) : promptSentence(question)}</p>
+      ${usage && !answered
+        ? `<p class="prompt-characters exam-usage-word">${escapeHtml(question.word)}</p>`
+        : `<p class="jp sentence exam-sentence">${answered ? answerSentence(question) : promptSentence(question)}</p>`}
       ${showEnglish && question.example.en ? `<p class="muted exam-english">${escapeHtml(question.example.en)}</p>` : ''}
     </div>
-    <div class="exam-choices">${choices}</div>
+    <div class="exam-choices ${usage ? 'sentences' : ''}">${choices}</div>
+    ${usage && !answered ? '<p class="muted hint">The wrong sentences are made by putting this word in place of another, so now and then one may still read naturally.</p>' : ''}
     ${answered ? `
       <div class="button-row end">
         <button class="primary" data-exam="next">${exam.index + 1 < exam.questions.length ? 'Next' : 'See results'}</button>
