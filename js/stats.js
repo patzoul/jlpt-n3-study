@@ -3,6 +3,7 @@
 import { allSubjects, getManifest, getSubject } from './content.js';
 import { STAGE_GROUPS, GURU, BURNED, stageGroup } from './srs.js';
 import { reviewLog, getDailyHistory } from './store.js';
+import { levelHistory, estimateLevels, formatDays } from './level-time.js';
 
 const DAY = 86400000;
 
@@ -32,6 +33,7 @@ export async function renderStats(root, state) {
     ${accuracySection(log, state)}
     ${forecastSection(state)}
     ${levelSection(subjects, state, manifest)}
+    ${levelTimeSection(subjects, state, manifest)}
     ${leechSection(log, state)}
   `;
 }
@@ -239,6 +241,76 @@ function levelSection(subjects, state, manifest) {
       }).join('')}
     </div>
     <p class="muted">Fill height shows how much of each level has reached Guru.</p>
+  </section>`;
+}
+
+function levelTimeSection(subjects, state, manifest) {
+  const threshold = state.settings.levelUpThreshold;
+  const history = levelHistory({
+    subjects,
+    progressById: state.progress,
+    level: state.level,
+    levels: manifest.levels,
+    threshold,
+  });
+  const estimate = estimateLevels({
+    history,
+    levels: manifest.levels,
+    totalItems: subjects.length,
+    newPerDay: state.settings.newPerDay,
+  });
+
+  const date = (at) => (at === null ? '—' : escapeHtml(new Date(at).toLocaleDateString(
+    undefined, { day: 'numeric', month: 'short', year: 'numeric' }
+  )));
+  const about = (ms) => (ms === null ? '—' : formatDays(ms));
+  const card = (label, value, hint) => `
+    <div class="mini-card">
+      <p class="stat-label">${label}</p>
+      <p class="stat-value">${value}</p>
+      <p class="stat-hint">${hint}</p>
+    </div>`;
+
+  const taken = (entry) => {
+    if (entry.ms !== null) return formatDays(entry.ms);
+    if (entry.level === state.level && entry.startedAt !== null) {
+      return `<span class="muted">${formatDays(Date.now() - entry.startedAt)} so far</span>`;
+    }
+    return '—';
+  };
+  const finish = estimate.finishAt === null ? '—'
+    : escapeHtml(new Date(estimate.finishAt).toLocaleDateString(undefined, { month: 'short', year: 'numeric' }));
+
+  let basis = `No level finished yet, so this assumes you use your full allowance of ${state.settings.newPerDay} new cards a day.`;
+  if (estimate.finished) {
+    basis = 'Every level is finished.';
+  } else if (estimate.basis) {
+    basis = `Estimated from your last ${estimate.basis === 1 ? 'finished level' : `${estimate.basis} finished levels`}.`;
+  }
+
+  return `
+  <section class="card">
+    <h2>Time per level</h2>
+    <div class="grid three">
+      ${card('Average level', about(estimate.perLevel), estimate.basis ? 'recently' : 'expected')}
+      ${card('Still to do', about(estimate.msLeft), `${estimate.levelsLeft} of ${manifest.levels} levels`)}
+      ${card('All levels', about(estimate.msTotal), 'start to finish')}
+      ${card(estimate.finished ? 'Finished' : 'Finished by', finish, '')}
+    </div>
+    <p class="muted">${basis}</p>
+    <table class="table">
+      <thead><tr><th>Level</th><th>Started</th><th>Finished</th><th>Time taken</th></tr></thead>
+      <tbody>
+        ${[...history].reverse().map((entry) => `
+          <tr>
+            <td>${entry.level}</td>
+            <td>${date(entry.startedAt)}</td>
+            <td>${date(entry.finishedAt)}</td>
+            <td>${taken(entry)}</td>
+          </tr>`).join('')}
+      </tbody>
+    </table>
+    <p class="muted">A level is finished when ${Math.round(threshold * 100)}% of its kanji have reached Guru, which unlocks the next.</p>
   </section>`;
 }
 

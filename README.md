@@ -136,7 +136,13 @@ candidates.
 
 Syllabus coverage by type, 60 days of answer history with accuracy, accuracy
 split by item type and by question kind, a 14-day review forecast, per-level
-completion, and a list of items you have missed three or more times.
+completion, the time each level took, and a list of items you have missed
+three or more times.
+
+**Time per level** runs from one level-up to the next, worked out from when each
+kanji first reached Guru. The estimate for all the levels uses the average of
+your last five finished ones, or your daily new-card allowance before any is
+finished.
 
 ## Rebuilding the content
 
@@ -219,7 +225,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-67 tests, no dependencies beyond Node:
+75 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
@@ -230,6 +236,8 @@ npm test
   round-trip, ciphertext leaks nothing, a wrong passphrase or a tampered blob is
   rejected.
 - `worker.test.mjs` — the sync endpoint's HTTP contract against a KV stub.
+- `level-time.test.mjs` — when each level started and finished, and the
+  estimate for the rest.
 - `exam.test.mjs` — every exam question has four different choices with the
   answer among them once, ★ pieces rebuild their sentence, no wrong reading
   is a real reading of the word or an impossible spelling, no wrong spelling
