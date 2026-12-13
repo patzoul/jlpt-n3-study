@@ -1,6 +1,6 @@
 import {
   loadContent, allSubjects, getSubject, getManifest, isUnlocked, blockingKanji,
-  levelProgress, questionsFor, aliasIds, applyMeaningEdits,
+  levelProgress, questionsFor, aliasIds, applyMeaningEdits, lessonOrder,
 } from './content.js';
 import { checkAnswer, answersFor } from './answer.js';
 import {
@@ -131,16 +131,7 @@ function buildSession(mode) {
     if (cap <= 0) {
       return null;
     }
-    // Teach in syllabus order so kanji arrive before the words that use them.
-    subjects = availableLessons()
-      .sort(
-        (a, b) =>
-          a.level - b.level
-          || ['kanji', 'vocabulary', 'grammar'].indexOf(a.type)
-            - ['kanji', 'vocabulary', 'grammar'].indexOf(b.type)
-          || (a.frequencyTier || 9) - (b.frequencyTier || 9)
-      )
-      .slice(0, cap);
+    subjects = availableLessons().sort(lessonOrder).slice(0, cap);
   }
 
   if (!subjects.length) {

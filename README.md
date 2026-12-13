@@ -81,6 +81,13 @@ unlocks once every N3 kanji it is written with has reached Guru, so you never
 meet a word before its characters. The Lessons view lists what is currently
 blocked and on which kanji.
 
+**Lesson order.** Lessons teach any unstarted kanji first, then the rest in
+level order. A level-up unlocks the next ten kanji, and they reach Guru, and so
+unlock the level after, in about 3.5 days at the earliest. Starting them ahead
+of the words still waiting from earlier levels means a level can take that
+long, rather than as long as all its words take to get through the daily
+allowance.
+
 **SRS.** Nine stages, WaniKani intervals: Apprentice I–IV (4h, 8h, 1d, 2d),
 Guru I–II (1w, 2w), Master (1mo), Enlightened (4mo), Burned. A correct answer
 moves up one stage. A wrong answer drops one stage below Guru, two at Guru and
@@ -225,7 +232,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-75 tests, no dependencies beyond Node:
+78 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
@@ -236,6 +243,7 @@ npm test
   round-trip, ciphertext leaks nothing, a wrong passphrase or a tampered blob is
   rejected.
 - `worker.test.mjs` — the sync endpoint's HTTP contract against a KV stub.
+- `lesson-order.test.mjs` — kanji are taught before waiting words.
 - `level-time.test.mjs` — when each level started and finished, and the
   estimate for the rest.
 - `exam.test.mjs` — every exam question has four different choices with the

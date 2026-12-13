@@ -130,6 +130,20 @@ export function levelProgress(level, progressById, threshold = 0.9) {
   return { passed, total: kanji.length, ratio, canLevelUp: ratio >= threshold };
 }
 
+const TYPE_ORDER = ['kanji', 'vocabulary', 'grammar'];
+
+/**
+ * The order lessons are taught in. Kanji come first, whatever words are still
+ * waiting from earlier levels: the next level opens once they reach Guru, so
+ * the sooner they start the sooner it does. The rest go in syllabus order.
+ */
+export function lessonOrder(a, b) {
+  return (a.type !== 'kanji') - (b.type !== 'kanji')
+    || a.level - b.level
+    || TYPE_ORDER.indexOf(a.type) - TYPE_ORDER.indexOf(b.type)
+    || (a.frequencyTier || 9) - (b.frequencyTier || 9);
+}
+
 /** Every question a subject is reviewed on. */
 export function questionsFor(subject, askReading) {
   const questions = [{ kind: 'meaning' }];
