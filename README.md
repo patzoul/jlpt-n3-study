@@ -163,6 +163,13 @@ hours that are at least halfway through their interval (so a card learned
 minutes ago is not asked again). They count as normal reviews: cards reach
 Guru, and levels pass, sooner, at the cost of slightly weaker retention.
 
+**Boost level**, on the dashboard's level card, works only on what decides a
+level-up: the current level's kanji. It first teaches any you have not
+started (outside the daily allowance), then reviews early the ones at least
+halfway to their next review, with no 12-hour limit. When neither applies it
+says when the next early review opens. The general Boost is hidden when
+nothing new is unlocked: words wait for their kanji to reach Guru.
+
 ## Similar kanji
 
 Browse has a **Similar kanji** button that lists groups of kanji that are easy
@@ -262,7 +269,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-88 tests, no dependencies beyond Node:
+90 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),

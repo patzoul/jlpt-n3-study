@@ -14,6 +14,7 @@ import {
 import * as store from './store.js';
 import { toKana } from './kana.js';
 import { renderStats } from './stats.js';
+import { levelBoostPlan } from './level-boost.js';
 import { renderExam } from './exam-view.js';
 import * as sync from './sync.js';
 
@@ -81,6 +82,10 @@ function dueSubjects(now = Date.now()) {
   return allSubjects().filter((subject) => isDue(state.progress.get(subject.id), now));
 }
 
+function currentLevelBoost(now = Date.now()) {
+  return levelBoostPlan(allSubjects(), state.level, state.progress, now);
+}
+
 /** Cards not yet due that Review ahead may bring forward. */
 function aheadSubjects(now = Date.now()) {
   return allSubjects().filter((subject) => isAheadEligible(state.progress.get(subject.id), now));
@@ -145,6 +150,17 @@ function buildSession(mode) {
       : aheadSubjects().sort((a, b) => state.progress.get(a.id).nextReviewAt
         - state.progress.get(b.id).nextReviewAt).slice(0, cap);
     mode = 'review';
+  } else if (mode === 'level') {
+    // Boost level: teach the level's unstarted kanji if any, else review
+    // early the ones on their way to Guru. Neither is held to the daily caps.
+    const plan = currentLevelBoost();
+    if (plan.unstarted.length) {
+      subjects = plan.unstarted;
+      mode = 'lesson';
+    } else {
+      subjects = plan.ready;
+      mode = 'review';
+    }
   } else {
     const cap = Math.min(lessonsRemainingToday(), state.settings.lessonBatchSize);
     if (cap <= 0) {
@@ -511,7 +527,39 @@ function dashboardView() {
       ${progress.passed} of ${progress.total} level kanji have reached Guru.
       You level up at ${Math.round(state.settings.levelUpThreshold * 100)}%.
     </p>
+    ${levelBoostHtml(progress)}
   </section>`;
+}
+
+/**
+ * Boost level: the fastest next step toward this level's Guru target, with
+ * a line saying what it will do, or when it can next help.
+ */
+function levelBoostHtml(progress) {
+  if (progress.canLevelUp) return '';
+  const plan = currentLevelBoost();
+  const needed = Math.ceil(progress.total * state.settings.levelUpThreshold) - progress.passed;
+  let action = '';
+  let line;
+  if (plan.unstarted.length) {
+    action = `Learn ${plan.unstarted.length} level kanji`;
+    line = `${plan.unstarted.length} of this level's kanji are not started yet. Learning them now is the biggest
+      step: each needs about 3.5 days of reviews to reach Guru. This lesson does not use up your daily allowance.`;
+  } else if (plan.ready.length) {
+    action = `Review ${plan.ready.length} level kanji now`;
+    line = `Reviews this level's kanji that are at least halfway to their next review, so each step toward
+      Guru comes sooner. They count as normal reviews.`;
+  } else if (plan.nextReadyAt) {
+    line = `Nothing to boost right now: this level's kanji are all early in their wait. The next one can be
+      reviewed early ${relativeTime(plan.nextReadyAt)}.`;
+  } else {
+    return '';
+  }
+  return `
+    <div class="level-boost">
+      <p class="muted"><strong>${needed} more kanji</strong> to reach Guru for level ${state.level + 1}. ${line}</p>
+      ${action ? `<button class="primary" data-action="start-level">Boost level: ${action}</button>` : ''}
+    </div>`;
 }
 
 function dashboardMessage(due, reviewCap, lessons, lessonCap, next) {
@@ -525,7 +573,7 @@ function dashboardMessage(due, reviewCap, lessons, lessonCap, next) {
     return 'No reviews due. Good time to take on new material.';
   }
   if (!lessons && !due) {
-    return `All caught up. Your next review is ${relativeTime(next)}.`;
+    return `All caught up. Your next review is ${relativeTime(next)}. New words unlock as their kanji reach Guru, so there is nothing new to learn until then.`;
   }
   return `Today's new-card cap of ${newAllowanceToday()} is used up. Next review ${relativeTime(next)}. Boost to learn more today.`;
 }
@@ -535,6 +583,7 @@ function dashboardMessage(due, reviewCap, lessons, lessonCap, next) {
  * while there are unlocked cards the allowance does not reach.
  */
 function boostButton(lessons, lessonCap) {
+  // Nothing to add when the allowance already covers every unlocked card.
   if (lessons <= lessonCap) return '';
   return `<button class="secondary" data-action="boost" title="Adds ${state.settings.lessonBatchSize} new cards to today's allowance only">
     Boost +${state.settings.lessonBatchSize}
@@ -1510,11 +1559,19 @@ async function handleAction(action) {
   switch (action) {
     case 'start-review':
     case 'start-ahead':
+    case 'start-level':
     case 'start-lesson': {
-      const mode = { 'start-review': 'review', 'start-ahead': 'ahead', 'start-lesson': 'lesson' }[action];
+      const mode = {
+        'start-review': 'review', 'start-ahead': 'ahead', 'start-level': 'level', 'start-lesson': 'lesson',
+      }[action];
       const session = buildSession(mode);
       if (!session) {
         return;
+      }
+      if (mode === 'level' && session.mode === 'lesson') {
+        // New kanji learned through Boost level widen today's allowance to
+        // match, so they do not eat into your normal lessons.
+        state.daily = await store.bumpDaily(todayKey(), 'boost', session.subjects.length);
       }
       state.session = session;
       if (session.mode === 'review') {

@@ -800,3 +800,6 @@ pre {
 .exam-usage-word { text-align: center; }
 .exam-choices.sentences { grid-template-columns: 1fr; }
 .exam-choices.sentences .exam-choice { font-size: 17px; line-height: 1.6; }
+
+.level-boost { margin-top: 12px; }
+.level-boost button { margin-top: 8px; }
