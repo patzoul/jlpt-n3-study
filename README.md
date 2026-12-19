@@ -151,6 +151,20 @@ kanji first reached Guru. The estimate for all the levels uses the average of
 your last five finished ones, or your daily new-card allowance before any is
 finished.
 
+## Similar kanji
+
+Browse has a **Similar kanji** button that lists groups of kanji that are easy
+to mix up (大 太 犬, 未 末, 今 令 合 命), side by side, each with a note on the
+part that tells them apart. Look-alikes outside the N3 deck are included,
+since they are often the ones that cause the mix-up. A kanji's details also
+list what it is easily confused with. Level and search filter the groups.
+
+The 186 groups are picked by hand in `content/sources/similar_kanji.json`,
+from candidates suggested by Lars Yencken's kanji similarity data. A metric
+alone pairs too many kanji that merely share a stroke count, so nothing is
+taken from it unchecked. `content/similar.py` builds `content/similar.json`
+and runs as the last step of `build_content.py`.
+
 ## Rebuilding the content
 
 ```bash
@@ -232,7 +246,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-78 tests, no dependencies beyond Node:
+82 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
@@ -244,6 +258,8 @@ npm test
   rejected.
 - `worker.test.mjs` — the sync endpoint's HTTP contract against a KV stub.
 - `lesson-order.test.mjs` — kanji are taught before waiting words.
+- `similar.test.mjs` — every look-alike group is real and named in its note,
+  and Browse filters them by level and search.
 - `level-time.test.mjs` — when each level started and finished, and the
   estimate for the rest.
 - `exam.test.mjs` — every exam question has four different choices with the

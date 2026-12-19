@@ -1,0 +1,746 @@
+[
+ {
+  "kanji": "王主玉全",
+  "note": "王 is three bars on a vertical. 主 adds a dot on top, 玉 a dot at the lower right, and 全 puts 王 under a 人 roof."
+ },
+ {
+  "kanji": "市布",
+  "note": "Same 巾 at the bottom. 市 has 亠 (a dot over a bar) on top, 布 has ナ."
+ },
+ {
+  "kanji": "内肉円",
+  "note": "All three sit in 冂. 内 holds one 人, 肉 holds two, 円 holds a bar shape."
+ },
+ {
+  "kanji": "弓引弱",
+  "note": "引 is 弓 with a vertical line beside it. 弱 is two 弓, each with two ticks."
+ },
+ {
+  "kanji": "大太犬",
+  "note": "大 with a dot: inside at the bottom in 太, outside at the top right in 犬."
+ },
+ {
+  "kanji": "投役段殺",
+  "note": "Same 殳 on the right. The left decides: 扌 hand in 投, 彳 in 役, a stepped shape in 段, 杀 in 殺."
+ },
+ {
+  "kanji": "折所断新",
+  "note": "Same 斤 on the right. 折 has 扌, 所 has 戸, 断 has 米 in a corner, 新 has 立 over 木."
+ },
+ {
+  "kanji": "石右古",
+  "note": "Each has 口. 石 is 厂-like over 口, 右 is ナ over 口, 古 is 十 over 口."
+ },
+ {
+  "kanji": "田由申甲曲",
+  "note": "田 is a box with a cross. The centre line pokes out the top in 由, top and bottom in 申, the bottom only in 甲. 曲 has two lines poking out the top."
+ },
+ {
+  "kanji": "也他地池",
+  "note": "Same 也 on the right. 亻 person in 他, 土 earth in 地, 氵 water in 池."
+ },
+ {
+  "kanji": "礼神社初",
+  "note": "礼, 神 and 社 have 礻 (the altar radical, one dot). 初 has 衤 (the clothing radical, with an extra stroke)."
+ },
+ {
+  "kanji": "且祖組助",
+  "note": "All built on 且. 礻 makes 祖, 糸 makes 組, and 助 puts 力 on the right."
+ },
+ {
+  "kanji": "耳取最恥",
+  "note": "取 is 耳 with 又. 最 puts 日 over 取. 恥 is 耳 with 心."
+ },
+ {
+  "kanji": "回困因固",
+  "note": "A box with something inside: 口 in 回, 木 in 困, 大 in 因, 古 in 固."
+ },
+ {
+  "kanji": "木本未末",
+  "note": "木 with one extra bar. 本 has it low across the stem. In 未 the upper bar is shorter, in 末 it is longer."
+ },
+ {
+  "kanji": "米来",
+  "note": "来 is 米 with an extra bar across the top."
+ },
+ {
+  "kanji": "夫天失矢",
+  "note": "In 夫 and 失 the vertical pokes up through the top bar; in 天 and 矢 it does not. 失 and 矢 add a slanted stroke at the top left."
+ },
+ {
+  "kanji": "学労覚",
+  "note": "Same crown of dots over 冖. 子 below in 学, 力 in 労, 見 in 覚."
+ },
+ {
+  "kanji": "交文父",
+  "note": "交 and 文 have 亠 on top; 父 has two dots. Below, 交 has 父, 文 has a single X."
+ },
+ {
+  "kanji": "光先元",
+  "note": "All end in 儿. 光 has ⺌ on top, 先 has a 牛-like top, 元 has 二."
+ },
+ {
+  "kanji": "空突究窓",
+  "note": "All have the 穴 hole roof, not the plain 宀. Below it: 工 in 空, 大 in 突, 九 in 究, 厶 and 心 in 窓."
+ },
+ {
+  "kanji": "化北",
+  "note": "化 is 亻 with 匕. 北 has two halves back to back."
+ },
+ {
+  "kanji": "自首道",
+  "note": "首 is 自 with two dots and a bar on top. 道 is 首 inside 辶."
+ },
+ {
+  "kanji": "舌活話辞",
+  "note": "舌 on one side. 氵 water in 活, 言 words in 話, and 辞 puts 舌 on the left."
+ },
+ {
+  "kanji": "向同",
+  "note": "Both in 冂. 向 has a tick on top and 口 inside; 同 has a bar and 口 inside."
+ },
+ {
+  "kanji": "欠次吹欲",
+  "note": "Same 欠 on the right. 冫 two strokes in 次, 口 in 吹, 谷 in 欲."
+ },
+ {
+  "kanji": "直真具値置",
+  "note": "直 is 十, 目 and an L-shaped base. 真 is 十, 目, a bar and two legs. 具 is 目, a bar and two legs with no 十. 値 adds 亻 to 直, 置 puts 罒 over it."
+ },
+ {
+  "kanji": "科料",
+  "note": "Same 斗 on the right. 禾 grain in 科, 米 rice in 料."
+ },
+ {
+  "kanji": "和利私秋",
+  "note": "All start with 禾. 口 in 和, 刂 knife in 利, 厶 in 私, 火 fire in 秋."
+ },
+ {
+  "kanji": "亡忘忙望",
+  "note": "亡 on top in 忘 (over 心), on the right in 忙 (beside 忄), at the top left in 望."
+ },
+ {
+  "kanji": "氏民眠",
+  "note": "民 has a box shape at the top that 氏 lacks. 眠 is 目 with 民."
+ },
+ {
+  "kanji": "侖論輪",
+  "note": "Same 侖 on the right. 言 in 論, 車 wheel in 輪."
+ },
+ {
+  "kanji": "合会給絵",
+  "note": "合 and 会 differ at the bottom: 口 against 云. With 糸 they make 給 and 絵."
+ },
+ {
+  "kanji": "売読続",
+  "note": "Same 売. 言 in 読, 糸 in 続."
+ },
+ {
+  "kanji": "心必",
+  "note": "必 is 心 with a slash through it."
+ },
+ {
+  "kanji": "付代",
+  "note": "Both 亻 on the left. 寸 in 付, 弋 (with a hook and a dot) in 代."
+ },
+ {
+  "kanji": "雨雪雲電",
+  "note": "Same 雨 on top. ヨ below in 雪, 云 in 雲, 田 with a hook in 電."
+ },
+ {
+  "kanji": "決快",
+  "note": "Same 夬 on the right. 氵 in 決, 忄 in 快."
+ },
+ {
+  "kanji": "数教",
+  "note": "Same 攵 on the right. 米 over 女 in 数, 孝 in 教."
+ },
+ {
+  "kanji": "支反友皮",
+  "note": "All end in 又. 十 on top in 支, 厂 in 反, ナ in 友. 皮 has a hooked top."
+ },
+ {
+  "kanji": "反返板坂",
+  "note": "Same 反. 辶 in 返, 木 in 板, 土 in 坂."
+ },
+ {
+  "kanji": "局居屋",
+  "note": "All under 尸. 句-like inside in 局, 古 in 居, 至 in 屋."
+ },
+ {
+  "kanji": "馬鳥島鳴",
+  "note": "馬 ends in four dots. 鳥 has an extra stroke at the top and four dots. 島 has 山 in place of the dots. 鳴 is 口 with 鳥."
+ },
+ {
+  "kanji": "部都",
+  "note": "Same 阝 on the right. 立 over 口 in 部, 者 in 都."
+ },
+ {
+  "kanji": "相想箱",
+  "note": "想 is 相 over 心. 箱 is 相 under ⺮ bamboo."
+ },
+ {
+  "kanji": "更便",
+  "note": "便 is 亻 with 更."
+ },
+ {
+  "kanji": "受愛",
+  "note": "Both start with 爫 and 冖. 又 below in 受, 心 and 夂 in 愛."
+ },
+ {
+  "kanji": "子予了",
+  "note": "子 has a bar across. 予 has a small loop on top. 了 has no bar."
+ },
+ {
+  "kanji": "貝負員貧",
+  "note": "All stand on 貝. ⺈ on top in 負, 口 in 員, 分 in 貧."
+ },
+ {
+  "kanji": "羊美差着",
+  "note": "All start with a 羊 top. 大 below in 美, a slanted 工 in 差, 目 in 着."
+ },
+ {
+  "kanji": "各客格路落",
+  "note": "Same 各. 宀 roof in 客, 木 in 格, 足 in 路, 艹 and 氵 in 落."
+ },
+ {
+  "kanji": "古苦若",
+  "note": "Under 艹, 古 makes 苦, and 右 makes 若."
+ },
+ {
+  "kanji": "遅達",
+  "note": "Both 辶 with 羊. 尸 on top in 遅, 土 in 達."
+ },
+ {
+  "kanji": "車連軍運",
+  "note": "連 is 車 in 辶. 運 is 軍 in 辶; 軍 is 車 under 冖."
+ },
+ {
+  "kanji": "韋違偉",
+  "note": "Same 韋. 辶 in 違, 亻 in 偉."
+ },
+ {
+  "kanji": "遠園",
+  "note": "Same 袁 inside. 辶 in 遠, a box 囗 in 園."
+ },
+ {
+  "kanji": "束東速",
+  "note": "東 has 日 in the middle, 束 has 口. 速 is 束 in 辶."
+ },
+ {
+  "kanji": "近迎",
+  "note": "Both in 辶. 斤 in 近, 卬 in 迎."
+ },
+ {
+  "kanji": "良食娘",
+  "note": "食 is 良 under 人 and a bar. 娘 is 女 with 良."
+ },
+ {
+  "kanji": "艮退限根",
+  "note": "Same 艮 (良 without its dot). 辶 in 退, 阝 in 限, 木 in 根."
+ },
+ {
+  "kanji": "水永氷泳",
+  "note": "永 has a dot and a hook on top of 水. 氷 has one dot at the left. 泳 is 氵 with 永."
+ },
+ {
+  "kanji": "周調週",
+  "note": "Same 周. 言 in 調, 辶 in 週."
+ },
+ {
+  "kanji": "求球救",
+  "note": "球 is 王 with 求. 救 is 求 with 攵."
+ },
+ {
+  "kanji": "西酒配",
+  "note": "酉 has 西 on top with a box under it. 酒 is 氵 with 酉, 配 is 酉 with 己."
+ },
+ {
+  "kanji": "楽薬",
+  "note": "薬 is 楽 under 艹."
+ },
+ {
+  "kanji": "頂頭頼",
+  "note": "All end in 頁. 丁 in 頂, 豆 in 頭, 束 in 頼."
+ },
+ {
+  "kanji": "顔願題類",
+  "note": "All end in 頁. 彦 in 顔, 原 in 願, 是 in 題, 米 over 大 in 類."
+ },
+ {
+  "kanji": "横構",
+  "note": "Both start with 木. 黄 in 横, 冓 in 構."
+ },
+ {
+  "kanji": "単戦",
+  "note": "戦 is 単 with 戈 halberd."
+ },
+ {
+  "kanji": "共供",
+  "note": "供 is 亻 with 共."
+ },
+ {
+  "kanji": "争事",
+  "note": "争 has ⺈ on top. 事 has a bar and 口 on top, with the vertical going all the way through."
+ },
+ {
+  "kanji": "立位泣",
+  "note": "Same 立. 亻 in 位, 氵 in 泣."
+ },
+ {
+  "kanji": "方放旅族",
+  "note": "All start with 方. 放 adds 攵. 旅 and 族 put ⺈ over the right side, with a 衣-like shape below in 旅 and 矢 in 族."
+ },
+ {
+  "kanji": "有育背",
+  "note": "All end in 月. ナ on top in 有, 亠 and 厶 in 育, 北 in 背."
+ },
+ {
+  "kanji": "官館追師",
+  "note": "All share the 𠂤 shape. 官 puts it under 宀, 館 adds 食, 追 puts it in 辶, 師 adds 帀."
+ },
+ {
+  "kanji": "云伝会雲",
+  "note": "Same 云. 亻 in 伝, 人 roof in 会, 雨 in 雲."
+ },
+ {
+  "kanji": "重動働種",
+  "note": "動 is 重 with 力. 働 adds 亻 to 動. 種 is 禾 with 重."
+ },
+ {
+  "kanji": "今令合命",
+  "note": "All under a 人 roof with a bar. フ below in 今, 卩 in 令, 口 in 合. 命 has both 口 and 卩."
+ },
+ {
+  "kanji": "深探",
+  "note": "Same right side. 氵 in 深, 扌 in 探."
+ },
+ {
+  "kanji": "登発",
+  "note": "Same 癶 on top. 豆 below in 登, 开-like legs in 発."
+ },
+ {
+  "kanji": "度渡席",
+  "note": "Both 度 and 席 sit under 广. 又 in 度, 巾 in 席. 渡 is 氵 with 度."
+ },
+ {
+  "kanji": "庭座",
+  "note": "Both under 广. 廷 in 庭, 坐 (two 人 on 土) in 座."
+ },
+ {
+  "kanji": "息思想意",
+  "note": "All end in 心. 自 over it in 息, 田 in 思, 相 in 想, 音 in 意."
+ },
+ {
+  "kanji": "陽場湯",
+  "note": "Same 昜 on the right. 阝 in 陽, 土 in 場, 氵 in 湯."
+ },
+ {
+  "kanji": "青情晴精清静",
+  "note": "Same 青. 忄 in 情, 日 in 晴, 米 in 精, 氵 in 清. 静 puts 争 on the right."
+ },
+ {
+  "kanji": "福富副",
+  "note": "Same 畐. 礻 in 福, 宀 over it in 富, 刂 in 副."
+ },
+ {
+  "kanji": "羊洋様",
+  "note": "洋 is 氵 with 羊. 様 has 木 with 羊 over a 水-like shape."
+ },
+ {
+  "kanji": "音暗識職織",
+  "note": "識, 職 and 織 share the right side; 言 in 識, 耳 in 職, 糸 in 織. 暗 is 日 with 音."
+ },
+ {
+  "kanji": "比皆階",
+  "note": "皆 is 比 over 白. 階 is 阝 with 皆."
+ },
+ {
+  "kanji": "約的",
+  "note": "Same 勺. 糸 in 約, 白 in 的."
+ },
+ {
+  "kanji": "生性星",
+  "note": "性 is 忄 with 生. 星 is 日 over 生."
+ },
+ {
+  "kanji": "行術街",
+  "note": "Both split 行 in two. 朮 in the middle of 術, 圭 in 街."
+ },
+ {
+  "kanji": "列例",
+  "note": "例 is 亻 with 列."
+ },
+ {
+  "kanji": "乍昨作",
+  "note": "Same 乍. 日 in 昨, 亻 in 作."
+ },
+ {
+  "kanji": "式試",
+  "note": "試 is 言 with 式."
+ },
+ {
+  "kanji": "免勉晩",
+  "note": "勉 is 免 with 力. 晩 is 日 with 免."
+ },
+ {
+  "kanji": "正政整証",
+  "note": "政 is 正 with 攵. 整 puts 束 and 攵 over 正. 証 is 言 with 正."
+ },
+ {
+  "kanji": "門開閉間問聞関",
+  "note": "All inside 門. 开 in 開, 才 in 閉, 日 in 間, 口 in 問, 耳 in 聞, a 天-like shape in 関."
+ },
+ {
+  "kanji": "台治始",
+  "note": "治 is 氵 with 台. 始 is 女 with 台."
+ },
+ {
+  "kanji": "寺時待持特等詩",
+  "note": "Same 寺. 日 in 時, 彳 in 待, 扌 in 持, 牛 in 特, ⺮ over it in 等, 言 in 詩."
+ },
+ {
+  "kanji": "在存",
+  "note": "Same ナ and 丨 opening. 土 in 在, 子 in 存."
+ },
+ {
+  "kanji": "険験検",
+  "note": "Same right side. 阝 in 険, 馬 in 験, 木 in 検."
+ },
+ {
+  "kanji": "留貿",
+  "note": "Same top. 田 below in 留, 貝 in 貿."
+ },
+ {
+  "kanji": "幸辛",
+  "note": "幸 has 土 on top and two bars below; 辛 has 立 on top and one bar below."
+ },
+ {
+  "kanji": "原源",
+  "note": "源 is 氵 with 原."
+ },
+ {
+  "kanji": "則側測",
+  "note": "側 is 亻 with 則. 測 is 氵 with 則."
+ },
+ {
+  "kanji": "果課菓",
+  "note": "課 is 言 with 果. 菓 puts 艹 over 果."
+ },
+ {
+  "kanji": "常堂党",
+  "note": "Same top with three dots and 冖. 巾 in 常, 土 in 堂, 儿 in 党."
+ },
+ {
+  "kanji": "説税脱",
+  "note": "Same 兑 on the right. 言 in 説, 禾 in 税, 月 in 脱."
+ },
+ {
+  "kanji": "敬警驚",
+  "note": "警 puts 敬 over 言. 驚 puts 敬 over 馬."
+ },
+ {
+  "kanji": "非悲罪",
+  "note": "悲 is 非 over 心. 罪 is 罒 over 非."
+ },
+ {
+  "kanji": "祭察際",
+  "note": "察 is 宀 over 祭. 際 is 阝 with 祭."
+ },
+ {
+  "kanji": "義議儀",
+  "note": "議 is 言 with 義. 儀 is 亻 with 義."
+ },
+ {
+  "kanji": "幾機",
+  "note": "機 is 木 with 幾."
+ },
+ {
+  "kanji": "難漢",
+  "note": "Same 𦰩 shape. 隹 bird on the right in 難, 氵 on the left in 漢."
+ },
+ {
+  "kanji": "余除途",
+  "note": "Same 余. 阝 in 除, 辶 in 途."
+ },
+ {
+  "kanji": "到倒",
+  "note": "倒 is 亻 with 到."
+ },
+ {
+  "kanji": "制製",
+  "note": "製 is 制 over 衣."
+ },
+ {
+  "kanji": "権観勧歓",
+  "note": "Same 雚. 木 in 権, 見 in 観, 力 in 勧, 欠 in 歓."
+ },
+ {
+  "kanji": "次資姿",
+  "note": "資 is 次 over 貝. 姿 is 次 over 女."
+ },
+ {
+  "kanji": "半判伴",
+  "note": "判 is 半 with 刂. 伴 is 亻 with 半."
+ },
+ {
+  "kanji": "牛午件",
+  "note": "牛 has the vertical poking through the top; 午 does not. 件 is 亻 with 牛."
+ },
+ {
+  "kanji": "仕任住往",
+  "note": "仕 has 士, 任 has 壬, 住 has 主. 往 has 彳 in place of 亻."
+ },
+ {
+  "kanji": "増層",
+  "note": "Same right side. 土 in 増, 尸 over it in 層."
+ },
+ {
+  "kanji": "責積績",
+  "note": "積 is 禾 with 責. 績 is 糸 with 責."
+ },
+ {
+  "kanji": "及吸級",
+  "note": "吸 is 口 with 及. 級 is 糸 with 及."
+ },
+ {
+  "kanji": "憂優",
+  "note": "優 is 亻 with 憂."
+ },
+ {
+  "kanji": "与写",
+  "note": "写 puts 冖 over a 与-like shape."
+ },
+ {
+  "kanji": "五互",
+  "note": "五 has a vertical stroke from the top bar down; 互 has two angled strokes between its bars instead."
+ },
+ {
+  "kanji": "京景涼",
+  "note": "景 is 日 over 京. 涼 is 氵 with 京."
+ },
+ {
+  "kanji": "捕補",
+  "note": "Same 甫. 扌 in 捕, 衤 in 補."
+ },
+ {
+  "kanji": "召招紹",
+  "note": "招 is 扌 with 召. 紹 is 糸 with 召."
+ },
+ {
+  "kanji": "通痛",
+  "note": "Same 甬. 辶 in 通, 疒 sickness in 痛."
+ },
+ {
+  "kanji": "米迷",
+  "note": "迷 is 米 in 辶."
+ },
+ {
+  "kanji": "奴努怒",
+  "note": "努 is 奴 over 力. 怒 is 奴 over 心."
+ },
+ {
+  "kanji": "腹複復",
+  "note": "Same 复. 月 in 腹, 衤 in 複, 彳 in 復."
+ },
+ {
+  "kanji": "帰婦掃",
+  "note": "Same 帚 on the right. 刂-like strokes in 帰, 女 in 婦, 扌 in 掃."
+ },
+ {
+  "kanji": "奇寄",
+  "note": "寄 is 宀 over 奇."
+ },
+ {
+  "kanji": "不否杯",
+  "note": "否 is 不 over 口. 杯 is 木 with 不."
+ },
+ {
+  "kanji": "布怖",
+  "note": "怖 is 忄 with 布."
+ },
+ {
+  "kanji": "起越",
+  "note": "Same 走. 己 in 起, 戉 in 越."
+ },
+ {
+  "kanji": "以似",
+  "note": "似 is 亻 with 以."
+ },
+ {
+  "kanji": "人入込",
+  "note": "人 has the left stroke longer; 入 has the right stroke longer. 込 is 入 in 辶."
+ },
+ {
+  "kanji": "暮墓幕",
+  "note": "Same 莫 on top. 日 below in 暮, 土 in 墓, 巾 in 幕."
+ },
+ {
+  "kanji": "皮彼破波疲",
+  "note": "Same 皮. 彳 in 彼, 石 in 破, 氵 in 波, 疒 in 疲."
+ },
+ {
+  "kanji": "無舞",
+  "note": "舞 has 無 on top with 舛 below in place of 灬."
+ },
+ {
+  "kanji": "包抱",
+  "note": "抱 is 扌 with 包."
+ },
+ {
+  "kanji": "者緒著都",
+  "note": "緒 is 糸 with 者. 著 is 艹 over 者. 都 is 者 with 阝."
+ },
+ {
+  "kanji": "偶遇",
+  "note": "Same 禺. 亻 in 偶, 辶 in 遇."
+ },
+ {
+  "kanji": "害割",
+  "note": "割 is 害 with 刂."
+ },
+ {
+  "kanji": "元完院",
+  "note": "完 is 宀 over 元. 院 is 阝 with 完."
+ },
+ {
+  "kanji": "己記紀",
+  "note": "Same 己. 言 in 記, 糸 in 紀."
+ },
+ {
+  "kanji": "訪防",
+  "note": "Same 方 on the right. 言 in 訪, 阝 in 防."
+ },
+ {
+  "kanji": "計許",
+  "note": "Both have 言 on the left. 十 on the right in 計, 午 in 許."
+ },
+ {
+  "kanji": "炎談",
+  "note": "談 is 言 with 炎."
+ },
+ {
+  "kanji": "忍認",
+  "note": "認 is 言 with 忍."
+ },
+ {
+  "kanji": "経軽",
+  "note": "Same 圣 on the right. 糸 in 経, 車 in 軽."
+ },
+ {
+  "kanji": "色絶",
+  "note": "絶 is 糸 with 色."
+ },
+ {
+  "kanji": "消削",
+  "note": "Same 肖. 氵 in 消, 刂 in 削."
+ },
+ {
+  "kanji": "熱勢",
+  "note": "Same 埶 on top. 灬 below in 熱, 力 in 勢."
+ },
+ {
+  "kanji": "然燃",
+  "note": "燃 is 火 with 然."
+ },
+ {
+  "kanji": "苗猫描",
+  "note": "Same 苗. 犭 in 猫, 扌 in 描."
+ },
+ {
+  "kanji": "老考孝",
+  "note": "Same 耂 on top. 匕 below in 老, 丂 in 考, 子 in 孝."
+ },
+ {
+  "kanji": "能態",
+  "note": "態 is 能 over 心."
+ },
+ {
+  "kanji": "早草",
+  "note": "草 is 艹 over 早."
+ },
+ {
+  "kanji": "才材財",
+  "note": "Same 才 on the right. 木 in 材, 貝 in 財."
+ },
+ {
+  "kanji": "兆逃挑",
+  "note": "Same 兆. 辶 in 逃, 扌 in 挑."
+ },
+ {
+  "kanji": "適敵",
+  "note": "Same 啇. 辶 in 適, 攵 in 敵."
+ },
+ {
+  "kanji": "化花靴",
+  "note": "化 under 艹 in 花, beside 革 in 靴."
+ },
+ {
+  "kanji": "系係",
+  "note": "係 is 亻 with 系."
+ },
+ {
+  "kanji": "令冷",
+  "note": "冷 is 冫 with 令."
+ },
+ {
+  "kanji": "君群",
+  "note": "群 is 君 with 羊."
+ },
+ {
+  "kanji": "変恋",
+  "note": "Same 亦 on top. 夂 below in 変, 心 in 恋."
+ },
+ {
+  "kanji": "平半",
+  "note": "平 starts with a bar above the two dots; 半 starts with the dots."
+ },
+ {
+  "kanji": "走徒",
+  "note": "徒 is 彳 with 走."
+ },
+ {
+  "kanji": "待得",
+  "note": "Both start with 彳. 寺 in 待, 旦 over 寸 in 得."
+ },
+ {
+  "kanji": "今念",
+  "note": "念 is 今 over 心."
+ },
+ {
+  "kanji": "咸感減",
+  "note": "Same 咸. 心 under it in 感, 氵 beside it in 減."
+ },
+ {
+  "kanji": "成城",
+  "note": "城 is 土 with 成."
+ },
+ {
+  "kanji": "丁打町",
+  "note": "Same 丁. 扌 in 打, 田 in 町."
+ },
+ {
+  "kanji": "昔借",
+  "note": "借 is 亻 with 昔."
+ },
+ {
+  "kanji": "其期基",
+  "note": "Same 其. 月 in 期, 土 below in 基."
+ },
+ {
+  "kanji": "残浅銭",
+  "note": "Same 戋. 歹 in 残, 氵 in 浅, 金 in 銭."
+ },
+ {
+  "kanji": "去法",
+  "note": "法 is 氵 with 去."
+ },
+ {
+  "kanji": "先洗",
+  "note": "洗 is 氵 with 先."
+ },
+ {
+  "kanji": "占点店",
+  "note": "Same 占. 灬 below in 点, 广 over it in 店."
+ }
+]

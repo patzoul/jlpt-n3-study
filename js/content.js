@@ -6,6 +6,7 @@ let subjects = [];
 let byId = new Map();
 let manifest = { levels: 1, counts: {} };
 let editsVersion = 0;
+let similar = [];
 
 export async function loadContent() {
   const [kanji, vocabulary, grammar, meta] = await Promise.all([
@@ -16,6 +17,10 @@ export async function loadContent() {
   ]);
 
   manifest = meta;
+  // Look-alike groups are extra: an older cached copy of the decks has none.
+  similar = await fetch('content/similar.json')
+    .then((r) => (r.ok ? r.json() : []))
+    .catch(() => []);
   subjects = [...kanji, ...vocabulary, ...grammar];
   subjects.forEach((subject) => {
     subject.deckMeanings = subject.meanings;
@@ -67,6 +72,11 @@ export function allSubjects() {
 
 export function getSubject(id) {
   return byId.get(id);
+}
+
+/** Groups of easily confused kanji; see content/similar.py. */
+export function similarGroups() {
+  return similar;
 }
 
 export function getManifest() {

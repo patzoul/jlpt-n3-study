@@ -1,0 +1,3598 @@
+[
+ {
+  "kanji": [
+   {
+    "characters": "王",
+    "id": "k-王"
+   },
+   {
+    "characters": "主",
+    "meaning": "master",
+    "reading": "しゅ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "玉",
+    "meaning": "ball",
+    "reading": "ぎょく",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "全",
+    "id": "k-全"
+   }
+  ],
+  "note": "王 is three bars on a vertical. 主 adds a dot on top, 玉 a dot at the lower right, and 全 puts 王 under a 人 roof."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "市",
+    "id": "k-市"
+   },
+   {
+    "characters": "布",
+    "meaning": "cloth",
+    "reading": "ふ",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 巾 at the bottom. 市 has 亠 (a dot over a bar) on top, 布 has ナ."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "内",
+    "id": "k-内"
+   },
+   {
+    "characters": "肉",
+    "meaning": "meat",
+    "reading": "にく",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "円",
+    "meaning": "yen",
+    "reading": "えん",
+    "jlpt": "N5"
+   }
+  ],
+  "note": "All three sit in 冂. 内 holds one 人, 肉 holds two, 円 holds a bar shape."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "弓",
+    "meaning": "bow",
+    "reading": "きゅう",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "引",
+    "id": "k-引"
+   },
+   {
+    "characters": "弱",
+    "meaning": "weak",
+    "reading": "じゃく",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "引 is 弓 with a vertical line beside it. 弱 is two 弓, each with two ticks."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "大",
+    "meaning": "big",
+    "reading": "だい",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "太",
+    "id": "k-太"
+   },
+   {
+    "characters": "犬",
+    "meaning": "dog",
+    "reading": "けん",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "大 with a dot: inside at the bottom in 太, outside at the top right in 犬."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "投",
+    "id": "k-投"
+   },
+   {
+    "characters": "役",
+    "id": "k-役"
+   },
+   {
+    "characters": "段",
+    "id": "k-段"
+   },
+   {
+    "characters": "殺",
+    "id": "k-殺"
+   }
+  ],
+  "note": "Same 殳 on the right. The left decides: 扌 hand in 投, 彳 in 役, a stepped shape in 段, 杀 in 殺."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "折",
+    "id": "k-折"
+   },
+   {
+    "characters": "所",
+    "id": "k-所"
+   },
+   {
+    "characters": "断",
+    "id": "k-断"
+   },
+   {
+    "characters": "新",
+    "meaning": "new",
+    "reading": "しん",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Same 斤 on the right. 折 has 扌, 所 has 戸, 断 has 米 in a corner, 新 has 立 over 木."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "石",
+    "id": "k-石"
+   },
+   {
+    "characters": "右",
+    "meaning": "right",
+    "reading": "う",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "古",
+    "meaning": "old",
+    "reading": "こ",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Each has 口. 石 is 厂-like over 口, 右 is ナ over 口, 古 is 十 over 口."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "田",
+    "meaning": "rice paddy",
+    "reading": "でん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "由",
+    "id": "k-由"
+   },
+   {
+    "characters": "申",
+    "id": "k-申"
+   },
+   {
+    "characters": "甲",
+    "meaning": "turtle shell",
+    "reading": "こう",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "曲",
+    "id": "k-曲"
+   }
+  ],
+  "note": "田 is a box with a cross. The centre line pokes out the top in 由, top and bottom in 申, the bottom only in 甲. 曲 has two lines poking out the top."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "也",
+    "meaning": "considerably",
+    "reading": "や",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "他",
+    "id": "k-他"
+   },
+   {
+    "characters": "地",
+    "meaning": "earth",
+    "reading": "ち",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "池",
+    "meaning": "pond",
+    "reading": "ち",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 也 on the right. 亻 person in 他, 土 earth in 地, 氵 water in 池."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "礼",
+    "id": "k-礼"
+   },
+   {
+    "characters": "神",
+    "id": "k-神"
+   },
+   {
+    "characters": "社",
+    "meaning": "company",
+    "reading": "しゃ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "初",
+    "id": "k-初"
+   }
+  ],
+  "note": "礼, 神 and 社 have 礻 (the altar radical, one dot). 初 has 衤 (the clothing radical, with an extra stroke)."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "且",
+    "meaning": "also",
+    "reading": "しょ",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "祖",
+    "id": "k-祖"
+   },
+   {
+    "characters": "組",
+    "id": "k-組"
+   },
+   {
+    "characters": "助",
+    "id": "k-助"
+   }
+  ],
+  "note": "All built on 且. 礻 makes 祖, 糸 makes 組, and 助 puts 力 on the right."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "耳",
+    "id": "k-耳"
+   },
+   {
+    "characters": "取",
+    "id": "k-取"
+   },
+   {
+    "characters": "最",
+    "id": "k-最"
+   },
+   {
+    "characters": "恥",
+    "id": "k-恥"
+   }
+  ],
+  "note": "取 is 耳 with 又. 最 puts 日 over 取. 恥 is 耳 with 心."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "回",
+    "id": "k-回"
+   },
+   {
+    "characters": "困",
+    "id": "k-困"
+   },
+   {
+    "characters": "因",
+    "id": "k-因"
+   },
+   {
+    "characters": "固",
+    "meaning": "hard",
+    "reading": "こ",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "A box with something inside: 口 in 回, 木 in 困, 大 in 因, 古 in 固."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "木",
+    "meaning": "tree",
+    "reading": "ぼく",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "本",
+    "meaning": "book",
+    "reading": "ほん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "未",
+    "id": "k-未"
+   },
+   {
+    "characters": "末",
+    "id": "k-末"
+   }
+  ],
+  "note": "木 with one extra bar. 本 has it low across the stem. In 未 the upper bar is shorter, in 末 it is longer."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "米",
+    "id": "k-米"
+   },
+   {
+    "characters": "来",
+    "meaning": "come",
+    "reading": "らい",
+    "jlpt": "N5"
+   }
+  ],
+  "note": "来 is 米 with an extra bar across the top."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "夫",
+    "id": "k-夫"
+   },
+   {
+    "characters": "天",
+    "meaning": "heaven",
+    "reading": "てん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "失",
+    "id": "k-失"
+   },
+   {
+    "characters": "矢",
+    "meaning": "arrow",
+    "reading": "し",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "In 夫 and 失 the vertical pokes up through the top bar; in 天 and 矢 it does not. 失 and 矢 add a slanted stroke at the top left."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "学",
+    "meaning": "study",
+    "reading": "がく",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "労",
+    "id": "k-労"
+   },
+   {
+    "characters": "覚",
+    "id": "k-覚"
+   }
+  ],
+  "note": "Same crown of dots over 冖. 子 below in 学, 力 in 労, 見 in 覚."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "交",
+    "id": "k-交"
+   },
+   {
+    "characters": "文",
+    "meaning": "writing",
+    "reading": "ぶん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "父",
+    "meaning": "father",
+    "reading": "ふ",
+    "jlpt": "N5"
+   }
+  ],
+  "note": "交 and 文 have 亠 on top; 父 has two dots. Below, 交 has 父, 文 has a single X."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "光",
+    "id": "k-光"
+   },
+   {
+    "characters": "先",
+    "meaning": "previous",
+    "reading": "せん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "元",
+    "meaning": "origin",
+    "reading": "げん",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "All end in 儿. 光 has ⺌ on top, 先 has a 牛-like top, 元 has 二."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "空",
+    "meaning": "sky",
+    "reading": "くう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "突",
+    "id": "k-突"
+   },
+   {
+    "characters": "究",
+    "meaning": "research",
+    "reading": "きゅう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "窓",
+    "id": "k-窓"
+   }
+  ],
+  "note": "All have the 穴 hole roof, not the plain 宀. Below it: 工 in 空, 大 in 突, 九 in 究, 厶 and 心 in 窓."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "化",
+    "id": "k-化"
+   },
+   {
+    "characters": "北",
+    "meaning": "north",
+    "reading": "ほく",
+    "jlpt": "N5"
+   }
+  ],
+  "note": "化 is 亻 with 匕. 北 has two halves back to back."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "自",
+    "meaning": "self",
+    "reading": "じ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "首",
+    "id": "k-首"
+   },
+   {
+    "characters": "道",
+    "meaning": "road",
+    "reading": "どう",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "首 is 自 with two dots and a bar on top. 道 is 首 inside 辶."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "舌",
+    "meaning": "tongue",
+    "reading": "ぜつ",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "活",
+    "id": "k-活"
+   },
+   {
+    "characters": "話",
+    "meaning": "talk",
+    "reading": "わ",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "辞",
+    "id": "k-辞"
+   }
+  ],
+  "note": "舌 on one side. 氵 water in 活, 言 words in 話, and 辞 puts 舌 on the left."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "向",
+    "id": "k-向"
+   },
+   {
+    "characters": "同",
+    "meaning": "same",
+    "reading": "どう",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Both in 冂. 向 has a tick on top and 口 inside; 同 has a bar and 口 inside."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "欠",
+    "id": "k-欠"
+   },
+   {
+    "characters": "次",
+    "id": "k-次"
+   },
+   {
+    "characters": "吹",
+    "id": "k-吹"
+   },
+   {
+    "characters": "欲",
+    "id": "k-欲"
+   }
+  ],
+  "note": "Same 欠 on the right. 冫 two strokes in 次, 口 in 吹, 谷 in 欲."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "直",
+    "id": "k-直"
+   },
+   {
+    "characters": "真",
+    "meaning": "reality",
+    "reading": "しん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "具",
+    "id": "k-具"
+   },
+   {
+    "characters": "値",
+    "id": "k-値"
+   },
+   {
+    "characters": "置",
+    "id": "k-置"
+   }
+  ],
+  "note": "直 is 十, 目 and an L-shaped base. 真 is 十, 目, a bar and two legs. 具 is 目, a bar and two legs with no 十. 値 adds 亻 to 直, 置 puts 罒 over it."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "科",
+    "id": "k-科"
+   },
+   {
+    "characters": "料",
+    "meaning": "fee",
+    "reading": "りょう",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Same 斗 on the right. 禾 grain in 科, 米 rice in 料."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "和",
+    "id": "k-和"
+   },
+   {
+    "characters": "利",
+    "id": "k-利"
+   },
+   {
+    "characters": "私",
+    "meaning": "i",
+    "reading": "し",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "秋",
+    "meaning": "autumn",
+    "reading": "しゅう",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "All start with 禾. 口 in 和, 刂 knife in 利, 厶 in 私, 火 fire in 秋."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "亡",
+    "id": "k-亡"
+   },
+   {
+    "characters": "忘",
+    "id": "k-忘"
+   },
+   {
+    "characters": "忙",
+    "id": "k-忙"
+   },
+   {
+    "characters": "望",
+    "id": "k-望"
+   }
+  ],
+  "note": "亡 on top in 忘 (over 心), on the right in 忙 (beside 忄), at the top left in 望."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "氏",
+    "meaning": "family name",
+    "reading": "し",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "民",
+    "id": "k-民"
+   },
+   {
+    "characters": "眠",
+    "id": "k-眠"
+   }
+  ],
+  "note": "民 has a box shape at the top that 氏 lacks. 眠 is 目 with 民."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "侖",
+    "meaning": "think",
+    "reading": "りん"
+   },
+   {
+    "characters": "論",
+    "id": "k-論"
+   },
+   {
+    "characters": "輪",
+    "meaning": "wheel",
+    "reading": "りん",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 侖 on the right. 言 in 論, 車 wheel in 輪."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "合",
+    "id": "k-合"
+   },
+   {
+    "characters": "会",
+    "meaning": "meet",
+    "reading": "かい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "給",
+    "id": "k-給"
+   },
+   {
+    "characters": "絵",
+    "id": "k-絵"
+   }
+  ],
+  "note": "合 and 会 differ at the bottom: 口 against 云. With 糸 they make 給 and 絵."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "売",
+    "meaning": "sell",
+    "reading": "ばい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "読",
+    "meaning": "read",
+    "reading": "どく",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "続",
+    "id": "k-続"
+   }
+  ],
+  "note": "Same 売. 言 in 読, 糸 in 続."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "心",
+    "meaning": "heart",
+    "reading": "しん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "必",
+    "id": "k-必"
+   }
+  ],
+  "note": "必 is 心 with a slash through it."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "付",
+    "id": "k-付"
+   },
+   {
+    "characters": "代",
+    "meaning": "substitute",
+    "reading": "だい",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Both 亻 on the left. 寸 in 付, 弋 (with a hook and a dot) in 代."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "雨",
+    "meaning": "rain",
+    "reading": "う",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "雪",
+    "id": "k-雪"
+   },
+   {
+    "characters": "雲",
+    "meaning": "cloud",
+    "reading": "うん",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "電",
+    "meaning": "electricity",
+    "reading": "でん",
+    "jlpt": "N5"
+   }
+  ],
+  "note": "Same 雨 on top. ヨ below in 雪, 云 in 雲, 田 with a hook in 電."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "決",
+    "id": "k-決"
+   },
+   {
+    "characters": "快",
+    "meaning": "pleasant",
+    "reading": "かい",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 夬 on the right. 氵 in 決, 忄 in 快."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "数",
+    "id": "k-数"
+   },
+   {
+    "characters": "教",
+    "meaning": "teach",
+    "reading": "きょう",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Same 攵 on the right. 米 over 女 in 数, 孝 in 教."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "支",
+    "id": "k-支"
+   },
+   {
+    "characters": "反",
+    "id": "k-反"
+   },
+   {
+    "characters": "友",
+    "meaning": "friend",
+    "reading": "ゆう",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "皮",
+    "meaning": "skin",
+    "reading": "ひ",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "All end in 又. 十 on top in 支, 厂 in 反, ナ in 友. 皮 has a hooked top."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "反",
+    "id": "k-反"
+   },
+   {
+    "characters": "返",
+    "id": "k-返"
+   },
+   {
+    "characters": "板",
+    "meaning": "board",
+    "reading": "はん",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "坂",
+    "meaning": "slope",
+    "reading": "はん",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 反. 辶 in 返, 木 in 板, 土 in 坂."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "局",
+    "id": "k-局"
+   },
+   {
+    "characters": "居",
+    "id": "k-居"
+   },
+   {
+    "characters": "屋",
+    "meaning": "roof",
+    "reading": "おく",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "All under 尸. 句-like inside in 局, 古 in 居, 至 in 屋."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "馬",
+    "id": "k-馬"
+   },
+   {
+    "characters": "鳥",
+    "meaning": "bird",
+    "reading": "ちょう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "島",
+    "meaning": "island",
+    "reading": "とう",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "鳴",
+    "id": "k-鳴"
+   }
+  ],
+  "note": "馬 ends in four dots. 鳥 has an extra stroke at the top and four dots. 島 has 山 in place of the dots. 鳴 is 口 with 鳥."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "部",
+    "id": "k-部"
+   },
+   {
+    "characters": "都",
+    "id": "k-都"
+   }
+  ],
+  "note": "Same 阝 on the right. 立 over 口 in 部, 者 in 都."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "相",
+    "id": "k-相"
+   },
+   {
+    "characters": "想",
+    "id": "k-想"
+   },
+   {
+    "characters": "箱",
+    "id": "k-箱"
+   }
+  ],
+  "note": "想 is 相 over 心. 箱 is 相 under ⺮ bamboo."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "更",
+    "id": "k-更"
+   },
+   {
+    "characters": "便",
+    "id": "k-便"
+   }
+  ],
+  "note": "便 is 亻 with 更."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "受",
+    "id": "k-受"
+   },
+   {
+    "characters": "愛",
+    "id": "k-愛"
+   }
+  ],
+  "note": "Both start with 爫 and 冖. 又 below in 受, 心 and 夂 in 愛."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "子",
+    "meaning": "child",
+    "reading": "し",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "予",
+    "id": "k-予"
+   },
+   {
+    "characters": "了",
+    "meaning": "finish",
+    "reading": "りょう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "子 has a bar across. 予 has a small loop on top. 了 has no bar."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "貝",
+    "meaning": "shellfish",
+    "reading": "ばい",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "負",
+    "id": "k-負"
+   },
+   {
+    "characters": "員",
+    "meaning": "member",
+    "reading": "いん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "貧",
+    "id": "k-貧"
+   }
+  ],
+  "note": "All stand on 貝. ⺈ on top in 負, 口 in 員, 分 in 貧."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "羊",
+    "meaning": "sheep",
+    "reading": "よう",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "美",
+    "id": "k-美"
+   },
+   {
+    "characters": "差",
+    "id": "k-差"
+   },
+   {
+    "characters": "着",
+    "meaning": "wear",
+    "reading": "ちゃく",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "All start with a 羊 top. 大 below in 美, a slanted 工 in 差, 目 in 着."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "各",
+    "meaning": "each",
+    "reading": "かく",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "客",
+    "id": "k-客"
+   },
+   {
+    "characters": "格",
+    "id": "k-格"
+   },
+   {
+    "characters": "路",
+    "id": "k-路"
+   },
+   {
+    "characters": "落",
+    "id": "k-落"
+   }
+  ],
+  "note": "Same 各. 宀 roof in 客, 木 in 格, 足 in 路, 艹 and 氵 in 落."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "古",
+    "meaning": "old",
+    "reading": "こ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "苦",
+    "id": "k-苦"
+   },
+   {
+    "characters": "若",
+    "id": "k-若"
+   }
+  ],
+  "note": "Under 艹, 古 makes 苦, and 右 makes 若."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "遅",
+    "id": "k-遅"
+   },
+   {
+    "characters": "達",
+    "id": "k-達"
+   }
+  ],
+  "note": "Both 辶 with 羊. 尸 on top in 遅, 土 in 達."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "車",
+    "meaning": "car",
+    "reading": "しゃ",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "連",
+    "id": "k-連"
+   },
+   {
+    "characters": "軍",
+    "meaning": "army",
+    "reading": "ぐん",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "運",
+    "meaning": "carry",
+    "reading": "うん",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "連 is 車 in 辶. 運 is 軍 in 辶; 軍 is 車 under 冖."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "韋",
+    "meaning": "tanned leather radical (no. 178)",
+    "reading": "い"
+   },
+   {
+    "characters": "違",
+    "id": "k-違"
+   },
+   {
+    "characters": "偉",
+    "id": "k-偉"
+   }
+  ],
+  "note": "Same 韋. 辶 in 違, 亻 in 偉."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "遠",
+    "id": "k-遠"
+   },
+   {
+    "characters": "園",
+    "id": "k-園"
+   }
+  ],
+  "note": "Same 袁 inside. 辶 in 遠, a box 囗 in 園."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "束",
+    "id": "k-束"
+   },
+   {
+    "characters": "東",
+    "meaning": "east",
+    "reading": "とう",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "速",
+    "id": "k-速"
+   }
+  ],
+  "note": "東 has 日 in the middle, 束 has 口. 速 is 束 in 辶."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "近",
+    "meaning": "near",
+    "reading": "きん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "迎",
+    "id": "k-迎"
+   }
+  ],
+  "note": "Both in 辶. 斤 in 近, 卬 in 迎."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "良",
+    "id": "k-良"
+   },
+   {
+    "characters": "食",
+    "meaning": "eat",
+    "reading": "しょく",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "娘",
+    "id": "k-娘"
+   }
+  ],
+  "note": "食 is 良 under 人 and a bar. 娘 is 女 with 良."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "艮",
+    "meaning": "northeast (oriental zodiac)",
+    "reading": "こん"
+   },
+   {
+    "characters": "退",
+    "id": "k-退"
+   },
+   {
+    "characters": "限",
+    "id": "k-限"
+   },
+   {
+    "characters": "根",
+    "meaning": "root",
+    "reading": "こん",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 艮 (良 without its dot). 辶 in 退, 阝 in 限, 木 in 根."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "水",
+    "meaning": "water",
+    "reading": "すい",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "永",
+    "meaning": "eternity",
+    "reading": "えい",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "氷",
+    "meaning": "ice",
+    "reading": "ひょう",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "泳",
+    "id": "k-泳"
+   }
+  ],
+  "note": "永 has a dot and a hook on top of 水. 氷 has one dot at the left. 泳 is 氵 with 永."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "周",
+    "meaning": "circumference",
+    "reading": "しゅう",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "調",
+    "id": "k-調"
+   },
+   {
+    "characters": "週",
+    "meaning": "week",
+    "reading": "しゅう",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Same 周. 言 in 調, 辶 in 週."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "求",
+    "id": "k-求"
+   },
+   {
+    "characters": "球",
+    "id": "k-球"
+   },
+   {
+    "characters": "救",
+    "meaning": "rescue",
+    "reading": "きゅう",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "球 is 王 with 求. 救 is 求 with 攵."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "西",
+    "meaning": "west",
+    "reading": "せい",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "酒",
+    "id": "k-酒"
+   },
+   {
+    "characters": "配",
+    "id": "k-配"
+   }
+  ],
+  "note": "酉 has 西 on top with a box under it. 酒 is 氵 with 酉, 配 is 酉 with 己."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "楽",
+    "meaning": "comfort",
+    "reading": "がく",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "薬",
+    "id": "k-薬"
+   }
+  ],
+  "note": "薬 is 楽 under 艹."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "頂",
+    "id": "k-頂"
+   },
+   {
+    "characters": "頭",
+    "id": "k-頭"
+   },
+   {
+    "characters": "頼",
+    "id": "k-頼"
+   }
+  ],
+  "note": "All end in 頁. 丁 in 頂, 豆 in 頭, 束 in 頼."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "顔",
+    "id": "k-顔"
+   },
+   {
+    "characters": "願",
+    "id": "k-願"
+   },
+   {
+    "characters": "題",
+    "meaning": "topic",
+    "reading": "だい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "類",
+    "id": "k-類"
+   }
+  ],
+  "note": "All end in 頁. 彦 in 顔, 原 in 願, 是 in 題, 米 over 大 in 類."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "横",
+    "id": "k-横"
+   },
+   {
+    "characters": "構",
+    "id": "k-構"
+   }
+  ],
+  "note": "Both start with 木. 黄 in 横, 冓 in 構."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "単",
+    "id": "k-単"
+   },
+   {
+    "characters": "戦",
+    "id": "k-戦"
+   }
+  ],
+  "note": "戦 is 単 with 戈 halberd."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "共",
+    "id": "k-共"
+   },
+   {
+    "characters": "供",
+    "id": "k-供"
+   }
+  ],
+  "note": "供 is 亻 with 共."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "争",
+    "id": "k-争"
+   },
+   {
+    "characters": "事",
+    "meaning": "action",
+    "reading": "じ",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "争 has ⺈ on top. 事 has a bar and 口 on top, with the vertical going all the way through."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "立",
+    "meaning": "stand",
+    "reading": "りつ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "位",
+    "id": "k-位"
+   },
+   {
+    "characters": "泣",
+    "meaning": "cry",
+    "reading": "きゅう",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 立. 亻 in 位, 氵 in 泣."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "方",
+    "meaning": "direction",
+    "reading": "ほう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "放",
+    "id": "k-放"
+   },
+   {
+    "characters": "旅",
+    "meaning": "trip",
+    "reading": "りょ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "族",
+    "meaning": "tribe",
+    "reading": "ぞく",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "All start with 方. 放 adds 攵. 旅 and 族 put ⺈ over the right side, with a 衣-like shape below in 旅 and 矢 in 族."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "有",
+    "meaning": "have",
+    "reading": "ゆう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "育",
+    "id": "k-育"
+   },
+   {
+    "characters": "背",
+    "id": "k-背"
+   }
+  ],
+  "note": "All end in 月. ナ on top in 有, 亠 and 厶 in 育, 北 in 背."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "官",
+    "id": "k-官"
+   },
+   {
+    "characters": "館",
+    "meaning": "public building",
+    "reading": "かん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "追",
+    "id": "k-追"
+   },
+   {
+    "characters": "師",
+    "id": "k-師"
+   }
+  ],
+  "note": "All share the 𠂤 shape. 官 puts it under 宀, 館 adds 食, 追 puts it in 辶, 師 adds 帀."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "云",
+    "meaning": "say",
+    "reading": "うん"
+   },
+   {
+    "characters": "伝",
+    "id": "k-伝"
+   },
+   {
+    "characters": "会",
+    "meaning": "meet",
+    "reading": "かい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "雲",
+    "meaning": "cloud",
+    "reading": "うん",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 云. 亻 in 伝, 人 roof in 会, 雨 in 雲."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "重",
+    "meaning": "heavy",
+    "reading": "じゅう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "動",
+    "meaning": "move",
+    "reading": "どう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "働",
+    "id": "k-働"
+   },
+   {
+    "characters": "種",
+    "id": "k-種"
+   }
+  ],
+  "note": "動 is 重 with 力. 働 adds 亻 to 動. 種 is 禾 with 重."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "今",
+    "meaning": "now",
+    "reading": "こん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "令",
+    "meaning": "orders",
+    "reading": "れい",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "合",
+    "id": "k-合"
+   },
+   {
+    "characters": "命",
+    "id": "k-命"
+   }
+  ],
+  "note": "All under a 人 roof with a bar. フ below in 今, 卩 in 令, 口 in 合. 命 has both 口 and 卩."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "深",
+    "id": "k-深"
+   },
+   {
+    "characters": "探",
+    "id": "k-探"
+   }
+  ],
+  "note": "Same right side. 氵 in 深, 扌 in 探."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "登",
+    "id": "k-登"
+   },
+   {
+    "characters": "発",
+    "meaning": "departure",
+    "reading": "はつ",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Same 癶 on top. 豆 below in 登, 开-like legs in 発."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "度",
+    "meaning": "degrees",
+    "reading": "ど",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "渡",
+    "id": "k-渡"
+   },
+   {
+    "characters": "席",
+    "id": "k-席"
+   }
+  ],
+  "note": "Both 度 and 席 sit under 广. 又 in 度, 巾 in 席. 渡 is 氵 with 度."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "庭",
+    "id": "k-庭"
+   },
+   {
+    "characters": "座",
+    "id": "k-座"
+   }
+  ],
+  "note": "Both under 广. 廷 in 庭, 坐 (two 人 on 土) in 座."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "息",
+    "id": "k-息"
+   },
+   {
+    "characters": "思",
+    "meaning": "think",
+    "reading": "し",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "想",
+    "id": "k-想"
+   },
+   {
+    "characters": "意",
+    "meaning": "idea",
+    "reading": "い",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "All end in 心. 自 over it in 息, 田 in 思, 相 in 想, 音 in 意."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "陽",
+    "id": "k-陽"
+   },
+   {
+    "characters": "場",
+    "meaning": "location",
+    "reading": "じょう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "湯",
+    "meaning": "hot water",
+    "reading": "とう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 昜 on the right. 阝 in 陽, 土 in 場, 氵 in 湯."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "青",
+    "meaning": "blue",
+    "reading": "せい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "情",
+    "id": "k-情"
+   },
+   {
+    "characters": "晴",
+    "id": "k-晴"
+   },
+   {
+    "characters": "精",
+    "id": "k-精"
+   },
+   {
+    "characters": "清",
+    "meaning": "pure",
+    "reading": "せい",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "静",
+    "id": "k-静"
+   }
+  ],
+  "note": "Same 青. 忄 in 情, 日 in 晴, 米 in 精, 氵 in 清. 静 puts 争 on the right."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "福",
+    "id": "k-福"
+   },
+   {
+    "characters": "富",
+    "id": "k-富"
+   },
+   {
+    "characters": "副",
+    "meaning": "vice",
+    "reading": "ふく",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 畐. 礻 in 福, 宀 over it in 富, 刂 in 副."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "羊",
+    "meaning": "sheep",
+    "reading": "よう",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "洋",
+    "meaning": "western style",
+    "reading": "よう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "様",
+    "id": "k-様"
+   }
+  ],
+  "note": "洋 is 氵 with 羊. 様 has 木 with 羊 over a 水-like shape."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "音",
+    "meaning": "sound",
+    "reading": "おん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "暗",
+    "id": "k-暗"
+   },
+   {
+    "characters": "識",
+    "id": "k-識"
+   },
+   {
+    "characters": "職",
+    "id": "k-職"
+   },
+   {
+    "characters": "織",
+    "meaning": "weave",
+    "reading": "しょく",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "識, 職 and 織 share the right side; 言 in 識, 耳 in 職, 糸 in 織. 暗 is 日 with 音."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "比",
+    "meaning": "compare",
+    "reading": "ひ",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "皆",
+    "id": "k-皆"
+   },
+   {
+    "characters": "階",
+    "meaning": "floor",
+    "reading": "かい",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "皆 is 比 over 白. 階 is 阝 with 皆."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "約",
+    "id": "k-約"
+   },
+   {
+    "characters": "的",
+    "meaning": "target",
+    "reading": "てき"
+   }
+  ],
+  "note": "Same 勺. 糸 in 約, 白 in 的."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "生",
+    "meaning": "life",
+    "reading": "せい",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "性",
+    "id": "k-性"
+   },
+   {
+    "characters": "星",
+    "meaning": "star",
+    "reading": "せい",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "性 is 忄 with 生. 星 is 日 over 生."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "行",
+    "meaning": "go",
+    "reading": "こう",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "術",
+    "id": "k-術"
+   },
+   {
+    "characters": "街",
+    "meaning": "street",
+    "reading": "がい",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Both split 行 in two. 朮 in the middle of 術, 圭 in 街."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "列",
+    "id": "k-列"
+   },
+   {
+    "characters": "例",
+    "id": "k-例"
+   }
+  ],
+  "note": "例 is 亻 with 列."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "乍",
+    "meaning": "though",
+    "reading": "さ"
+   },
+   {
+    "characters": "昨",
+    "id": "k-昨"
+   },
+   {
+    "characters": "作",
+    "meaning": "make",
+    "reading": "さく",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Same 乍. 日 in 昨, 亻 in 作."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "式",
+    "id": "k-式"
+   },
+   {
+    "characters": "試",
+    "meaning": "try",
+    "reading": "し",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "試 is 言 with 式."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "免",
+    "meaning": "excuse",
+    "reading": "めん",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "勉",
+    "meaning": "exertion",
+    "reading": "べん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "晩",
+    "id": "k-晩"
+   }
+  ],
+  "note": "勉 is 免 with 力. 晩 is 日 with 免."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "正",
+    "meaning": "correct",
+    "reading": "せい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "政",
+    "id": "k-政"
+   },
+   {
+    "characters": "整",
+    "meaning": "arrange",
+    "reading": "せい",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "証",
+    "meaning": "evidence",
+    "reading": "しょう",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "政 is 正 with 攵. 整 puts 束 and 攵 over 正. 証 is 言 with 正."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "門",
+    "meaning": "gates",
+    "reading": "もん",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "開",
+    "meaning": "open",
+    "reading": "かい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "閉",
+    "id": "k-閉"
+   },
+   {
+    "characters": "間",
+    "meaning": "interval",
+    "reading": "かん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "問",
+    "meaning": "problem",
+    "reading": "もん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "聞",
+    "meaning": "hear",
+    "reading": "ぶん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "関",
+    "id": "k-関"
+   }
+  ],
+  "note": "All inside 門. 开 in 開, 才 in 閉, 日 in 間, 口 in 問, 耳 in 聞, a 天-like shape in 関."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "台",
+    "meaning": "machine",
+    "reading": "だい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "治",
+    "id": "k-治"
+   },
+   {
+    "characters": "始",
+    "meaning": "begin",
+    "reading": "し",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "治 is 氵 with 台. 始 is 女 with 台."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "寺",
+    "meaning": "temple",
+    "reading": "じ",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "時",
+    "meaning": "time",
+    "reading": "じ",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "待",
+    "meaning": "wait",
+    "reading": "たい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "持",
+    "meaning": "hold",
+    "reading": "じ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "特",
+    "meaning": "special",
+    "reading": "とく",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "等",
+    "id": "k-等"
+   },
+   {
+    "characters": "詩",
+    "meaning": "poem",
+    "reading": "し",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 寺. 日 in 時, 彳 in 待, 扌 in 持, 牛 in 特, ⺮ over it in 等, 言 in 詩."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "在",
+    "id": "k-在"
+   },
+   {
+    "characters": "存",
+    "id": "k-存"
+   }
+  ],
+  "note": "Same ナ and 丨 opening. 土 in 在, 子 in 存."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "険",
+    "id": "k-険"
+   },
+   {
+    "characters": "験",
+    "meaning": "test",
+    "reading": "けん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "検",
+    "meaning": "examine",
+    "reading": "けん",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same right side. 阝 in 険, 馬 in 験, 木 in 検."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "留",
+    "id": "k-留"
+   },
+   {
+    "characters": "貿",
+    "meaning": "trade",
+    "reading": "ぼう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same top. 田 below in 留, 貝 in 貿."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "幸",
+    "id": "k-幸"
+   },
+   {
+    "characters": "辛",
+    "meaning": "spicy",
+    "reading": "しん",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "幸 has 土 on top and two bars below; 辛 has 立 on top and one bar below."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "原",
+    "id": "k-原"
+   },
+   {
+    "characters": "源",
+    "meaning": "origin",
+    "reading": "げん",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "源 is 氵 with 原."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "則",
+    "meaning": "rule",
+    "reading": "そく",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "側",
+    "id": "k-側"
+   },
+   {
+    "characters": "測",
+    "meaning": "measure",
+    "reading": "そく",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "側 is 亻 with 則. 測 is 氵 with 則."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "果",
+    "id": "k-果"
+   },
+   {
+    "characters": "課",
+    "meaning": "section",
+    "reading": "か",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "菓",
+    "meaning": "cake",
+    "reading": "か",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "課 is 言 with 果. 菓 puts 艹 over 果."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "常",
+    "id": "k-常"
+   },
+   {
+    "characters": "堂",
+    "meaning": "hall",
+    "reading": "どう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "党",
+    "meaning": "group",
+    "reading": "とう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same top with three dots and 冖. 巾 in 常, 土 in 堂, 儿 in 党."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "説",
+    "id": "k-説"
+   },
+   {
+    "characters": "税",
+    "meaning": "tax",
+    "reading": "ぜい",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "脱",
+    "meaning": "undress",
+    "reading": "だつ",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 兑 on the right. 言 in 説, 禾 in 税, 月 in 脱."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "敬",
+    "meaning": "respect",
+    "reading": "けい",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "警",
+    "id": "k-警"
+   },
+   {
+    "characters": "驚",
+    "meaning": "surprised",
+    "reading": "きょう",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "警 puts 敬 over 言. 驚 puts 敬 over 馬."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "非",
+    "id": "k-非"
+   },
+   {
+    "characters": "悲",
+    "id": "k-悲"
+   },
+   {
+    "characters": "罪",
+    "id": "k-罪"
+   }
+  ],
+  "note": "悲 is 非 over 心. 罪 is 罒 over 非."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "祭",
+    "meaning": "festival",
+    "reading": "さい",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "察",
+    "id": "k-察"
+   },
+   {
+    "characters": "際",
+    "id": "k-際"
+   }
+  ],
+  "note": "察 is 宀 over 祭. 際 is 阝 with 祭."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "義",
+    "meaning": "righteousness",
+    "reading": "ぎ",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "議",
+    "id": "k-議"
+   },
+   {
+    "characters": "儀",
+    "meaning": "ceremony",
+    "reading": "ぎ",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "議 is 言 with 義. 儀 is 亻 with 義."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "幾",
+    "id": "k-幾"
+   },
+   {
+    "characters": "機",
+    "id": "k-機"
+   }
+  ],
+  "note": "機 is 木 with 幾."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "難",
+    "id": "k-難"
+   },
+   {
+    "characters": "漢",
+    "meaning": "chinese",
+    "reading": "かん",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Same 𦰩 shape. 隹 bird on the right in 難, 氵 on the left in 漢."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "余",
+    "id": "k-余"
+   },
+   {
+    "characters": "除",
+    "id": "k-除"
+   },
+   {
+    "characters": "途",
+    "id": "k-途"
+   }
+  ],
+  "note": "Same 余. 阝 in 除, 辶 in 途."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "到",
+    "id": "k-到"
+   },
+   {
+    "characters": "倒",
+    "id": "k-倒"
+   }
+  ],
+  "note": "倒 is 亻 with 到."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "制",
+    "id": "k-制"
+   },
+   {
+    "characters": "製",
+    "meaning": "manufacture",
+    "reading": "せい",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "製 is 制 over 衣."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "権",
+    "id": "k-権"
+   },
+   {
+    "characters": "観",
+    "id": "k-観"
+   },
+   {
+    "characters": "勧",
+    "meaning": "recommend",
+    "reading": "かん",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "歓",
+    "meaning": "delight",
+    "reading": "かん",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 雚. 木 in 権, 見 in 観, 力 in 勧, 欠 in 歓."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "次",
+    "id": "k-次"
+   },
+   {
+    "characters": "資",
+    "id": "k-資"
+   },
+   {
+    "characters": "姿",
+    "meaning": "figure",
+    "reading": "し",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "資 is 次 over 貝. 姿 is 次 over 女."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "半",
+    "meaning": "half",
+    "reading": "はん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "判",
+    "id": "k-判"
+   },
+   {
+    "characters": "伴",
+    "meaning": "accompany",
+    "reading": "はん",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "判 is 半 with 刂. 伴 is 亻 with 半."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "牛",
+    "meaning": "cow",
+    "reading": "ぎゅう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "午",
+    "meaning": "noon",
+    "reading": "ご",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "件",
+    "id": "k-件"
+   }
+  ],
+  "note": "牛 has the vertical poking through the top; 午 does not. 件 is 亻 with 牛."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "仕",
+    "meaning": "doing",
+    "reading": "し",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "任",
+    "id": "k-任"
+   },
+   {
+    "characters": "住",
+    "meaning": "dwelling",
+    "reading": "じゅう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "往",
+    "meaning": "depart",
+    "reading": "おう",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "仕 has 士, 任 has 壬, 住 has 主. 往 has 彳 in place of 亻."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "増",
+    "id": "k-増"
+   },
+   {
+    "characters": "層",
+    "meaning": "layer",
+    "reading": "そう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same right side. 土 in 増, 尸 over it in 層."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "責",
+    "id": "k-責"
+   },
+   {
+    "characters": "積",
+    "id": "k-積"
+   },
+   {
+    "characters": "績",
+    "meaning": "exploits",
+    "reading": "せき",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "積 is 禾 with 責. 績 is 糸 with 責."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "及",
+    "meaning": "reach",
+    "reading": "きゅう",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "吸",
+    "id": "k-吸"
+   },
+   {
+    "characters": "級",
+    "meaning": "level",
+    "reading": "きゅう",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "吸 is 口 with 及. 級 is 糸 with 及."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "憂",
+    "meaning": "grief",
+    "reading": "ゆう",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "優",
+    "id": "k-優"
+   }
+  ],
+  "note": "優 is 亻 with 憂."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "与",
+    "id": "k-与"
+   },
+   {
+    "characters": "写",
+    "meaning": "copy",
+    "reading": "しゃ",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "写 puts 冖 over a 与-like shape."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "五",
+    "meaning": "five",
+    "reading": "ご",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "互",
+    "id": "k-互"
+   }
+  ],
+  "note": "五 has a vertical stroke from the top bar down; 互 has two angled strokes between its bars instead."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "京",
+    "meaning": "capital",
+    "reading": "きょう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "景",
+    "id": "k-景"
+   },
+   {
+    "characters": "涼",
+    "meaning": "cool",
+    "reading": "りょう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "景 is 日 over 京. 涼 is 氵 with 京."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "捕",
+    "id": "k-捕"
+   },
+   {
+    "characters": "補",
+    "meaning": "supplement",
+    "reading": "ほ",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 甫. 扌 in 捕, 衤 in 補."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "召",
+    "meaning": "call",
+    "reading": "しょう",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "招",
+    "id": "k-招"
+   },
+   {
+    "characters": "紹",
+    "meaning": "introduce",
+    "reading": "しょう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "招 is 扌 with 召. 紹 is 糸 with 召."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "通",
+    "meaning": "pass through",
+    "reading": "つう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "痛",
+    "id": "k-痛"
+   }
+  ],
+  "note": "Same 甬. 辶 in 通, 疒 sickness in 痛."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "米",
+    "id": "k-米"
+   },
+   {
+    "characters": "迷",
+    "id": "k-迷"
+   }
+  ],
+  "note": "迷 is 米 in 辶."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "奴",
+    "meaning": "dude",
+    "reading": "ど",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "努",
+    "id": "k-努"
+   },
+   {
+    "characters": "怒",
+    "id": "k-怒"
+   }
+  ],
+  "note": "努 is 奴 over 力. 怒 is 奴 over 心."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "腹",
+    "id": "k-腹"
+   },
+   {
+    "characters": "複",
+    "meaning": "duplicate",
+    "reading": "ふく",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "復",
+    "meaning": "restore",
+    "reading": "ふく",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 复. 月 in 腹, 衤 in 複, 彳 in 復."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "帰",
+    "meaning": "return",
+    "reading": "き",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "婦",
+    "id": "k-婦"
+   },
+   {
+    "characters": "掃",
+    "meaning": "sweep",
+    "reading": "そう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 帚 on the right. 刂-like strokes in 帰, 女 in 婦, 扌 in 掃."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "奇",
+    "meaning": "odd",
+    "reading": "き",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "寄",
+    "id": "k-寄"
+   }
+  ],
+  "note": "寄 is 宀 over 奇."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "不",
+    "meaning": "not",
+    "reading": "ふ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "否",
+    "id": "k-否"
+   },
+   {
+    "characters": "杯",
+    "id": "k-杯"
+   }
+  ],
+  "note": "否 is 不 over 口. 杯 is 木 with 不."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "布",
+    "meaning": "cloth",
+    "reading": "ふ",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "怖",
+    "id": "k-怖"
+   }
+  ],
+  "note": "怖 is 忄 with 布."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "起",
+    "meaning": "wake up",
+    "reading": "き",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "越",
+    "id": "k-越"
+   }
+  ],
+  "note": "Same 走. 己 in 起, 戉 in 越."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "以",
+    "meaning": "from",
+    "reading": "い",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "似",
+    "id": "k-似"
+   }
+  ],
+  "note": "似 is 亻 with 以."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "人",
+    "meaning": "person",
+    "reading": "じん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "入",
+    "meaning": "enter",
+    "reading": "にゅう",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "込",
+    "id": "k-込"
+   }
+  ],
+  "note": "人 has the left stroke longer; 入 has the right stroke longer. 込 is 入 in 辶."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "暮",
+    "id": "k-暮"
+   },
+   {
+    "characters": "墓",
+    "meaning": "grave",
+    "reading": "ぼ",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "幕",
+    "meaning": "curtain",
+    "reading": "まく",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 莫 on top. 日 below in 暮, 土 in 墓, 巾 in 幕."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "皮",
+    "meaning": "skin",
+    "reading": "ひ",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "彼",
+    "id": "k-彼"
+   },
+   {
+    "characters": "破",
+    "id": "k-破"
+   },
+   {
+    "characters": "波",
+    "meaning": "wave",
+    "reading": "は",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "疲",
+    "id": "k-疲"
+   }
+  ],
+  "note": "Same 皮. 彳 in 彼, 石 in 破, 氵 in 波, 疒 in 疲."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "無",
+    "meaning": "nothing",
+    "reading": "む"
+   },
+   {
+    "characters": "舞",
+    "id": "k-舞"
+   }
+  ],
+  "note": "舞 has 無 on top with 舛 below in place of 灬."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "包",
+    "meaning": "wrap",
+    "reading": "ほう",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "抱",
+    "id": "k-抱"
+   }
+  ],
+  "note": "抱 is 扌 with 包."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "者",
+    "meaning": "someone",
+    "reading": "しゃ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "緒",
+    "id": "k-緒"
+   },
+   {
+    "characters": "著",
+    "meaning": "author",
+    "reading": "ちょ",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "都",
+    "id": "k-都"
+   }
+  ],
+  "note": "緒 is 糸 with 者. 著 is 艹 over 者. 都 is 者 with 阝."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "偶",
+    "id": "k-偶"
+   },
+   {
+    "characters": "遇",
+    "meaning": "treatment",
+    "reading": "ぐう",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 禺. 亻 in 偶, 辶 in 遇."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "害",
+    "id": "k-害"
+   },
+   {
+    "characters": "割",
+    "id": "k-割"
+   }
+  ],
+  "note": "割 is 害 with 刂."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "元",
+    "meaning": "origin",
+    "reading": "げん",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "完",
+    "id": "k-完"
+   },
+   {
+    "characters": "院",
+    "meaning": "institution",
+    "reading": "いん",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "完 is 宀 over 元. 院 is 阝 with 完."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "己",
+    "meaning": "oneself",
+    "reading": "こ",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "記",
+    "id": "k-記"
+   },
+   {
+    "characters": "紀",
+    "meaning": "account",
+    "reading": "き",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 己. 言 in 記, 糸 in 紀."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "訪",
+    "id": "k-訪"
+   },
+   {
+    "characters": "防",
+    "meaning": "prevent",
+    "reading": "ぼう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 方 on the right. 言 in 訪, 阝 in 防."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "計",
+    "meaning": "measure",
+    "reading": "けい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "許",
+    "id": "k-許"
+   }
+  ],
+  "note": "Both have 言 on the left. 十 on the right in 計, 午 in 許."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "炎",
+    "meaning": "flame",
+    "reading": "えん",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "談",
+    "id": "k-談"
+   }
+  ],
+  "note": "談 is 言 with 炎."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "忍",
+    "meaning": "endure",
+    "reading": "にん",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "認",
+    "id": "k-認"
+   }
+  ],
+  "note": "認 is 言 with 忍."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "経",
+    "id": "k-経"
+   },
+   {
+    "characters": "軽",
+    "meaning": "lightweight",
+    "reading": "けい",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 圣 on the right. 糸 in 経, 車 in 軽."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "色",
+    "meaning": "color",
+    "reading": "しょく",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "絶",
+    "id": "k-絶"
+   }
+  ],
+  "note": "絶 is 糸 with 色."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "消",
+    "id": "k-消"
+   },
+   {
+    "characters": "削",
+    "meaning": "whittle down",
+    "reading": "さく",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 肖. 氵 in 消, 刂 in 削."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "熱",
+    "id": "k-熱"
+   },
+   {
+    "characters": "勢",
+    "meaning": "force",
+    "reading": "せい",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 埶 on top. 灬 below in 熱, 力 in 勢."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "然",
+    "id": "k-然"
+   },
+   {
+    "characters": "燃",
+    "meaning": "burn",
+    "reading": "ねん",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "燃 is 火 with 然."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "苗",
+    "meaning": "seedling",
+    "reading": "びょう",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "猫",
+    "id": "k-猫"
+   },
+   {
+    "characters": "描",
+    "meaning": "draw",
+    "reading": "びょう",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 苗. 犭 in 猫, 扌 in 描."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "老",
+    "id": "k-老"
+   },
+   {
+    "characters": "考",
+    "meaning": "think",
+    "reading": "こう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "孝",
+    "meaning": "filial piety",
+    "reading": "こう"
+   }
+  ],
+  "note": "Same 耂 on top. 匕 below in 老, 丂 in 考, 子 in 孝."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "能",
+    "id": "k-能"
+   },
+   {
+    "characters": "態",
+    "meaning": "appearance",
+    "reading": "たい",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "態 is 能 over 心."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "早",
+    "meaning": "early",
+    "reading": "そう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "草",
+    "id": "k-草"
+   }
+  ],
+  "note": "草 is 艹 over 早."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "才",
+    "id": "k-才"
+   },
+   {
+    "characters": "材",
+    "meaning": "lumber",
+    "reading": "ざい",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "財",
+    "id": "k-財"
+   }
+  ],
+  "note": "Same 才 on the right. 木 in 材, 貝 in 財."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "兆",
+    "meaning": "omen",
+    "reading": "ちょう",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "逃",
+    "id": "k-逃"
+   },
+   {
+    "characters": "挑",
+    "meaning": "challenge",
+    "reading": "ちょう",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 兆. 辶 in 逃, 扌 in 挑."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "適",
+    "id": "k-適"
+   },
+   {
+    "characters": "敵",
+    "meaning": "enemy",
+    "reading": "てき",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 啇. 辶 in 適, 攵 in 敵."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "化",
+    "id": "k-化"
+   },
+   {
+    "characters": "花",
+    "meaning": "flower",
+    "reading": "か",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "靴",
+    "id": "k-靴"
+   }
+  ],
+  "note": "化 under 艹 in 花, beside 革 in 靴."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "系",
+    "meaning": "lineage",
+    "reading": "けい",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "係",
+    "id": "k-係"
+   }
+  ],
+  "note": "係 is 亻 with 系."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "令",
+    "meaning": "orders",
+    "reading": "れい",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "冷",
+    "id": "k-冷"
+   }
+  ],
+  "note": "冷 is 冫 with 令."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "君",
+    "id": "k-君"
+   },
+   {
+    "characters": "群",
+    "meaning": "flock",
+    "reading": "ぐん",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "群 is 君 with 羊."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "変",
+    "id": "k-変"
+   },
+   {
+    "characters": "恋",
+    "meaning": "romance",
+    "reading": "れん",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 亦 on top. 夂 below in 変, 心 in 恋."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "平",
+    "id": "k-平"
+   },
+   {
+    "characters": "半",
+    "meaning": "half",
+    "reading": "はん",
+    "jlpt": "N5"
+   }
+  ],
+  "note": "平 starts with a bar above the two dots; 半 starts with the dots."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "走",
+    "meaning": "run",
+    "reading": "そう",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "徒",
+    "id": "k-徒"
+   }
+  ],
+  "note": "徒 is 彳 with 走."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "待",
+    "meaning": "wait",
+    "reading": "たい",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "得",
+    "id": "k-得"
+   }
+  ],
+  "note": "Both start with 彳. 寺 in 待, 旦 over 寸 in 得."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "今",
+    "meaning": "now",
+    "reading": "こん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "念",
+    "id": "k-念"
+   }
+  ],
+  "note": "念 is 今 over 心."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "咸",
+    "meaning": "all",
+    "reading": "かん"
+   },
+   {
+    "characters": "感",
+    "id": "k-感"
+   },
+   {
+    "characters": "減",
+    "meaning": "decrease",
+    "reading": "げん",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "Same 咸. 心 under it in 感, 氵 beside it in 減."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "成",
+    "id": "k-成"
+   },
+   {
+    "characters": "城",
+    "meaning": "castle",
+    "reading": "じょう",
+    "jlpt": "N2"
+   }
+  ],
+  "note": "城 is 土 with 成."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "丁",
+    "meaning": "street",
+    "reading": "ちょう",
+    "jlpt": "N1"
+   },
+   {
+    "characters": "打",
+    "id": "k-打"
+   },
+   {
+    "characters": "町",
+    "meaning": "town",
+    "reading": "ちょう",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Same 丁. 扌 in 打, 田 in 町."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "昔",
+    "id": "k-昔"
+   },
+   {
+    "characters": "借",
+    "meaning": "borrow",
+    "reading": "しゃく",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "借 is 亻 with 昔."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "其",
+    "meaning": "that",
+    "reading": "き"
+   },
+   {
+    "characters": "期",
+    "id": "k-期"
+   },
+   {
+    "characters": "基",
+    "meaning": "foundation",
+    "reading": "き",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 其. 月 in 期, 土 below in 基."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "残",
+    "id": "k-残"
+   },
+   {
+    "characters": "浅",
+    "meaning": "shallow",
+    "reading": "せん",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "銭",
+    "meaning": "coin",
+    "reading": "せん",
+    "jlpt": "N1"
+   }
+  ],
+  "note": "Same 戋. 歹 in 残, 氵 in 浅, 金 in 銭."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "去",
+    "meaning": "past",
+    "reading": "きょ",
+    "jlpt": "N4"
+   },
+   {
+    "characters": "法",
+    "id": "k-法"
+   }
+  ],
+  "note": "法 is 氵 with 去."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "先",
+    "meaning": "previous",
+    "reading": "せん",
+    "jlpt": "N5"
+   },
+   {
+    "characters": "洗",
+    "id": "k-洗"
+   }
+  ],
+  "note": "洗 is 氵 with 先."
+ },
+ {
+  "kanji": [
+   {
+    "characters": "占",
+    "meaning": "fortune",
+    "reading": "せん",
+    "jlpt": "N2"
+   },
+   {
+    "characters": "点",
+    "id": "k-点"
+   },
+   {
+    "characters": "店",
+    "meaning": "shop",
+    "reading": "てん",
+    "jlpt": "N4"
+   }
+  ],
+  "note": "Same 占. 灬 below in 点, 广 over it in 店."
+ }
+]

@@ -18,6 +18,17 @@ That dataset is itself built from:
 - **WaniKani** level and radical data, © [Tofugu LLC](https://www.wanikani.com/).
   Used here for ordering and mnemonic hints only.
 
+## Similar kanji
+
+The look-alike groups in `content/sources/similar_kanji.json` were picked by
+hand, using as candidates the kanji similarity sets (stroke edit distance and
+radical overlap) and White Rabbit JLPT 3 flashcard pairs released by
+**[Lars Yencken](https://lars.yencken.org/datasets/kanji-confusion/)** under
+[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), from Yencken, L.
+(2010), *Orthographic support for passing the reading hurdle in Japanese*, PhD
+thesis, University of Melbourne. The groups and their notes were written for
+this project.
+
 ## Vocabulary
 
 **[jamsinclair/open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks)** —

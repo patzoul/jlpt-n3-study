@@ -707,6 +707,10 @@ def main():
     )
     print(f'\n{max_level} levels, {KANJI_PER_LEVEL} kanji each')
 
+    import similar
+    if similar.build():
+        raise SystemExit('similar_kanji.json needs fixing; see above.')
+
 
 if __name__ == '__main__':
     main()

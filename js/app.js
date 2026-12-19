@@ -1,7 +1,11 @@
 import {
   loadContent, allSubjects, getSubject, getManifest, isUnlocked, blockingKanji,
   levelProgress, questionsFor, aliasIds, applyMeaningEdits, lessonOrder,
+  similarGroups,
 } from './content.js';
+import {
+  filterGroups, lookalikesOf, similarGroupsHtml,
+} from './similar-view.js';
 import { checkAnswer, answersFor } from './answer.js';
 import {
   STAGE_GROUPS, GURU, BURNED, applyReview, startSubject, isDue, stageName,
@@ -20,7 +24,7 @@ const state = {
   streak: { count: 0, lastDate: null },
   daily: { newStarted: 0, reviewsDone: 0 },
   session: null,
-  browse: { type: 'all', level: 'all', stage: 'all', query: '' },
+  browse: { type: 'all', level: 'all', stage: 'all', query: '', similar: false },
 };
 
 // --------------------------------------------------------------- utilities
@@ -715,6 +719,16 @@ function subjectDetail(subject) {
           </p>`).join('')
       }</div>`);
     }
+    const lookalikes = lookalikesOf(similarGroups(), subject.characters);
+    if (lookalikes.length) {
+      parts.push(`<div class="examples"><p class="detail-head">Easy to mix up with</p>
+        <p class="lookalikes">${lookalikes.map((member) => {
+          const meaning = member.id ? getSubject(member.id)?.primaryMeaning : member.meaning;
+          return `<span class="lookalike"><span class="jp">${escapeHtml(member.characters)}</span> ${escapeHtml(meaning || '')}</span>`;
+        }).join('')}</p>
+        ${sessionInProgress() ? '' : `<button type="button" class="link" data-similar="${escapeHtml(subject.characters)}">Compare them</button>`}
+      </div>`);
+    }
   }
 
   if (subject.type === 'vocabulary') {
@@ -765,6 +779,14 @@ function subjectDetail(subject) {
  * because the details are redrawn by several views.
  */
 function onMeaningEditClick(event) {
+  const compare = event.target.closest('[data-similar]');
+  if (compare) {
+    // Offered outside sessions only: leaving one drops its unsaved answers.
+    if (!sessionInProgress()) {
+      showSimilar(compare.dataset.similar);
+    }
+    return;
+  }
   const button = event.target.closest('[data-edit]');
   const detail = button && button.closest('.subject-detail');
   if (!detail) {
@@ -1003,8 +1025,9 @@ function summaryView(session) {
 
 function renderBrowse(root) {
   const manifest = getManifest();
-  const { type, level, stage, query } = state.browse;
+  const { type, level, stage, query, similar } = state.browse;
   const needle = query.trim().toLowerCase();
+  const groups = similar ? filterGroups(similarGroups(), getSubject, { level, query }) : [];
 
   const items = allSubjects().filter((subject) => {
     if (type !== 'all' && subject.type !== type) return false;
@@ -1044,7 +1067,16 @@ function renderBrowse(root) {
       <label class="grow">Search
         <input type="search" data-filter="query" value="${escapeHtml(query)}" placeholder="kanji, reading or meaning" />
       </label>
+      <button type="button" class="${similar ? 'primary' : 'secondary'} browse-mode" data-browse-similar
+              aria-pressed="${similar}">Similar kanji</button>
     </div>
+    ${similar ? `
+    <p class="muted">${groups.length} ${groups.length === 1 ? 'group' : 'groups'} of kanji that are easy to mix up, each with a note on how to
+      tell them apart. Tap one to see its card. Type and stage do not apply here.</p>
+    ${similarGroupsHtml(groups, {
+      progressOf: (id) => state.progress.get(id),
+      stageLabel: stageGroup,
+    })}` : `
     <p class="muted">${items.length} items</p>
     <div class="browse-grid">
       ${items.slice(0, 300).map((subject) => {
@@ -1057,7 +1089,7 @@ function renderBrowse(root) {
         </button>`;
       }).join('')}
     </div>
-    ${items.length > 300 ? `<p class="muted">Showing the first 300 of ${items.length}. Narrow the filters to see more.</p>` : ''}
+    ${items.length > 300 ? `<p class="muted">Showing the first 300 of ${items.length}. Narrow the filters to see more.</p>` : ''}`}
   </section>
   <section class="card" id="browseDetail" hidden></section>`;
 
@@ -1074,9 +1106,28 @@ function renderBrowse(root) {
     });
   });
 
+  root.querySelector('[data-browse-similar]').addEventListener('click', () => {
+    state.browse.similar = !state.browse.similar;
+    if (state.browse.similar && state.browse.query) {
+      state.browse.query = '';   // a search for one item rarely names its group
+    }
+    renderBrowse(root);
+  });
+
   root.querySelectorAll('[data-subject]').forEach((button) => {
     button.addEventListener('click', () => showSubjectDetail(button.dataset.subject));
   });
+}
+
+/** Browse's look-alike groups, opened on the ones holding `characters`. */
+function showSimilar(characters) {
+  state.browse = { ...state.browse, similar: true, level: 'all', query: characters };
+  state.session = null;
+  if (location.hash === '#browse') {
+    render();
+  } else {
+    location.hash = 'browse';
+  }
 }
 
 function showSubjectDetail(id) {
