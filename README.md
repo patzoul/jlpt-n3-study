@@ -151,6 +151,14 @@ kanji first reached Guru. The estimate for all the levels uses the average of
 your last five finished ones, or your daily new-card allowance before any is
 finished.
 
+## Boost
+
+On a day with more time, **Boost +5** on the dashboard or the Lessons tab
+adds one lesson (the lesson size in Settings) to today's new-card allowance.
+Press it again for more. The setting itself is untouched, so tomorrow the
+allowance is back to normal. The boost syncs between devices. Reviews cannot
+be boosted: a card only comes back when its interval is up.
+
 ## Similar kanji
 
 Browse has a **Similar kanji** button that lists groups of kanji that are easy
@@ -250,7 +258,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-83 tests, no dependencies beyond Node:
+84 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),

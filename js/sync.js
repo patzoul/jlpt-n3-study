@@ -130,12 +130,17 @@ export function mergeState(local, remote) {
   const daily = { ...(local.daily || {}) };
   for (const [date, counts] of Object.entries(remote.daily || {})) {
     const mine = daily[date];
-    daily[date] = mine
-      ? {
-          newStarted: Math.max(mine.newStarted || 0, counts.newStarted || 0),
-          reviewsDone: Math.max(mine.reviewsDone || 0, counts.reviewsDone || 0),
-        }
-      : counts;
+    if (!mine) {
+      daily[date] = counts;
+      continue;
+    }
+    daily[date] = {
+      newStarted: Math.max(mine.newStarted || 0, counts.newStarted || 0),
+      reviewsDone: Math.max(mine.reviewsDone || 0, counts.reviewsDone || 0),
+    };
+    // A boost only grows during its day, so the larger one is the latest.
+    const boost = Math.max(mine.boost || 0, counts.boost || 0);
+    if (boost) daily[date].boost = boost;
   }
 
   const localStreak = local.streak || { count: 0, lastDate: null };

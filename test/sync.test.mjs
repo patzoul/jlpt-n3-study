@@ -173,3 +173,10 @@ test('edited meanings merge card by card, the later edit winning', () => {
   assert.equal(merged.changed, true);
   assert.equal(mergeState(merged, remote).changed, false, 'nothing new the second time');
 });
+
+test("a day's boost syncs, taking the larger one", () => {
+  const local = base({ daily: { '2026-08-01': { newStarted: 15, reviewsDone: 20, boost: 5 } } });
+  const remote = base({ daily: { '2026-08-01': { newStarted: 12, reviewsDone: 20, boost: 10 } } });
+  assert.equal(mergeState(local, remote).daily['2026-08-01'].boost, 10);
+  assert.equal(mergeState(remote, local).daily['2026-08-01'].boost, 10);
+});

@@ -414,6 +414,8 @@ export async function applySnapshot(state) {
       daily[date] = {
         newStarted: Math.max(mine.newStarted || 0, counts.newStarted || 0),
         reviewsDone: Math.max(mine.reviewsDone || 0, counts.reviewsDone || 0),
+        // A boost only grows during its day, so the larger one is the latest.
+        boost: Math.max(mine.boost || 0, counts.boost || 0),
       };
     }
     await metaPut('daily', daily);

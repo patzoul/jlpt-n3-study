@@ -92,8 +92,13 @@ function reviewsRemainingToday() {
   return Math.max(0, state.settings.reviewsPerDay - state.daily.reviewsDone);
 }
 
+/** Today's new-card allowance: the daily setting plus any boost for today. */
+function newAllowanceToday() {
+  return state.settings.newPerDay + (state.daily.boost || 0);
+}
+
 function lessonsRemainingToday() {
-  return Math.max(0, state.settings.newPerDay - state.daily.newStarted);
+  return Math.max(0, newAllowanceToday() - state.daily.newStarted);
 }
 
 function nextReviewTime() {
@@ -443,7 +448,7 @@ function dashboardView() {
   return `
   <section class="grid stats-grid">
     ${statCard('Reviews due', Math.min(due, reviewCap), due > reviewCap ? `${due} due, ${reviewCap} left in today's cap` : `next ${relativeTime(next)}`)}
-    ${statCard('Lessons ready', Math.min(lessons, lessonCap), `${lessonCap} of ${state.settings.newPerDay} new left today`)}
+    ${statCard('Lessons ready', Math.min(lessons, lessonCap), `${lessonCap} of ${newAllowanceToday()} new left today${state.daily.boost ? ` (boosted +${state.daily.boost})` : ''}`)}
     ${statCard('Level', `${state.level} / ${manifest.levels}`, `${progress.passed}/${progress.total} kanji at Guru`)}
     ${statCard('Streak', `${state.streak.count} d`, `${started} of ${total} items started`)}
   </section>
@@ -458,9 +463,11 @@ function dashboardView() {
         <button class="secondary" data-action="start-lesson" ${lessons && lessonCap ? '' : 'disabled'}>
           Learn ${Math.min(lessons, lessonCap, state.settings.lessonBatchSize) || ''}
         </button>
+        ${boostButton(lessons, lessonCap)}
       </div>
     </div>
     <p class="muted">${dashboardMessage(due, reviewCap, lessons, lessonCap, next)}</p>
+    ${boostNote()}
     <div class="bar-stack">
       ${STAGE_GROUPS.map((group) => {
         const value = counts[group];
@@ -508,7 +515,25 @@ function dashboardMessage(due, reviewCap, lessons, lessonCap, next) {
   if (!lessons && !due) {
     return `All caught up. Your next review is ${relativeTime(next)}.`;
   }
-  return `Today's new-card cap of ${state.settings.newPerDay} is used up. Next review ${relativeTime(next)}.`;
+  return `Today's new-card cap of ${newAllowanceToday()} is used up. Next review ${relativeTime(next)}. Boost to learn more today.`;
+}
+
+/**
+ * Raises today's new-card allowance by one lesson, for today only. Offered
+ * while there are unlocked cards the allowance does not reach.
+ */
+function boostButton(lessons, lessonCap) {
+  if (lessons <= lessonCap) return '';
+  return `<button class="secondary" data-action="boost" title="Adds ${state.settings.lessonBatchSize} new cards to today's allowance only">
+    Boost +${state.settings.lessonBatchSize}
+  </button>`;
+}
+
+function boostNote() {
+  const boost = state.daily.boost || 0;
+  if (!boost) return '';
+  return `<p class="muted">Boosted today by ${boost} new cards. Each new card comes back for about 4 reviews
+    over the next 4 days, so expect roughly ${boost * 4} extra reviews. Tomorrow the allowance is back to ${state.settings.newPerDay}.</p>`;
 }
 
 function buildForecast(hours) {
@@ -552,14 +577,18 @@ function lessonsView() {
   <section class="card">
     <div class="card-head">
       <h2>Lessons</h2>
-      <button class="primary" data-action="start-lesson" ${lessons.length && cap ? '' : 'disabled'}>
-        Start ${Math.min(lessons.length, cap, state.settings.lessonBatchSize)}
-      </button>
+      <div class="button-row">
+        <button class="primary" data-action="start-lesson" ${lessons.length && cap ? '' : 'disabled'}>
+          Start ${Math.min(lessons.length, cap, state.settings.lessonBatchSize)}
+        </button>
+        ${boostButton(lessons.length, cap)}
+      </div>
     </div>
     <p class="muted">
       ${lessons.length} items are unlocked and unstarted.
-      ${cap} of today's ${state.settings.newPerDay} new-card allowance is left.
+      ${cap} of today's ${newAllowanceToday()} new-card allowance is left.
     </p>
+    ${boostNote()}
     <div class="grid three">
       ${Object.entries(byType).map(([type, items]) => `
         <div class="mini-card">
@@ -1165,7 +1194,8 @@ function settingsView() {
   return `
   <section class="card">
     <h2>Daily limits</h2>
-    <p class="muted">Caps reset at midnight local time. Today: ${state.daily.newStarted} new, ${state.daily.reviewsDone} reviews.</p>
+    <p class="muted">Caps reset at midnight local time. Today: ${state.daily.newStarted} new, ${state.daily.reviewsDone} reviews${state.daily.boost ? `, boosted by ${state.daily.boost} new` : ''}.
+      Boost on the dashboard adds new cards for one day without changing these.</p>
     <div class="settings-grid">
       <label>New items per day
         <input type="number" min="0" max="200" data-setting="newPerDay" value="${s.newPerDay}" />
@@ -1486,6 +1516,11 @@ async function handleAction(action) {
       }
       break;
     }
+    case 'boost':
+      state.daily = await store.bumpDaily(todayKey(), 'boost', state.settings.lessonBatchSize);
+      render();
+      backgroundSync();
+      break;
     case 'continue':
       state.session = null;
       location.hash = 'dashboard';
