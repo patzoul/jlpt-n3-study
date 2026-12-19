@@ -101,6 +101,24 @@ export function startSubject(subjectId, type, level, now = Date.now()) {
   };
 }
 
+/** How far ahead Review ahead reaches. */
+export const AHEAD_WINDOW_MS = 12 * 3600 * 1000;
+
+/**
+ * True when a card not yet due can be reviewed ahead: it falls due within
+ * the window, and at least half of its current interval has passed. The
+ * second rule keeps a card you met minutes ago (a 4-hour first interval,
+ * say) from being asked again straight away, which would test nothing.
+ */
+export function isAheadEligible(progress, now = Date.now(), window = AHEAD_WINDOW_MS) {
+  if (!progress || progress.stage <= 0 || progress.stage >= BURNED) return false;
+  const due = progress.nextReviewAt;
+  if (due === null || due === undefined || due <= now || due - now > window) return false;
+  const since = progress.lastReviewedAt ?? progress.startedAt;
+  if (since === null || since === undefined) return true;
+  return now - since >= (due - since) / 2;
+}
+
 export function isDue(progress, now = Date.now()) {
   return (
     progress

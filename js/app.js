@@ -8,7 +8,7 @@ import {
 } from './similar-view.js';
 import { checkAnswer, answersFor } from './answer.js';
 import {
-  STAGE_GROUPS, GURU, BURNED, applyReview, startSubject, isDue, stageName,
+  STAGE_GROUPS, GURU, BURNED, applyReview, startSubject, isDue, isAheadEligible, stageName,
   stageGroup, stageInfo,
 } from './srs.js';
 import * as store from './store.js';
@@ -81,6 +81,11 @@ function dueSubjects(now = Date.now()) {
   return allSubjects().filter((subject) => isDue(state.progress.get(subject.id), now));
 }
 
+/** Cards not yet due that Review ahead may bring forward. */
+function aheadSubjects(now = Date.now()) {
+  return allSubjects().filter((subject) => isAheadEligible(state.progress.get(subject.id), now));
+}
+
 function availableLessons() {
   return allSubjects().filter(
     (subject) =>
@@ -129,12 +134,17 @@ function buildSession(mode) {
   const askReading = state.settings.askReading;
   let subjects;
 
-  if (mode === 'review') {
+  if (mode === 'review' || mode === 'ahead') {
     const cap = reviewsRemainingToday();
     if (cap <= 0) {
       return null;
     }
-    subjects = shuffle(dueSubjects()).slice(0, cap);
+    // Ahead: soonest due first, so a capped session takes the closest ones.
+    subjects = mode === 'review'
+      ? shuffle(dueSubjects()).slice(0, cap)
+      : aheadSubjects().sort((a, b) => state.progress.get(a.id).nextReviewAt
+        - state.progress.get(b.id).nextReviewAt).slice(0, cap);
+    mode = 'review';
   } else {
     const cap = Math.min(lessonsRemainingToday(), state.settings.lessonBatchSize);
     if (cap <= 0) {
@@ -464,10 +474,12 @@ function dashboardView() {
           Learn ${Math.min(lessons, lessonCap, state.settings.lessonBatchSize) || ''}
         </button>
         ${boostButton(lessons, lessonCap)}
+        ${aheadButton(due, reviewCap)}
       </div>
     </div>
     <p class="muted">${dashboardMessage(due, reviewCap, lessons, lessonCap, next)}</p>
     ${boostNote()}
+    ${aheadNote(due, reviewCap)}
     <div class="bar-stack">
       ${STAGE_GROUPS.map((group) => {
         const value = counts[group];
@@ -527,6 +539,26 @@ function boostButton(lessons, lessonCap) {
   return `<button class="secondary" data-action="boost" title="Adds ${state.settings.lessonBatchSize} new cards to today's allowance only">
     Boost +${state.settings.lessonBatchSize}
   </button>`;
+}
+
+/**
+ * Review ahead: offered once nothing is due, for cards due within 12 hours
+ * that are at least halfway through their interval. They count as normal
+ * reviews.
+ */
+function aheadButton(due, reviewCap) {
+  const ahead = due ? 0 : aheadSubjects().length;
+  if (!ahead || !reviewCap) return '';
+  return `<button class="secondary" data-action="start-ahead" title="Review cards due in the next 12 hours now">
+    Review ahead ${Math.min(ahead, reviewCap)}
+  </button>`;
+}
+
+function aheadNote(due, reviewCap) {
+  if (due || !reviewCap || !aheadSubjects().length) return '';
+  return `<p class="muted">Review ahead brings forward cards due in the next 12 hours that are at least halfway
+    to their review time. They count as normal reviews, so you reach Guru sooner, but a card answered early
+    is a little more likely to be forgotten later.</p>`;
 }
 
 function boostNote() {
@@ -623,14 +655,18 @@ function reviewsView() {
   <section class="card">
     <div class="card-head">
       <h2>Reviews</h2>
-      <button class="primary" data-action="start-review" ${due.length && cap ? '' : 'disabled'}>
-        Start ${Math.min(due.length, cap)}
-      </button>
+      <div class="button-row">
+        <button class="primary" data-action="start-review" ${due.length && cap ? '' : 'disabled'}>
+          Start ${Math.min(due.length, cap)}
+        </button>
+        ${aheadButton(due.length, cap)}
+      </div>
     </div>
     <p class="muted">
       ${due.length} items are due. Today's cap leaves room for ${cap}.
       ${state.settings.askReading ? 'Each item asks for meaning and reading.' : 'Each item asks for meaning only.'}
     </p>
+    ${aheadNote(due.length, cap)}
     <div class="grid three">
       ${Object.entries(grouped).map(([type, count]) => `
         <div class="mini-card">
@@ -1473,14 +1509,15 @@ function bindSessionEvents() {
 async function handleAction(action) {
   switch (action) {
     case 'start-review':
+    case 'start-ahead':
     case 'start-lesson': {
-      const mode = action === 'start-review' ? 'review' : 'lesson';
+      const mode = { 'start-review': 'review', 'start-ahead': 'ahead', 'start-lesson': 'lesson' }[action];
       const session = buildSession(mode);
       if (!session) {
         return;
       }
       state.session = session;
-      if (mode === 'review') {
+      if (session.mode === 'review') {
         session.current = session.queue[0];
       }
       renderSession();

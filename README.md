@@ -156,8 +156,12 @@ finished.
 On a day with more time, **Boost +5** on the dashboard or the Lessons tab
 adds one lesson (the lesson size in Settings) to today's new-card allowance.
 Press it again for more. The setting itself is untouched, so tomorrow the
-allowance is back to normal. The boost syncs between devices. Reviews cannot
-be boosted: a card only comes back when its interval is up.
+allowance is back to normal. The boost syncs between devices.
+
+Once nothing is due, **Review ahead** brings forward cards due in the next 12
+hours that are at least halfway through their interval (so a card learned
+minutes ago is not asked again). They count as normal reviews: cards reach
+Guru, and levels pass, sooner, at the cost of slightly weaker retention.
 
 ## Similar kanji
 
@@ -258,7 +262,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-84 tests, no dependencies beyond Node:
+88 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
