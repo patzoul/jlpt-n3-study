@@ -21,28 +21,55 @@ function escapeHtml(value) {
  * @param {Array} groups content/similar.json
  * @param {(id: string) => object} getSubject
  */
+function withMembers(group, index, getSubject) {
+  const members = group.kanji.map((member) => {
+    const subject = member.id ? getSubject(member.id) : null;
+    return {
+      ...member,
+      subject,
+      meaning: subject ? subject.primaryMeaning : member.meaning,
+      reading: subject ? (subject.primaryReading || subject.readingsOn?.[0] || subject.readingsKun?.[0] || '') : member.reading,
+    };
+  });
+  const levels = members.filter((m) => m.subject).map((m) => m.subject.level);
+  return { ...group, members, levels, first: Math.min(...levels), index };
+}
+
 export function filterGroups(groups, getSubject, { level = 'all', query = '' } = {}) {
   const needle = query.trim().toLowerCase();
   return groups
-    .map((group, index) => {
-      const members = group.kanji.map((member) => {
-        const subject = member.id ? getSubject(member.id) : null;
-        return {
-          ...member,
-          subject,
-          meaning: subject ? subject.primaryMeaning : member.meaning,
-          reading: subject ? (subject.primaryReading || subject.readingsOn?.[0] || subject.readingsKun?.[0] || '') : member.reading,
-        };
-      });
-      const levels = members.filter((m) => m.subject).map((m) => m.subject.level);
-      return { ...group, members, levels, first: Math.min(...levels), index };
-    })
+    .map((group, index) => withMembers(group, index, getSubject))
     .filter((group) => level === 'all' || group.levels.includes(Number(level)))
     .filter((group) => !needle || group.members.some((member) =>
       query.includes(member.characters)
       || (member.meaning || '').toLowerCase().includes(needle)
       || (member.reading || '').includes(query)))
     .sort((a, b) => a.first - b.first || a.index - b.index);
+}
+
+/**
+ * The look-alike groups of the cards missed in a session: a missed kanji's
+ * own groups, and for a missed word, the groups of each kanji it is written
+ * with. Each group comes once, in the order its card was missed, with
+ * `missed` holding the characters that brought it in.
+ *
+ * @param {Array} groups content/similar.json
+ * @param {(id: string) => object} getSubject
+ * @param {Array} missedSubjects the cards answered wrongly
+ */
+export function groupsForMissed(groups, getSubject, missedSubjects) {
+  const picked = new Map();
+  missedSubjects.forEach((subject) => {
+    if (subject.type !== 'kanji' && subject.type !== 'vocabulary') return;
+    [...subject.characters].forEach((char) => {
+      groups.forEach((group, index) => {
+        if (!group.kanji.some((member) => member.characters === char)) return;
+        if (!picked.has(index)) picked.set(index, { ...withMembers(group, index, getSubject), missed: new Set() });
+        picked.get(index).missed.add(char);
+      });
+    });
+  });
+  return [...picked.values()];
 }
 
 /** The other kanji a kanji is grouped with, for its details panel. */
@@ -59,7 +86,11 @@ export function lookalikesOf(groups, characters) {
   return [...seen.values()];
 }
 
-export function similarGroupsHtml(groups, { progressOf, stageLabel }) {
+/**
+ * `interactive: false` draws the kanji as plain tiles, for places with no
+ * details panel to open. A group's `missed` characters get outlined.
+ */
+export function similarGroupsHtml(groups, { progressOf, stageLabel, interactive = true }) {
   if (!groups.length) {
     return '<p class="muted">No look-alike groups match these filters.</p>';
   }
@@ -71,12 +102,15 @@ export function similarGroupsHtml(groups, { progressOf, stageLabel }) {
           const chip = member.subject
             ? `<span class="chip stage-${progress ? stageLabel(progress.stage) : 'unstarted'}">L${member.subject.level}</span>`
             : `<span class="chip">${escapeHtml(member.jlpt || 'other')}</span>`;
-          return `<button type="button" class="similar-kanji ${member.subject ? '' : 'outside'}"
-                    ${member.subject ? `data-subject="${escapeHtml(member.subject.id)}"` : 'disabled'}>
+          const classes = `similar-kanji ${member.subject ? '' : 'outside'} ${group.missed?.has(member.characters) ? 'missed' : ''}`;
+          const inner = `
               <span class="similar-glyph jp">${escapeHtml(member.characters)}</span>
               <span class="similar-meaning">${escapeHtml(member.meaning)}</span>
               <span class="similar-reading jp">${escapeHtml(member.reading)}</span>
-              ${chip}
+              ${chip}`;
+          if (!interactive) return `<div class="${classes}">${inner}</div>`;
+          return `<button type="button" class="${classes}"
+                    ${member.subject ? `data-subject="${escapeHtml(member.subject.id)}"` : 'disabled'}>${inner}
             </button>`;
         }).join('')}
       </div>

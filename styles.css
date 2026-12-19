@@ -629,6 +629,8 @@ button, .tab { font-family: inherit; }
 
 .similar-kanji:hover:not(:disabled) { border-color: var(--accent); }
 .similar-kanji.outside { cursor: default; border-style: dashed; }
+.similar-kanji.missed { border: 2px solid var(--bad); }
+div.similar-kanji { cursor: default; }
 .similar-kanji .chip { margin-top: 4px; }
 .similar-glyph { font-size: 58px; line-height: 1.25; font-weight: 500; }
 

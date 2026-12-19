@@ -4,7 +4,7 @@ import {
   similarGroups,
 } from './content.js';
 import {
-  filterGroups, lookalikesOf, similarGroupsHtml,
+  filterGroups, groupsForMissed, lookalikesOf, similarGroupsHtml,
 } from './similar-view.js';
 import { checkAnswer, answersFor } from './answer.js';
 import {
@@ -994,6 +994,7 @@ function summaryView(session) {
   const total = session.correct + session.incorrect;
   const accuracy = total ? Math.round((session.correct / total) * 100) : 100;
   const missed = [...session.wrong.keys()].map((id) => getSubject(id)).filter(Boolean);
+  const lookalikes = groupsForMissed(similarGroups(), getSubject, missed);
 
   return `
   <section class="card">
@@ -1014,6 +1015,14 @@ function summaryView(session) {
             <span class="chip">${session.wrong.get(subject.id)} missed</span>
           </li>`).join('')}
       </ul>` : '<p class="muted">Everything correct on the first try.</p>'}
+    ${lookalikes.length ? `
+      <h3>Easy to mix up</h3>
+      <p class="muted">Kanji you missed, or that are in words you missed, are outlined next to their look-alikes.</p>
+      ${similarGroupsHtml(lookalikes, {
+        progressOf: (id) => state.progress.get(id),
+        stageLabel: stageGroup,
+        interactive: false,
+      })}` : ''}
     <div class="button-row">
       <button class="primary" data-action="continue">Back to dashboard</button>
       ${dueSubjects().length && reviewsRemainingToday() ? '<button class="secondary" data-action="start-review">Keep reviewing</button>' : ''}

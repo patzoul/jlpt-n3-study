@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
-import { filterGroups, lookalikesOf } from '../js/similar-view.js';
+import { filterGroups, groupsForMissed, lookalikesOf } from '../js/similar-view.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (name) => JSON.parse(readFileSync(join(root, 'content', name), 'utf-8'));
@@ -53,4 +53,16 @@ test('look-alikes of a kanji gather every group it is in, once each', () => {
   assert.ok(chars.includes('欠') && chars.includes('資'));
   assert.equal(new Set(chars).size, chars.length);
   assert.ok(!chars.includes('次'));
+});
+
+test('a session summary shows the groups of missed kanji and of the kanji in missed words', () => {
+  const ta = [...kanji.values()].find((card) => card.characters === '太');
+  const word = { type: 'vocabulary', characters: '太い' };
+  const grammar = { type: 'grammar', characters: '大' };
+  const picked = groupsForMissed(groups, getSubject, [ta, word, grammar]);
+  const ids = picked.map((group) => group.kanji.map((m) => m.characters).join(''));
+  assert.equal(new Set(ids).size, ids.length, 'each group once');
+  assert.ok(picked.length >= 1 && picked.every((group) => group.missed.has('太')));
+  assert.ok(picked[0].members.every((member) => member.meaning));
+  assert.deepEqual(groupsForMissed(groups, getSubject, [grammar]), []);
 });

@@ -159,6 +159,10 @@ part that tells them apart. Look-alikes outside the N3 deck are included,
 since they are often the ones that cause the mix-up. A kanji's details also
 list what it is easily confused with. Level and search filter the groups.
 
+At the end of a review or lesson quiz, **Easy to mix up** shows the groups
+of every kanji you missed, and of every kanji in the words you missed, with
+those kanji outlined.
+
 The 186 groups are picked by hand in `content/sources/similar_kanji.json`,
 from candidates suggested by Lars Yencken's kanji similarity data. A metric
 alone pairs too many kanji that merely share a stroke count, so nothing is
@@ -246,7 +250,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-82 tests, no dependencies beyond Node:
+83 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
