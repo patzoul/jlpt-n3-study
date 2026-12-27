@@ -51,6 +51,11 @@ unioned, the more recently reviewed record wins per subject, daily counters take
 the maximum so spent allowance is not refunded, and level and streak take
 whichever is further along. `test/sync.test.mjs` pins all of that down.
 
+A device only uploads when it has something the server lacks. The server can
+hand out a copy up to a minute old, and writing that back would undo what
+another device had just uploaded. If a background sync fails, a notice above the
+tabs says why and when the last one worked.
+
 ## What is in the decks
 
 | | Count | Examples |

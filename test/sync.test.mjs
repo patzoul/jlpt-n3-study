@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { mergeState } from '../js/sync.js';
+import { addsToRemote, mergeState, timeAgo } from '../js/sync.js';
 
 const record = (id, stage, lastReviewedAt) => ({
   id, type: 'kanji', level: 1, stage, startedAt: 0, lastReviewedAt,
@@ -179,4 +179,65 @@ test("a day's boost syncs, taking the larger one", () => {
   const remote = base({ daily: { '2026-08-01': { newStarted: 12, reviewsDone: 20, boost: 10 } } });
   assert.equal(mergeState(local, remote).daily['2026-08-01'].boost, 10);
   assert.equal(mergeState(remote, local).daily['2026-08-01'].boost, 10);
+});
+
+// Uploading only what is new. The server may answer with a copy from before
+// another device's upload; sending that back would undo the upload.
+const full = () => base({
+  progress: [record('k-王', 4, 500)],
+  reviews: [answer('k-王', 500)],
+  daily: { '2026-08-01': { newStarted: 3, reviewsDone: 9 } },
+  streak: { count: 2, lastDate: '2026-08-01' },
+  settings: { newPerDay: 10 },
+  level: 4,
+  updatedAt: 100,
+  meaningEdits: { 'k-王': { meanings: ['king'], updatedAt: 50 } },
+});
+const adds = (local, remote) => addsToRemote(mergeState(local, remote), remote);
+
+test('a device with nothing new does not upload', () => {
+  assert.equal(adds(full(), full()), false);
+  assert.equal(adds(base(), full()), false, 'nor does an empty one');
+  // applySnapshot stores boost: 0 where the server copy has no boost at all.
+  const applied = full();
+  applied.daily['2026-08-01'].boost = 0;
+  assert.equal(adds(applied, full()), false);
+});
+
+test('the first device to sync uploads', () => {
+  assert.equal(adds(full(), null), true);
+});
+
+test('anything new is uploaded', () => {
+  const day = '2026-08-01';
+  const changes = {
+    'a later review': (s) => { s.progress = [record('k-王', 5, 900)]; },
+    'a new card': (s) => { s.progress.push(record('k-才', 1, 600)); },
+    'a logged answer': (s) => { s.reviews.push(answer('k-才', 600)); },
+    'a review count': (s) => { s.daily[day].reviewsDone = 10; },
+    'a lesson count': (s) => { s.daily[day].newStarted = 4; },
+    'a boost': (s) => { s.daily[day].boost = 5; },
+    'a new day': (s) => { s.daily['2026-08-02'] = { newStarted: 0, reviewsDone: 1 }; },
+    'a longer streak': (s) => { s.streak.count = 3; },
+    'a later streak': (s) => { s.streak = { count: 1, lastDate: '2026-08-05' }; },
+    'a level': (s) => { s.level = 5; },
+    'a changed setting': (s) => { s.settings.newPerDay = 20; s.updatedAt = 900; },
+    'an edited meaning': (s) => { s.meaningEdits['k-王'] = { meanings: null, updatedAt: 80 }; },
+  };
+  for (const [name, change] of Object.entries(changes)) {
+    const local = full();
+    change(local);
+    assert.equal(adds(local, full()), true, name);
+  }
+});
+
+test('the last sync time is described truthfully', () => {
+  const now = 1_800_000_000_000;
+  const minute = 60_000;
+  assert.equal(timeAgo(null, now), 'never');
+  assert.equal(timeAgo(now - 5_000, now), 'less than a minute ago');
+  assert.equal(timeAgo(now - minute, now), '1 minute ago');
+  assert.equal(timeAgo(now - 59 * minute, now), '59 minutes ago');
+  assert.equal(timeAgo(now - 60 * minute, now), '1 hour ago');
+  assert.equal(timeAgo(now - 3 * 1440 * minute, now), '3 days ago');
 });

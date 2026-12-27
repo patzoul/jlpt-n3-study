@@ -177,20 +177,96 @@ export function mergeState(local, remote) {
   };
 }
 
+/**
+ * Does the merged state hold anything the server's copy lacks?
+ *
+ * The server can hand out a copy that is up to a minute old. A device with
+ * nothing of its own to add must not write that copy back, or it would undo
+ * whatever another device uploaded in the meantime.
+ */
+export function addsToRemote(merged, remote) {
+  if (!remote) {
+    return true;
+  }
+
+  const theirs = new Map((remote.progress || []).map((record) => [record.id, record]));
+  for (const record of merged.progress) {
+    const known = theirs.get(record.id);
+    if (!known || progressTime(record) > progressTime(known)) {
+      return true;
+    }
+  }
+
+  const logged = new Set((remote.reviews || []).map(reviewKey));
+  if (merged.reviews.some((entry) => !logged.has(reviewKey(entry)))) {
+    return true;
+  }
+
+  for (const [date, counts] of Object.entries(merged.daily)) {
+    const known = (remote.daily || {})[date];
+    if (!known || ['newStarted', 'reviewsDone', 'boost'].some(
+      (field) => (counts[field] || 0) > (known[field] || 0)
+    )) {
+      return true;
+    }
+  }
+
+  const streak = remote.streak || { count: 0, lastDate: null };
+  if ((merged.streak.lastDate || '') > (streak.lastDate || '')
+    || (merged.streak.lastDate === streak.lastDate && merged.streak.count > streak.count)) {
+    return true;
+  }
+
+  if (merged.level > (remote.level || 1)) {
+    return true;
+  }
+
+  const settings = remote.settings || {};
+  if (Object.entries(merged.settings || {}).some(([name, value]) => settings[name] !== value)) {
+    return true;
+  }
+
+  return Object.entries(merged.meaningEdits).some(([id, edit]) => {
+    const known = (remote.meaningEdits || {})[id];
+    return !known || (edit.updatedAt || 0) > (known.updatedAt || 0);
+  });
+}
+
+/** How long ago a sync happened, in words. */
+export function timeAgo(timestamp, now = Date.now()) {
+  if (!timestamp) {
+    return 'never';
+  }
+  const minutes = Math.floor((now - timestamp) / 60000);
+  if (minutes < 1) {
+    return 'less than a minute ago';
+  }
+  const [value, unit] = minutes < 60 ? [minutes, 'minute']
+    : minutes < 1440 ? [Math.floor(minutes / 60), 'hour']
+      : [Math.floor(minutes / 1440), 'day'];
+  return `${value} ${unit}${value === 1 ? '' : 's'} ago`;
+}
+
 // ------------------------------------------------------------------ transport
 
 async function request(endpoint, id, method, body) {
   const url = `${endpoint.replace(/\/$/, '')}/state/${id}`;
-  const response = await fetch(url, {
-    method,
-    body,
-    headers: body ? { 'Content-Type': 'application/octet-stream' } : undefined,
-  });
+  let response;
+  try {
+    response = await fetch(url, {
+      method,
+      body,
+      headers: body ? { 'Content-Type': 'application/octet-stream' } : undefined,
+    });
+  } catch (error) {
+    // The browser's own wording ("Load failed" on an iPhone) explains nothing.
+    throw new Error('Could not reach the sync server. Check your internet connection.');
+  }
   if (response.status === 404) {
     return null;
   }
   if (!response.ok) {
-    throw new Error(`Sync server returned ${response.status}`);
+    throw new Error(`Sync server returned ${response.status}.`);
   }
   return response;
 }
@@ -237,7 +313,7 @@ export function isConfigured(config) {
 }
 
 /**
- * Pull, merge, save locally, push the merged result back.
+ * Pull, merge, save locally, and push the result back if it adds anything.
  * Returns a short summary for the UI.
  */
 export async function sync() {
@@ -267,20 +343,22 @@ export async function sync() {
     await store.applySnapshot(merged);
   }
 
-  const payload = await encrypt(key, {
-    progress: merged.progress,
-    reviews: merged.reviews,
-    daily: merged.daily,
-    streak: merged.streak,
-    settings: merged.settings,
-    level: merged.level,
-    meaningEdits: merged.meaningEdits,
-    updatedAt: Date.now(),
-  });
-  if (payload.byteLength > MAX_PAYLOAD_BYTES) {
-    throw new Error('Your history is too large to sync in one request.');
+  if (addsToRemote(merged, remote)) {
+    const payload = await encrypt(key, {
+      progress: merged.progress,
+      reviews: merged.reviews,
+      daily: merged.daily,
+      streak: merged.streak,
+      settings: merged.settings,
+      level: merged.level,
+      meaningEdits: merged.meaningEdits,
+      updatedAt: Date.now(),
+    });
+    if (payload.byteLength > MAX_PAYLOAD_BYTES) {
+      throw new Error('Your history is too large to sync in one request.');
+    }
+    await request(config.endpoint, id, 'PUT', payload);
   }
-  await request(config.endpoint, id, 'PUT', payload);
 
   const syncedAt = Date.now();
   await store.saveSyncConfig({ ...config, lastSyncedAt: syncedAt });
@@ -293,7 +371,10 @@ export async function sync() {
   };
 }
 
-/** Fire-and-forget sync used after a study session; never throws. */
+/**
+ * Background sync, used after a study session; never throws. A failure comes
+ * back as { error } so the app can say so instead of looking up to date.
+ */
 export async function syncQuietly() {
   try {
     const config = await store.getSyncConfig();
@@ -303,6 +384,6 @@ export async function syncQuietly() {
     return await sync();
   } catch (error) {
     console.warn('Background sync failed; will retry later.', error);
-    return null;
+    return { error: error.message };
   }
 }

@@ -25,6 +25,7 @@ const state = {
   streak: { count: 0, lastDate: null },
   daily: { newStarted: 0, reviewsDone: 0 },
   session: null,
+  syncError: null,
   browse: { type: 'all', level: 'all', stage: 'all', query: '', similar: false },
 };
 
@@ -351,7 +352,8 @@ function backgroundSync() {
       pulled = pulled || Boolean(result && result.pulledChanges);
     } while (syncRequestedAgain);
 
-    if (result) {
+    state.syncError = result?.error || null;
+    if (result && !result.error) {
       await hydrate();
       // Redraw only between sessions; doing it mid-answer would wipe what is
       // being typed. A session picks up the merged state as it goes anyway.
@@ -359,11 +361,57 @@ function backgroundSync() {
         render();
       }
     }
+    showSyncState();
     return result;
   })().finally(() => {
     syncInFlight = null;
   });
   return syncInFlight;
+}
+
+function lastSyncedText() {
+  const at = state.syncConfig?.lastSyncedAt;
+  if (!at) {
+    return 'never';
+  }
+  const when = new Date(at).toLocaleString([], {
+    day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit',
+  });
+  return `${sync.timeAgo(at)} (${when})`;
+}
+
+/**
+ * Say so when sync is failing, and keep the time of the last one current.
+ * Only touches its own elements, so it never disturbs what is being typed,
+ * and waits for a session to end rather than shifting the page mid-answer.
+ */
+function showSyncState() {
+  if (sessionInProgress()) {
+    return;
+  }
+  const failing = Boolean(state.syncError && state.syncConfig);
+  const onSettings = location.hash === '#settings' && !state.session;
+
+  // Settings shows the error beside the sync buttons instead.
+  const notice = $('#syncNotice');
+  notice.hidden = !failing || onSettings;
+  $('#syncNoticeText').textContent = failing
+    ? `Not syncing: ${state.syncError} Last synced ${lastSyncedText()}. `
+      + 'Your progress is saved on this device.'
+    : '';
+
+  const last = $('#lastSynced');
+  if (last) {
+    last.textContent = lastSyncedText();
+  }
+  const status = $('#syncStatus');
+  if (status && failing) {
+    status.textContent = state.syncError;
+    status.className = 'muted bad';
+  } else if (status?.classList.contains('bad')) {
+    status.textContent = '';
+    status.className = 'muted';
+  }
 }
 
 /**
@@ -420,6 +468,7 @@ function render() {
   });
   $('#levelBadge').textContent = `Level ${state.level}`;
   document.body.classList.toggle('hide-furigana', !state.settings.showFurigana);
+  showSyncState();
 
   const root = $('#view');
   if (state.session) {
@@ -1322,13 +1371,9 @@ function settingsView() {
     ${state.syncConfig
       ? `<p class="muted">
            Connected to <code>${escapeHtml(state.syncConfig.endpoint)}</code>.
-           Last synced ${escapeHtml(
-             state.syncConfig.lastSyncedAt
-               ? relativeTime(state.syncConfig.lastSyncedAt).replace('in ', '') + ' ago'
-               : 'never'
-           )}.
+           Last synced <span id="lastSynced">${escapeHtml(lastSyncedText())}</span>.
          </p>
-         <p id="syncStatus" class="muted"></p>
+         <p id="syncStatus" class="muted ${state.syncError ? 'bad' : ''}">${escapeHtml(state.syncError || '')}</p>
          <div class="button-row">
            <button class="primary" data-action="sync-now">Sync now</button>
            <button class="secondary" data-action="sync-off">Disconnect</button>
@@ -1418,6 +1463,7 @@ function bindSettings() {
     try {
       await sync.configure({ endpoint, passphrase });
       const result = await sync.sync();
+      state.syncError = null;
       await hydrate();
       render();
       syncStatus(
@@ -1432,6 +1478,7 @@ function bindSettings() {
     syncStatus('Syncing…');
     try {
       const result = await sync.sync();
+      state.syncError = null;
       await hydrate();
       render();
       syncStatus(
@@ -1441,7 +1488,8 @@ function bindSettings() {
         'ok'
       );
     } catch (error) {
-      syncStatus(error.message, 'bad');
+      state.syncError = error.message;
+      showSyncState();
     }
   });
 
@@ -1450,6 +1498,7 @@ function bindSettings() {
       return;
     }
     await sync.disable();
+    state.syncError = null;
     await hydrate();
     render();
   });

@@ -803,3 +803,15 @@ pre {
 
 .level-boost { margin-top: 12px; }
 .level-boost button { margin-top: 8px; }
+
+/* Shown above every tab while sync is failing. */
+.sync-notice {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--bad) 50%, var(--line));
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: 14px;
+}
+.sync-notice[hidden] { display: none; }
+.sync-notice a { color: var(--accent); }
