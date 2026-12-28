@@ -56,6 +56,10 @@ hand out a copy up to a minute old, and writing that back would undo what
 another device had just uploaded. If a background sync fails, a notice above the
 tabs says why and when the last one worked.
 
+A mistyped passphrase is not an error, it just names a different record. So the
+app asks before starting a new one, and Settings shows a short matching code that
+is the same on every device sharing a record.
+
 ## What is in the decks
 
 | | Count | Examples |

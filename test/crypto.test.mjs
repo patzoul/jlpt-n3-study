@@ -8,7 +8,7 @@ if (!globalThis.crypto) {
   globalThis.crypto = webcrypto;
 }
 
-const { deriveCredentials, encrypt, decrypt } = await import('../js/sync.js');
+const { deriveCredentials, encrypt, decrypt, recordCode } = await import('../js/sync.js');
 
 const PASSPHRASE = 'correct horse battery staple';
 
@@ -64,4 +64,26 @@ test('tampered ciphertext is rejected rather than silently accepted', async () =
   const bytes = await encrypt(key, { level: 9 });
   bytes[bytes.length - 1] ^= 0xff;
   await assert.rejects(() => decrypt(key, bytes), 'AES-GCM must catch this');
+});
+
+// The matching code people compare between devices.
+test('the matching code is the same only for the same record', async () => {
+  const server = 'https://sync.example.workers.dev';
+  const { id } = await deriveCredentials('correct horse battery');
+  const code = await recordCode(server, id);
+  assert.match(code, /^[0-9A-F]{3}-[0-9A-F]{3}$/);
+  assert.equal(await recordCode(`${server}/`, id), code, 'a trailing slash is the same server');
+  assert.equal(await recordCode('https://Sync.Example.workers.dev', id), code, 'so is its case');
+  assert.notEqual(await recordCode('https://other.example.workers.dev', id), code);
+
+  for (const typo of ['correct horse battery ', 'Correct horse battery']) {
+    const other = await deriveCredentials(typo);
+    assert.notEqual(await recordCode(server, other.id), code, JSON.stringify(typo));
+  }
+});
+
+test('the matching code does not give away the record id', async () => {
+  const { id } = await deriveCredentials('correct horse battery');
+  const code = (await recordCode('https://sync.example.workers.dev', id)).replace('-', '');
+  assert.ok(!id.toUpperCase().includes(code));
 });

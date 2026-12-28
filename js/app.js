@@ -380,6 +380,10 @@ function lastSyncedText() {
   return `${sync.timeAgo(at)} (${when})`;
 }
 
+function syncCodeText() {
+  return state.syncConfig?.code || 'shown after the next sync';
+}
+
 /**
  * Say so when sync is failing, and keep the time of the last one current.
  * Only touches its own elements, so it never disturbs what is being typed,
@@ -403,6 +407,10 @@ function showSyncState() {
   const last = $('#lastSynced');
   if (last) {
     last.textContent = lastSyncedText();
+  }
+  const code = $('#syncCode');
+  if (code) {
+    code.textContent = syncCodeText();
   }
   const status = $('#syncStatus');
   if (status && failing) {
@@ -1373,6 +1381,11 @@ function settingsView() {
            Connected to <code>${escapeHtml(state.syncConfig.endpoint)}</code>.
            Last synced <span id="lastSynced">${escapeHtml(lastSyncedText())}</span>.
          </p>
+         <p class="muted">
+           Matching code: <strong id="syncCode" class="sync-code">${escapeHtml(syncCodeText())}</strong>.
+           It should be the same on all your devices. If it is not, they use
+           different passphrases or servers and do not share progress.
+         </p>
          <p id="syncStatus" class="muted ${state.syncError ? 'bad' : ''}">${escapeHtml(state.syncError || '')}</p>
          <div class="button-row">
            <button class="primary" data-action="sync-now">Sync now</button>
@@ -1462,7 +1475,20 @@ function bindSettings() {
     syncStatus('Connecting…');
     try {
       await sync.configure({ endpoint, passphrase });
-      const result = await sync.sync();
+      const result = await sync.sync({
+        confirmNew: () => confirm(
+          'No saved progress was found for this passphrase.\n\n'
+          + 'If this is your first device, press OK to start.\n\n'
+          + 'If you already sync another device, press Cancel and check the server '
+          + 'address and passphrase. Capitals and spaces count.'
+        ),
+      });
+      if (result.cancelled) {
+        // Leave the form as typed, so the passphrase can be corrected.
+        await sync.disable();
+        syncStatus('Not connected. Nothing was uploaded.', 'bad');
+        return;
+      }
       state.syncError = null;
       await hydrate();
       render();

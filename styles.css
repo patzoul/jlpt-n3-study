@@ -815,3 +815,5 @@ pre {
 }
 .sync-notice[hidden] { display: none; }
 .sync-notice a { color: var(--accent); }
+
+.sync-code { color: var(--text); letter-spacing: 0.05em; white-space: nowrap; }

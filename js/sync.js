@@ -49,6 +49,21 @@ export async function deriveCredentials(passphrase) {
   return { id, key };
 }
 
+/**
+ * A short code naming the record a device syncs with, to compare by eye. Two
+ * devices show the same code only when both passphrase and server match. It is
+ * a hash, because the id itself would let anyone overwrite the record.
+ */
+export async function recordCode(endpoint, id) {
+  const server = new URL(endpoint).href.replace(/\/$/, '');
+  const digest = await crypto.subtle.digest('SHA-256', encoder.encode(`${server}|${id}`));
+  const hex = [...new Uint8Array(digest).slice(0, 3)]
+    .map((byte) => byte.toString(16).padStart(2, '0'))
+    .join('')
+    .toUpperCase();
+  return `${hex.slice(0, 3)}-${hex.slice(3)}`;
+}
+
 export async function encrypt(key, payload) {
   const iv = crypto.getRandomValues(new Uint8Array(12));
   const ciphertext = await crypto.subtle.encrypt(
@@ -315,8 +330,12 @@ export function isConfigured(config) {
 /**
  * Pull, merge, save locally, and push the result back if it adds anything.
  * Returns a short summary for the UI.
+ *
+ * A mistyped passphrase is not an error: it simply names a record nobody has
+ * used yet. confirmNew, if given, is asked before such a record is started;
+ * when it answers no, nothing is uploaded and { cancelled: true } comes back.
  */
-export async function sync() {
+export async function sync({ confirmNew } = {}) {
   const config = await store.getSyncConfig();
   if (!isConfigured(config)) {
     throw new Error('Sync is not set up yet.');
@@ -336,6 +355,10 @@ export async function sync() {
         + 'from the one used on your other device.'
       );
     }
+  }
+
+  if (!remote && confirmNew && !(await confirmNew())) {
+    return { cancelled: true };
   }
 
   const merged = mergeState(local, remote);
@@ -361,7 +384,8 @@ export async function sync() {
   }
 
   const syncedAt = Date.now();
-  await store.saveSyncConfig({ ...config, lastSyncedAt: syncedAt });
+  const code = await recordCode(config.endpoint, id);
+  await store.saveSyncConfig({ ...config, lastSyncedAt: syncedAt, code });
 
   return {
     syncedAt,
