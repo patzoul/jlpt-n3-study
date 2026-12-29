@@ -5,6 +5,7 @@ Inputs (content/sources/):
     oajd_n3.csv         open-anki-jlpt-decks: the N3 vocabulary list
     dump_examples.json  Tatoeba sentences parsed out of jlpt-N3-tiered
     dump_wordmeta.json  frequency tier per word, from the same dump
+    vocab_frequency.json  how common each word is, written by word_frequency.py
     grammar_n3.json     hand-authored N3 grammar points
     grammar_exam.json   hand-written fill-in-the-blank choices for each grammar sentence
     vocab_synonyms.json hand-picked same-meaning word pairs, for the paraphrase question
@@ -407,9 +408,41 @@ def build_kanji(n3, ordered, levels, vocab_by_kanji, examples, readable,
     return items
 
 
-def build_vocab(vocab_rows, kanji_levels, wordmeta, examples, readable, index, authored):
+def card_text(row, corrections):
+    """The word and reading a row of the N3 list puts on its card."""
+    fix = corrections.get(source_key(row), {})
+    # A handful of entries carry a part-of-speech note in the headword
+    # itself ("しまった (かん)"); that does not belong on a card front.
+    word = ANNOTATION_RE.sub('', fix.get('expression', row['expression']) or '').strip()
+    reading = ANNOTATION_RE.sub('', fix.get('reading', row['reading']) or '').strip() or word
+    # "在る; 有る" lists two spellings of one word; teach the first.
+    return word.split(';')[0].strip(), reading.split(';')[0].strip()
+
+
+def source_key(row):
+    """How vocab_corrections.json names a row."""
+    return f"{(row['expression'] or '').strip()}|{(row['reading'] or '').strip()}"
+
+
+def difficulty(word, reading, kanji_all):
+    """How hard a word is to learn, whatever its frequency: 0 is easiest.
+
+    Judged on form alone: how late WaniKani teaches its hardest kanji (0 to
+    60, and 0 for a word in kana), then more for each further kanji and for a
+    long reading.
+    """
+    kanji = [ch for ch in word if KANJI_RE.match(ch)]
+    hardest = max(
+        ((kanji_all.get(ch) or {}).get('wk_level') or 60 for ch in kanji), default=0
+    )
+    return hardest + 5 * max(0, len(kanji) - 1) + 3 * max(0, len(reading) - 3)
+
+
+def build_vocab(vocab_rows, kanji_levels, wordmeta, examples, readable, index, authored,
+                kanji_all):
     seen = set()
     entries = []
+    frequency = json.loads((SRC / 'vocab_frequency.json').read_text(encoding='utf-8'))
     corrections_path = SRC / 'vocab_corrections.json'
     corrections = (
         json.loads(corrections_path.read_text(encoding='utf-8'))
@@ -420,31 +453,18 @@ def build_vocab(vocab_rows, kanji_levels, wordmeta, examples, readable, index, a
     for row in vocab_rows:
         # The upstream list has a few entries whose reading and meaning do not
         # belong together; vocab_corrections.json records each fix and why.
-        source_key = f"{(row['expression'] or '').strip()}|{(row['reading'] or '').strip()}"
-        fix = corrections.get(source_key)
-        also_read = (fix or {}).get('also_read', [])
+        fix = corrections.get(source_key(row), {})
         if fix:
-            applied.add(source_key)
-            row = {
-                **row,
-                'expression': fix.get('expression', row['expression']),
-                'reading': fix.get('reading', row['reading']),
-                'meaning': fix.get('meaning', row['meaning']),
-            }
-
-        # A handful of entries carry a part-of-speech note in the headword
-        # itself ("しまった (かん)"); that does not belong on a card front.
-        word = ANNOTATION_RE.sub('', row['expression'] or '').strip()
-        reading = ANNOTATION_RE.sub('', row['reading'] or '').strip() or word
-        # "在る; 有る" lists two spellings of one word; teach the first.
-        word = word.split(';')[0].strip()
-        reading = reading.split(';')[0].strip()
+            applied.add(source_key(row))
+        word, reading = card_text(row, corrections)
         if not word:
             continue
         key = (word, reading)
         if key in seen:
             continue
         seen.add(key)
+        if word not in frequency:
+            raise SystemExit(f'{word} is not in vocab_frequency.json: run word_frequency.py')
 
         chars = [ch for ch in word if KANJI_RE.match(ch)]
         n3_chars = [ch for ch in chars if ch in kanji_levels]
@@ -452,12 +472,14 @@ def build_vocab(vocab_rows, kanji_levels, wordmeta, examples, readable, index, a
         entries.append({
             'word': word,
             'reading': reading,
-            'meanings': split_meanings(row['meaning']),
+            'meanings': split_meanings(fix.get('meaning', row['meaning'])),
             'kanji': chars,
             'n3Kanji': n3_chars,
             'tier': meta.get('tier', 5),
             'common': bool(meta.get('common')),
-            'alsoRead': also_read,
+            'zipf': frequency[word],
+            'difficulty': difficulty(word, reading, kanji_all),
+            'alsoRead': fix.get('also_read', []),
         })
 
     unused = [key for key in corrections if not key.startswith('_') and key not in applied]
@@ -467,10 +489,10 @@ def build_vocab(vocab_rows, kanji_levels, wordmeta, examples, readable, index, a
     max_level = max(kanji_levels.values()) if kanji_levels else 1
 
     # Words built from N3 kanji land on the level of their last kanji. Words
-    # with no N3 kanji (kana words, N4/N5 compounds) are spread by frequency so
-    # every level gets a workable mix instead of piling them all into level 1.
+    # with no N3 kanji (kana words, N4/N5 compounds) are spread over the levels,
+    # the most used first, instead of piling them all into level 1.
     free = [e for e in entries if not e['n3Kanji']]
-    free.sort(key=lambda e: (e['tier'], not e['common'], e['word']))
+    free.sort(key=lambda e: (-e['zipf'], e['word']))
     per_level = max(1, -(-len(free) // max_level))
     for position, entry in enumerate(free):
         entry['level'] = min(max_level, position // per_level + 1)
@@ -479,7 +501,7 @@ def build_vocab(vocab_rows, kanji_levels, wordmeta, examples, readable, index, a
             entry['level'] = max(kanji_levels[ch] for ch in entry['n3Kanji'])
 
     items = []
-    for entry in sorted(entries, key=lambda e: (e['level'], e['tier'], e['word'])):
+    for entry in sorted(entries, key=lambda e: (e['level'], -e['zipf'], e['word'])):
         example = pick_example(
             entry['word'], examples, readable, index, authored, entry['reading']
         )
@@ -494,6 +516,8 @@ def build_vocab(vocab_rows, kanji_levels, wordmeta, examples, readable, index, a
             'componentKanji': entry['n3Kanji'],
             'frequencyTier': entry['tier'],
             'common': entry['common'],
+            'zipf': entry['zipf'],
+            'difficulty': entry['difficulty'],
             'examples': [example] if example else [],
             'alsoRead': entry['alsoRead'],
         })
@@ -634,12 +658,13 @@ def main():
 
     index = index_pool(build_sentence_pool(examples))
     vocab_items = build_vocab(
-        vocab_rows, kanji_levels, wordmeta, examples, readable, index, authored
+        vocab_rows, kanji_levels, wordmeta, examples, readable, index, authored,
+        kanji_all,
     )
     vocab_items, words_on_kanji = take_words_for_kanji_cards(vocab_items)
 
     vocab_by_kanji = defaultdict(list)
-    for item in sorted(vocab_items, key=lambda v: (v['frequencyTier'], v['level'])):
+    for item in sorted(vocab_items, key=lambda v: (v['frequencyTier'], v['level'], v['characters'])):
         for ch in item['componentKanji']:
             vocab_by_kanji[ch].append({
                 'characters': item['characters'],

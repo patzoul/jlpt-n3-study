@@ -38,6 +38,17 @@ only to supply example words for N3 kanji that appear in no N3 word.
 Derived from **JMdict**, © the Electronic Dictionary Research and Development
 Group, used under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
+## Word frequency
+
+How often each vocabulary word is used (`content/sources/vocab_frequency.json`,
+and the `zipf` field in `content/vocabulary.json`) is derived from
+**[wordfreq](https://github.com/rspeer/wordfreq)** by Robyn Speer, whose data is
+released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+It was adapted here: inflected forms are added together, and some values are
+estimates (see `content/word_frequency.py`). wordfreq is itself built from many
+sources, among them Wikipedia, [Google Books Ngrams](http://books.google.com/ngrams),
+the Leeds Internet Corpus and ParaCrawl; its README lists them all.
+
 ## Example sentences
 
 Roughly 1,850 of the example sentences come from **[Tatoeba](https://tatoeba.org/)**,
