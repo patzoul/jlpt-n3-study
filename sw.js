@@ -8,7 +8,7 @@
 // Bump SHELL_VERSION whenever any file in SHELL_ASSETS changes, otherwise
 // installed devices keep running the old HTML/CSS/JS from cache. Content JSON
 // does not need a bump — it is revalidated on every load.
-const SHELL_VERSION = 'shell-v23';
+const SHELL_VERSION = 'shell-v24';
 const CONTENT_CACHE = 'content-v1';
 
 const SHELL_ASSETS = [
@@ -22,6 +22,7 @@ const SHELL_ASSETS = [
   'js/exam.js',
   'js/exam-view.js',
   'js/kana.js',
+  'js/lesson-order.js',
   'js/level-time.js',
   'js/similar-view.js',
   'js/level-boost.js',

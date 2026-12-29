@@ -90,12 +90,25 @@ unlocks once every N3 kanji it is written with has reached Guru, so you never
 meet a word before its characters. The Lessons view lists what is currently
 blocked and on which kanji.
 
-**Lesson order.** Lessons teach any unstarted kanji first, then the rest in
-level order. A level-up unlocks the next ten kanji, and they reach Guru, and so
+**Lesson order.** Lessons teach any unstarted kanji first. A level-up unlocks the next ten kanji, and they reach Guru, and so
 unlock the level after, in about 3.5 days at the earliest. Starting them ahead
 of the words still waiting from earlier levels means a level can take that
 long, rather than as long as all its words take to get through the daily
 allowance.
+
+Words follow, the most used first, whichever level they are from. Easy, medium
+and hard words take turns, so a lesson is not all of one kind. Frequency has
+the upper hand: a turn only skips ahead to a word among the next 15 by
+frequency, and otherwise goes to the most used word waiting. A rare word from
+an early level can therefore wait a long time while more useful ones pass it.
+Grammar points are slipped in at the rate they have in the deck, about one
+every 14 words.
+
+How hard a word is, is judged on its form: how late WaniKani teaches its
+hardest kanji, how many kanji it has, and how long its reading is. Kana words
+count as easy, even abstract ones such as すなわち, since nothing in the data
+says how hard a meaning is. Easy, medium and hard are thirds of the words
+waiting at the time, not fixed labels.
 
 **SRS.** Nine stages, WaniKani intervals: Apprentice I–IV (4h, 8h, 1d, 2d),
 Guru I–II (1w, 2w), Master (1mo), Enlightened (4mo), Burned. A correct answer
@@ -216,6 +229,15 @@ bump; they are revalidated on every load.
   `content/sources/dump_examples.json`.
 - `build_content.py` joins the syllabus lists with that sentence pool and the
   hand-authored sources, and writes `content/{kanji,vocabulary,grammar,manifest}.json`.
+- `word_frequency.py` looks up how often each word is used, in
+  [wordfreq](https://github.com/rspeer/wordfreq), and writes
+  `sources/vocab_frequency.json`. It needs `pip install wordfreq janome`, and
+  only needs running again if the word list changes. Verb inflections are
+  counted with the verb, and words the list spells unusually (付合う) are looked
+  up by the usual spelling in `sources/vocab_usual_spellings.json`. The tiers
+  from the seed deck were too thin for this: they are missing for 1,263 of the
+  2,101 words, そして and 地方 among them.
+- Words with no N3 kanji are spread over the levels, the most used first.
 - `sources/vocab_corrections.json` fixes the few entries in the upstream word
   list whose reading and meaning do not belong together (下す listed as おろす,
   盛り/さかり glossed as "a serving"). Each entry records what was changed and
@@ -264,6 +286,7 @@ over a Tatoeba one.
 | [davidluzgouveia/kanji-data](https://github.com/davidluzgouveia/kanji-data) | The 367 N3 kanji, readings, stroke counts, WaniKani levels and radicals |
 | [jamsinclair/open-anki-jlpt-decks](https://github.com/jamsinclair/open-anki-jlpt-decks) | The 2,140-word N3 vocabulary list (N5/N4/N2 lists supply example words only) |
 | `jlpt-N3-tiered/` (local) | Tatoeba example sentences and frequency tiers |
+| [rspeer/wordfreq](https://github.com/rspeer/wordfreq) | How often each word is used |
 | `content/sources/grammar_n3.json` | Grammar points, written for this app |
 | `content/sources/grammar_exam.json` | Fill-in-the-blank choices for every grammar sentence, written for this app |
 | `content/sources/vocab_synonyms.json` | Same-meaning word pairs for the paraphrase question, picked by hand |
@@ -278,7 +301,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-90 tests, no dependencies beyond Node:
+101 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
@@ -289,7 +312,8 @@ npm test
   round-trip, ciphertext leaks nothing, a wrong passphrase or a tampered blob is
   rejected.
 - `worker.test.mjs` — the sync endpoint's HTTP contract against a KV stub.
-- `lesson-order.test.mjs` — kanji are taught before waiting words.
+- `lesson-order.test.mjs` — kanji are taught before waiting words, common words
+  before rare ones, with easy and hard ones mixed and grammar spread among them.
 - `similar.test.mjs` — every look-alike group is real and named in its note,
   and Browse filters them by level and search.
 - `level-time.test.mjs` — when each level started and finished, and the

@@ -1,6 +1,6 @@
 import {
   loadContent, allSubjects, getSubject, getManifest, isUnlocked, blockingKanji,
-  levelProgress, questionsFor, aliasIds, applyMeaningEdits, lessonOrder,
+  levelProgress, questionsFor, aliasIds, applyMeaningEdits,
   similarGroups,
 } from './content.js';
 import {
@@ -14,6 +14,7 @@ import {
 import * as store from './store.js';
 import { toKana } from './kana.js';
 import { renderStats } from './stats.js';
+import { lessonPlan } from './lesson-order.js';
 import { levelBoostPlan } from './level-boost.js';
 import { renderExam } from './exam-view.js';
 import * as sync from './sync.js';
@@ -92,11 +93,13 @@ function aheadSubjects(now = Date.now()) {
   return allSubjects().filter((subject) => isAheadEligible(state.progress.get(subject.id), now));
 }
 
+/** Every card that can be started now, in the order to teach it. */
 function availableLessons() {
-  return allSubjects().filter(
+  const waiting = allSubjects().filter(
     (subject) =>
       !state.progress.has(subject.id) && isUnlocked(subject, state.level, state.progress)
   );
+  return lessonPlan(waiting, allSubjects(), state.progress);
 }
 
 function reviewsRemainingToday() {
@@ -167,7 +170,7 @@ function buildSession(mode) {
     if (cap <= 0) {
       return null;
     }
-    subjects = availableLessons().sort(lessonOrder).slice(0, cap);
+    subjects = availableLessons().slice(0, cap);
   }
 
   if (!subjects.length) {
