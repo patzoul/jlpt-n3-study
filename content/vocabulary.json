@@ -72790,32 +72790,29 @@
   "difficulty": 31,
   "examples": [
    {
-    "ja": "気になる男性の性欲を刺激するにはどうすればよいのでしょうか？",
-    "en": "What should I do to arouse desire in the man I'm interested in?",
-    "source": "tatoeba",
+    "ja": "この町の生活は刺激が少ない。",
+    "reading": "このまちのせいかつはしげきがすくない。",
+    "en": "Life in this town has little excitement.",
+    "source": "authored",
     "furigana": [
      [
-      "気",
-      "き"
-     ],
-     [
-      "になる",
+      "この",
       null
      ],
      [
-      "男性",
-      "だんせい"
+      "町",
+      "まち"
      ],
      [
       "の",
       null
      ],
      [
-      "性欲",
-      "せいよく"
+      "生活",
+      "せいかつ"
      ],
      [
-      "を",
+      "は",
       null
      ],
      [
@@ -72823,7 +72820,15 @@
       "しげき"
      ],
      [
-      "するにはどうすればよいのでしょうか？",
+      "が",
+      null
+     ],
+     [
+      "少",
+      "すく"
+     ],
+     [
+      "ない。",
       null
      ]
     ]
@@ -72836,7 +72841,7 @@
    "pos": "suru-noun",
    "at": [
     0,
-    10
+    7
    ],
    "spelling": [
     "自激",

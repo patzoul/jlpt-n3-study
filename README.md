@@ -71,7 +71,7 @@ is the same on every device sharing a record.
 Content is split across 37 levels of 10 kanji, with vocabulary attached to the
 level of its last-learned kanji.
 
-Of the 2,823 example sentences, 1,237 are hand-written for this app and the rest
+Of the 2,823 example sentences, 1,238 are hand-written for this app and the rest
 are Tatoeba sentences filtered to N3 level.
 
 Every sentence carries furigana, rendered as ruby above the kanji. Readings sit
