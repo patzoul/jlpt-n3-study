@@ -71,7 +71,7 @@ is the same on every device sharing a record.
 Content is split across 37 levels of 10 kanji, with vocabulary attached to the
 level of its last-learned kanji.
 
-Of the 2,823 example sentences, 1,067 are hand-written for this app and the rest
+Of the 2,823 example sentences, 1,237 are hand-written for this app and the rest
 are Tatoeba sentences filtered to N3 level.
 
 Every sentence carries furigana, rendered as ruby above the kanji. Readings sit
@@ -248,11 +248,17 @@ bump; they are revalidated on every load.
   why, and the build fails if a correction no longer matches any entry.
 - A sentence is only used on a card if it reads the word the way the card
   does. Words with two readings (市場: いちば / しじょう) are otherwise given
-  a sentence that teaches the other one.
+  a sentence that teaches the other one. The word also has to stand on its own
+  there, as the same kind of word: うがい is not taken from ほうがいい, nor the
+  noun 借り from the verb 借りた. The build stops and lists any card left with
+  no sentence, so that one can be written for it.
 - `furigana.py` produces the ruby segments, using
   [janome](https://mocobeta.github.io/janome/en/) to split each sentence into
   words. Tatoeba sentences have no transcription, so janome also supplies the
   reading of each word; one it does not know is left bare rather than guessed.
+  Where janome picks the wrong reading (一人 as いちにん, money 金 as きん),
+  `sources/furigana_corrections.json` gives the right one. The build stops if a
+  correction is no longer used.
   Hand-written sentences carry their own kana transcription, which is the
   authority: it is fitted over the words, so the readings shown are exactly the
   ones written. Each reading is then split against the word's okurigana.
@@ -305,7 +311,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-105 tests, no dependencies beyond Node:
+108 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
@@ -318,6 +324,8 @@ npm test
 - `worker.test.mjs` — the sync endpoint's HTTP contract against a KV stub.
 - `readings.test.mjs` — every kanji has its on'yomi and kun'yomi, each in the
   right place, and reference readings are not accepted as answers.
+- `sentences.test.mjs` — a sentence uses its word as a word of its own, and
+  common words carry the right furigana.
 - `lesson-order.test.mjs` — kanji are taught before waiting words, common words
   before rare ones, with easy and hard ones mixed and grammar spread among them.
 - `similar.test.mjs` — every look-alike group is real and named in its note,

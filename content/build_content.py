@@ -311,6 +311,9 @@ def pick_example(word, examples, readable, index=None, authored=None, reading=No
             example.get('furigana'), example['ja'], word, wanted
         ) is not True:
             continue
+        # うがい is also in ほうがいい, and the noun 借り in the verb 借りた.
+        if exam.word_position(word.strip('～〜'), [example]) is None:
+            continue
         return example
     return None
 
@@ -744,6 +747,19 @@ def main():
     fold_words_into_kanji(kanji_items, words_on_kanji)
     max_level = max(kanji_levels.values())
     grammar_items = build_grammar(grammar, max_level)
+    missing = [
+        item['characters'] for item in kanji_items + vocab_items
+        if len(item['examples']) < len(item.get('senses') or [item])
+    ]
+    if missing:
+        raise SystemExit(
+            'No sentence uses these as a word of their own; write one in '
+            f'authored_examples.json: {" ".join(missing)}'
+        )
+    unused = furigana.unused_corrections()
+    if unused:
+        raise SystemExit(f'furigana_corrections.json has unused entries: {unused}')
+
     add_kanji_readings(vocab_items, kanji_all)
     exam.add_vocab_exam_data(vocab_items, kanji_all)
 

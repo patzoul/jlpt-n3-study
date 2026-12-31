@@ -141,28 +141,29 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "とにかく万事うまくいくように期待しよう。",
-    "en": "Let's hope for the best anyway.",
-    "source": "tatoeba",
+    "ja": "パンと牛乳を買った。",
+    "reading": "パンとぎゅうにゅうをかった。",
+    "en": "I bought bread and milk.",
+    "source": "authored",
     "furigana": [
      [
-      "とにかく",
+      "パンと",
       null
      ],
      [
-      "万事",
-      "ばんじ"
+      "牛乳",
+      "ぎゅうにゅう"
      ],
      [
-      "うまくいくように",
+      "を",
       null
      ],
      [
-      "期待",
-      "きたい"
+      "買",
+      "か"
      ],
      [
-      "しよう。",
+      "った。",
       null
      ]
     ]
@@ -818,12 +819,8 @@
       null
      ],
      [
-      "一",
-      "いち"
-     ],
-     [
-      "人",
-      "にん"
+      "一人",
+      "ひとり"
      ],
      [
       "当",
@@ -1129,40 +1126,17 @@
   "difficulty": 1,
   "examples": [
    {
-    "ja": "彼は頭を棚に強くぶつけて大きなこぶを作った。",
-    "en": "He banged his head against a shelf and got a big lump.",
-    "source": "tatoeba",
+    "ja": "兄は大のコーヒー好きだ。",
+    "reading": "あにはだいのコーヒーずきだ。",
+    "en": "My older brother is a great coffee lover.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "兄",
+      "あに"
      ],
      [
       "は",
-      null
-     ],
-     [
-      "頭",
-      "あたま"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "棚",
-      "たな"
-     ],
-     [
-      "に",
-      null
-     ],
-     [
-      "強",
-      "つよ"
-     ],
-     [
-      "くぶつけて",
       null
      ],
      [
@@ -1170,15 +1144,15 @@
       "だい"
      ],
      [
-      "きなこぶを",
+      "のコーヒー",
       null
      ],
      [
-      "作",
-      "つく"
+      "好",
+      "ず"
      ],
      [
-      "った。",
+      "きだ。",
       null
      ]
     ]
@@ -1197,7 +1171,11 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ]
   }
  },
  {
@@ -1620,24 +1598,29 @@
   "difficulty": 9,
   "examples": [
    {
-    "ja": "彼は冗談の度を過ごしてしまった。",
-    "en": "He carried a joke too far.",
-    "source": "tatoeba",
+    "ja": "この歌を聞く度に母を思い出す。",
+    "reading": "このうたをきくたびにははをおもいだす。",
+    "en": "Every time I hear this song, I think of my mother.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
-     ],
-     [
-      "は",
+      "この",
       null
      ],
      [
-      "冗談",
-      "じょうだん"
+      "歌",
+      "うた"
      ],
      [
-      "の",
+      "を",
+      null
+     ],
+     [
+      "聞",
+      "き"
+     ],
+     [
+      "く",
       null
      ],
      [
@@ -1645,15 +1628,31 @@
       "たび"
      ],
      [
+      "に",
+      null
+     ],
+     [
+      "母",
+      "はは"
+     ],
+     [
       "を",
       null
      ],
      [
-      "過",
-      "す"
+      "思",
+      "おも"
      ],
      [
-      "ごしてしまった。",
+      "い",
+      null
+     ],
+     [
+      "出",
+      "だ"
+     ],
+     [
+      "す。",
       null
      ]
     ]
@@ -1677,7 +1676,7 @@
    "pos": "noun",
    "at": [
     0,
-    5
+    6
    ],
    "spelling": [
     "渡",
@@ -1703,40 +1702,20 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "試合は終始一点を争うシーソーゲームだった。",
-    "en": "The game was one point back and forth the whole game.",
+    "ja": "ゲームについてのご感想は？",
+    "en": "How did you feel about the game?",
     "source": "tatoeba",
     "furigana": [
      [
-      "試合",
-      "しあい"
-     ],
-     [
-      "は",
+      "ゲームについてのご",
       null
      ],
      [
-      "終始",
-      "しゅうし"
+      "感想",
+      "かんそう"
      ],
      [
-      "一",
-      "いち"
-     ],
-     [
-      "点",
-      "てん"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "争",
-      "あらそ"
-     ],
-     [
-      "うシーソーゲームだった。",
+      "は？",
       null
      ]
     ]
@@ -1746,7 +1725,11 @@
    "ゲーム"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -1766,40 +1749,49 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "外米はぼそぼそしていて、日本人の口には合わない。",
-    "en": "Foreign rice is hard and tasteless, and doesn't appeal to the Japanese palate.",
-    "source": "tatoeba",
+    "ja": "朝ご飯を食べた。そして、学校へ行った。",
+    "reading": "あさごはんをたべた。そして、がっこうへいった。",
+    "en": "I ate breakfast. And then I went to school.",
+    "source": "authored",
     "furigana": [
      [
-      "外米",
-      "がいまい"
+      "朝",
+      "あさ"
      ],
      [
-      "はぼそぼそしていて、",
+      "ご",
       null
      ],
      [
-      "日本人",
-      "にっぽんじん"
+      "飯",
+      "はん"
      ],
      [
-      "の",
+      "を",
       null
      ],
      [
-      "口",
-      "くち"
+      "食",
+      "た"
      ],
      [
-      "には",
+      "べた。そして、",
       null
      ],
      [
-      "合",
-      "あ"
+      "学校",
+      "がっこう"
      ],
      [
-      "わない。",
+      "へ",
+      null
+     ],
+     [
+      "行",
+      "い"
+     ],
+     [
+      "った。",
       null
      ]
     ]
@@ -1809,7 +1801,11 @@
    "そして"
   ],
   "exam": {
-   "pos": "conjunction"
+   "pos": "conjunction",
+   "at": [
+    0,
+    8
+   ]
   }
  },
  {
@@ -1909,20 +1905,12 @@
   "difficulty": 5,
   "examples": [
    {
-    "ja": "この程度のお金じゃ長くは持たないだろう。",
-    "en": "This sum of money won't go far.",
+    "ja": "その金は私の学費に大いに役立つだろう。",
+    "en": "The money will go a good way towards my school expenses.",
     "source": "tatoeba",
     "furigana": [
      [
-      "この",
-      null
-     ],
-     [
-      "程度",
-      "ていど"
-     ],
-     [
-      "のお",
+      "その",
       null
      ],
      [
@@ -1930,23 +1918,39 @@
       "かね"
      ],
      [
-      "じゃ",
+      "は",
       null
      ],
      [
-      "長",
-      "なが"
+      "私",
+      "わたし"
      ],
      [
-      "くは",
+      "の",
       null
      ],
      [
-      "持",
-      "も"
+      "学費",
+      "がくひ"
      ],
      [
-      "たないだろう。",
+      "に",
+      null
+     ],
+     [
+      "大",
+      "おお"
+     ],
+     [
+      "いに",
+      null
+     ],
+     [
+      "役立",
+      "やくだ"
+     ],
+     [
+      "つだろう。",
       null
      ]
     ]
@@ -2021,8 +2025,8 @@
   "exam": {
    "pos": "noun",
    "at": [
-    1,
-    3
+    0,
+    2
    ],
    "synonyms": [
     "金銭"
@@ -2364,28 +2368,29 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "一日中立ちっぱなしだったのでくたくただ。",
-    "en": "I'm worn out, because I've been standing all day.",
-    "source": "tatoeba",
+    "ja": "この店では水はただです。",
+    "reading": "このみせではみずはただです。",
+    "en": "Water is free at this restaurant.",
+    "source": "authored",
     "furigana": [
      [
-      "一",
-      "いち"
+      "この",
+      null
      ],
      [
-      "日",
-      "にち"
+      "店",
+      "みせ"
      ],
      [
-      "中",
-      "ちゅう"
+      "では",
+      null
      ],
      [
-      "立",
-      "た"
+      "水",
+      "みず"
      ],
      [
-      "ちっぱなしだったのでくたくただ。",
+      "はただです。",
       null
      ]
     ]
@@ -2843,24 +2848,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "君の考えなどはどうだっていいことだ。",
-    "en": "Your thoughts are of no significance at all.",
-    "source": "tatoeba",
+    "ja": "行きたくない。だって、雨が降っているから。",
+    "reading": "いきたくない。だって、あめがふっているから。",
+    "en": "I don't want to go. Because it's raining.",
+    "source": "authored",
     "furigana": [
      [
-      "君",
-      "きみ"
+      "行",
+      "い"
      ],
      [
-      "の",
+      "きたくない。だって、",
       null
      ],
      [
-      "考",
-      "かんが"
+      "雨",
+      "あめ"
      ],
      [
-      "えなどはどうだっていいことだ。",
+      "が",
+      null
+     ],
+     [
+      "降",
+      "ふ"
+     ],
+     [
+      "っているから。",
       null
      ]
     ]
@@ -5092,20 +5106,21 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "よくもまあ、そんな振舞いができるもんだ。",
-    "en": "How dare you behave like that!",
-    "source": "tatoeba",
+    "ja": "まあ、きれいな花ですね。",
+    "reading": "まあ、きれいなはなですね。",
+    "en": "Oh my, what beautiful flowers!",
+    "source": "authored",
     "furigana": [
      [
-      "よくもまあ、そんな",
+      "まあ、きれいな",
       null
      ],
      [
-      "振舞",
-      "ふるま"
+      "花",
+      "はな"
      ],
      [
-      "いができるもんだ。",
+      "ですね。",
       null
      ]
     ]
@@ -5472,20 +5487,29 @@
   "difficulty": 8,
   "examples": [
    {
-    "ja": "ゴミ置き場はどこですか？",
-    "en": "Where is the garbage area?",
-    "source": "tatoeba",
+    "ja": "ここは話し合いの場です。",
+    "reading": "ここははなしあいのばです。",
+    "en": "This is a place for discussion.",
+    "source": "authored",
     "furigana": [
      [
-      "ゴミ",
+      "ここは",
       null
      ],
      [
-      "置",
-      "お"
+      "話",
+      "はな"
      ],
      [
-      "き",
+      "し",
+      null
+     ],
+     [
+      "合",
+      "あ"
+     ],
+     [
+      "いの",
       null
      ],
      [
@@ -5493,7 +5517,7 @@
       "ば"
      ],
      [
-      "はどこですか？",
+      "です。",
       null
      ]
     ]
@@ -5512,7 +5536,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    8
+   ],
+   "spelling": [
+    "増",
+    "域",
+    "室"
+   ]
   }
  },
  {
@@ -6764,44 +6797,29 @@
   "difficulty": 6,
   "examples": [
    {
-    "ja": "あそこの食べ物はうまいし値段も安いが、地の利が悪いのが難点だね。",
-    "en": "That place's food is great, and their prices are good, but the fly in the ointment is their terrible location.",
-    "source": "tatoeba",
+    "ja": "ここは父が生まれた地だ。",
+    "reading": "ここはちちがうまれたちだ。",
+    "en": "This is the land where my father was born.",
+    "source": "authored",
     "furigana": [
      [
-      "あそこの",
+      "ここは",
       null
      ],
      [
-      "食",
-      "た"
+      "父",
+      "ちち"
      ],
      [
-      "べ",
+      "が",
       null
      ],
      [
-      "物",
-      "もの"
+      "生",
+      "う"
      ],
      [
-      "はうまいし",
-      null
-     ],
-     [
-      "値段",
-      "ねだん"
-     ],
-     [
-      "も",
-      null
-     ],
-     [
-      "安",
-      "やす"
-     ],
-     [
-      "いが、",
+      "まれた",
       null
      ],
      [
@@ -6809,31 +6827,7 @@
       "ち"
      ],
      [
-      "の",
-      null
-     ],
-     [
-      "利",
-      "り"
-     ],
-     [
-      "が",
-      null
-     ],
-     [
-      "悪",
-      "わる"
-     ],
-     [
-      "いのが",
-      null
-     ],
-     [
-      "難点",
-      "なんてん"
-     ],
-     [
-      "だね。",
+      "だ。",
       null
      ]
     ]
@@ -6850,7 +6844,16 @@
    "kun": []
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    9
+   ],
+   "spelling": [
+    "社",
+    "先",
+    "告"
+   ]
   }
  },
  {
@@ -8673,36 +8676,41 @@
   "difficulty": 6,
   "examples": [
    {
-    "ja": "その辞書は全２巻です。",
-    "en": "The dictionary comes in two volumes.",
-    "source": "tatoeba",
+    "ja": "全五巻のまんがを読み終えた。",
+    "reading": "ぜんごかんのまんがをよみおえた。",
+    "en": "I finished reading a manga that has five volumes in all.",
+    "source": "authored",
     "furigana": [
-     [
-      "その",
-      null
-     ],
-     [
-      "辞書",
-      "じしょ"
-     ],
-     [
-      "は",
-      null
-     ],
      [
       "全",
       "ぜん"
      ],
      [
-      "２",
-      null
+      "五",
+      "ご"
      ],
      [
       "巻",
       "かん"
      ],
      [
-      "です。",
+      "のまんがを",
+      null
+     ],
+     [
+      "読",
+      "よ"
+     ],
+     [
+      "み",
+      null
+     ],
+     [
+      "終",
+      "お"
+     ],
+     [
+      "えた。",
       null
      ]
     ]
@@ -8748,12 +8756,8 @@
     "source": "tatoeba",
     "furigana": [
      [
-      "一",
-      "いち"
-     ],
-     [
-      "人",
-      "にん"
+      "一人",
+      "ひとり"
      ],
      [
       "を",
@@ -8955,12 +8959,8 @@
       null
      ],
      [
-      "直",
-      "ちょく"
-     ],
-     [
-      "向",
-      "む"
+      "直向",
+      "ひたむ"
      ],
      [
       "きに",
@@ -9276,36 +9276,37 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "ＮＴＴは３００度数以上のテレホンカードを廃止した。",
-    "en": "NTT cancelled telephone cards with over 300 units.",
-    "source": "tatoeba",
+    "ja": "友達に誕生日のカードを送った。",
+    "reading": "ともだちにたんじょうびのカードをおくった。",
+    "en": "I sent my friend a birthday card.",
+    "source": "authored",
     "furigana": [
      [
-      "ＮＴＴは３００",
+      "友達",
+      "ともだち"
+     ],
+     [
+      "に",
       null
      ],
      [
-      "度",
-      "ど"
+      "誕生",
+      "たんじょう"
      ],
      [
-      "数",
-      "すう"
+      "日",
+      "び"
      ],
      [
-      "以上",
-      "いじょう"
-     ],
-     [
-      "のテレホンカードを",
+      "のカードを",
       null
      ],
      [
-      "廃止",
-      "はいし"
+      "送",
+      "おく"
      ],
      [
-      "した。",
+      "った。",
       null
      ]
     ]
@@ -9315,7 +9316,11 @@
    "カード"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    7
+   ]
   }
  },
  {
@@ -9900,40 +9905,13 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "現在私どもは、カスタマーサービスの経験者を探しています。",
-    "en": "We are currently looking for individuals who have experience in customer service.",
-    "source": "tatoeba",
+    "ja": "このホテルはサービスがいい。",
+    "reading": "このホテルはサービスがいい。",
+    "en": "The service at this hotel is good.",
+    "source": "authored",
     "furigana": [
      [
-      "現在",
-      "げんざい"
-     ],
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "どもは、カスタマーサービスの",
-      null
-     ],
-     [
-      "経験",
-      "けいけん"
-     ],
-     [
-      "者",
-      "しゃ"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "探",
-      "さが"
-     ],
-     [
-      "しています。",
+      "このホテルはサービスがいい。",
       null
      ]
     ]
@@ -9943,7 +9921,11 @@
    "サービス"
   ],
   "exam": {
-   "pos": "suru-noun"
+   "pos": "suru-noun",
+   "at": [
+    0,
+    6
+   ]
   }
  },
  {
@@ -10186,32 +10168,17 @@
   "difficulty": 5,
   "examples": [
    {
-    "ja": "仮にも為す価値があるものならば何でも良く為す価値がある。",
-    "en": "Whatever is worth doing at all, is worth doing well.",
-    "source": "tatoeba",
+    "ja": "昨日は何で来なかったの。",
+    "reading": "きのうはなんでこなかったの。",
+    "en": "Why didn't you come yesterday?",
+    "source": "authored",
     "furigana": [
      [
-      "仮",
-      "かり"
+      "昨日",
+      "きのう"
      ],
      [
-      "にも",
-      null
-     ],
-     [
-      "為",
-      "な"
-     ],
-     [
-      "す",
-      null
-     ],
-     [
-      "価値",
-      "かち"
-     ],
-     [
-      "があるものならば",
+      "は",
       null
      ],
      [
@@ -10219,31 +10186,15 @@
       "なん"
      ],
      [
-      "でも",
+      "で",
       null
      ],
      [
-      "良",
-      "よ"
+      "来",
+      "こ"
      ],
      [
-      "く",
-      null
-     ],
-     [
-      "為",
-      "な"
-     ],
-     [
-      "す",
-      null
-     ],
-     [
-      "価値",
-      "かち"
-     ],
-     [
-      "がある。",
+      "なかったの。",
       null
      ]
     ]
@@ -10253,7 +10204,16 @@
    "なんで"
   ],
   "exam": {
-   "pos": "adverb"
+   "pos": "adverb",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "荷で",
+    "代で",
+    "体で"
+   ]
   }
  },
  {
@@ -11002,36 +10962,29 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "プロジェクトの経過は下記の通りです。",
-    "en": "The status of the project is as follows.",
-    "source": "tatoeba",
+    "ja": "兄はプロの野球選手です。",
+    "reading": "あにはプロのやきゅうせんしゅです。",
+    "en": "My older brother is a professional baseball player.",
+    "source": "authored",
     "furigana": [
      [
-      "プロジェクトの",
+      "兄",
+      "あに"
+     ],
+     [
+      "はプロの",
       null
      ],
      [
-      "経過",
-      "けいか"
+      "野球",
+      "やきゅう"
      ],
      [
-      "は",
-      null
+      "選手",
+      "せんしゅ"
      ],
      [
-      "下記",
-      "かき"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "通",
-      "とお"
-     ],
-     [
-      "りです。",
+      "です。",
       null
      ]
     ]
@@ -11041,7 +10994,11 @@
    "プロ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ]
   }
  },
  {
@@ -12786,36 +12743,33 @@
   "difficulty": 6,
   "examples": [
    {
-    "ja": "その店は通りの向かいにあります。",
-    "en": "The store is across the street.",
-    "source": "tatoeba",
+    "ja": "向かいの家に犬がいる。",
+    "reading": "むかいのいえにいぬがいる。",
+    "en": "There is a dog at the house across the street.",
+    "source": "authored",
     "furigana": [
-     [
-      "その",
-      null
-     ],
-     [
-      "店",
-      "みせ"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "通",
-      "とお"
-     ],
-     [
-      "りの",
-      null
-     ],
      [
       "向",
       "む"
      ],
      [
-      "かいにあります。",
+      "かいの",
+      null
+     ],
+     [
+      "家",
+      "いえ"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "犬",
+      "いぬ"
+     ],
+     [
+      "がいる。",
       null
      ]
     ]
@@ -13245,16 +13199,17 @@
   "difficulty": 6,
   "examples": [
    {
-    "ja": "振り向くなよ、なにが見えるかは見当つくんだから。",
-    "en": "Don't look back cause you know what you might see.",
-    "source": "tatoeba",
+    "ja": "右を向くと、海が見えます。",
+    "reading": "みぎをむくと、うみがみえます。",
+    "en": "If you face right, you can see the sea.",
+    "source": "authored",
     "furigana": [
      [
-      "振",
-      "ふ"
+      "右",
+      "みぎ"
      ],
      [
-      "り",
+      "を",
       null
      ],
      [
@@ -13262,7 +13217,15 @@
       "む"
      ],
      [
-      "くなよ、なにが",
+      "くと、",
+      null
+     ],
+     [
+      "海",
+      "うみ"
+     ],
+     [
+      "が",
       null
      ],
      [
@@ -13270,15 +13233,7 @@
       "み"
      ],
      [
-      "えるかは",
-      null
-     ],
-     [
-      "見当",
-      "けんとう"
-     ],
-     [
-      "つくんだから。",
+      "えます。",
       null
      ]
     ]
@@ -13288,7 +13243,16 @@
    "むく"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "国く",
+    "事く",
+    "民く"
+   ]
   }
  },
  {
@@ -13684,20 +13648,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "その本をなおしなさい。",
-    "en": "Put the book back where you found it.",
-    "source": "tatoeba",
+    "ja": "雨は今もなお降っている。",
+    "reading": "あめはいまもなおふっている。",
+    "en": "It is still raining even now.",
+    "source": "authored",
     "furigana": [
      [
-      "その",
+      "雨",
+      "あめ"
+     ],
+     [
+      "は",
       null
      ],
      [
-      "本",
-      "ほん"
+      "今",
+      "いま"
      ],
      [
-      "をなおしなさい。",
+      "もなお",
+      null
+     ],
+     [
+      "降",
+      "ふ"
+     ],
+     [
+      "っている。",
       null
      ]
     ]
@@ -14194,48 +14171,33 @@
   "difficulty": 11,
   "examples": [
    {
-    "ja": "一部の住民が様子見の態度を取る一方で他の者は大洪水に備えた。",
-    "en": "Some residents took a wait-and-see attitude while others prepared for heavy flooding.",
-    "source": "tatoeba",
+    "ja": "兄は背が高い。一方、弟は背が低い。",
+    "reading": "あにはせがたかい。いっぽう、おとうとはせがひくい。",
+    "en": "The older brother is tall. The younger brother, on the other hand, is short.",
+    "source": "authored",
     "furigana": [
      [
-      "一部",
-      "いちぶ"
+      "兄",
+      "あに"
      ],
      [
-      "の",
+      "は",
       null
      ],
      [
-      "住民",
-      "じゅうみん"
+      "背",
+      "せ"
      ],
      [
       "が",
       null
      ],
      [
-      "様子見",
-      "ようすみ"
+      "高",
+      "たか"
      ],
      [
-      "の",
-      null
-     ],
-     [
-      "態度",
-      "たいど"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "取",
-      "と"
-     ],
-     [
-      "る",
+      "い。",
       null
      ],
      [
@@ -14243,43 +14205,31 @@
       "いっぽう"
      ],
      [
-      "で",
+      "、",
       null
      ],
      [
-      "他",
-      "た"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "者",
-      "もの"
+      "弟",
+      "おとうと"
      ],
      [
       "は",
       null
      ],
      [
-      "大",
-      "だい"
+      "背",
+      "せ"
      ],
      [
-      "洪水",
-      "こうずい"
-     ],
-     [
-      "に",
+      "が",
       null
      ],
      [
-      "備",
-      "そな"
+      "低",
+      "ひく"
      ],
      [
-      "えた。",
+      "い。",
       null
      ]
     ]
@@ -14289,7 +14239,16 @@
    "いっぽう"
   ],
   "exam": {
-   "pos": "conjunction"
+   "pos": "conjunction",
+   "at": [
+    0,
+    7
+   ],
+   "spelling": [
+    "行方",
+    "一法",
+    "五方"
+   ]
   }
  },
  {
@@ -14732,16 +14691,17 @@
   "difficulty": 6,
   "examples": [
    {
-    "ja": "彼は死んでいるのではないかと危ぶまれている。",
-    "en": "They fear that he may be dead.",
-    "source": "tatoeba",
+    "ja": "父の死はとても悲しかった。",
+    "reading": "ちちのしはとてもかなしかった。",
+    "en": "My father's death was very sad.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "父",
+      "ちち"
      ],
      [
-      "は",
+      "の",
       null
      ],
      [
@@ -14749,15 +14709,15 @@
       "し"
      ],
      [
-      "んでいるのではないかと",
+      "はとても",
       null
      ],
      [
-      "危",
-      "あや"
+      "悲",
+      "かな"
      ],
      [
-      "ぶまれている。",
+      "しかった。",
       null
      ]
     ]
@@ -14776,6 +14736,15 @@
   },
   "exam": {
    "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "化",
+    "北",
+    "花"
+   ],
    "synonyms": [
     "死亡"
    ]
@@ -15370,20 +15339,21 @@
   "difficulty": 8,
   "examples": [
    {
-    "ja": "この店ではちゃんとした身なりをしなさい。",
-    "en": "You are expected to dress well for this shop.",
-    "source": "tatoeba",
+    "ja": "いすの後ろに身をかくした。",
+    "reading": "いすのうしろにみをかくした。",
+    "en": "I hid myself behind the chair.",
+    "source": "authored",
     "furigana": [
      [
-      "この",
+      "いすの",
       null
      ],
      [
-      "店",
-      "みせ"
+      "後",
+      "うし"
      ],
      [
-      "ではちゃんとした",
+      "ろに",
       null
      ],
      [
@@ -15391,7 +15361,7 @@
       "み"
      ],
      [
-      "なりをしなさい。",
+      "をかくした。",
       null
      ]
     ]
@@ -15410,7 +15380,11 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    6
+   ]
   }
  },
  {
@@ -15430,40 +15404,25 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "アップルの新型ノートは予定通りに発表されるだろうか。",
-    "en": "Will Apple's new model notebook be announced on schedule?",
-    "source": "tatoeba",
+    "ja": "来月から給料がアップする。",
+    "reading": "らいげつからきゅうりょうがアップする。",
+    "en": "My pay is going up from next month.",
+    "source": "authored",
     "furigana": [
      [
-      "アップルの",
+      "来月",
+      "らいげつ"
+     ],
+     [
+      "から",
       null
      ],
      [
-      "新型",
-      "しんがた"
+      "給料",
+      "きゅうりょう"
      ],
      [
-      "ノートは",
-      null
-     ],
-     [
-      "予定",
-      "よてい"
-     ],
-     [
-      "通",
-      "どお"
-     ],
-     [
-      "りに",
-      null
-     ],
-     [
-      "発表",
-      "はっぴょう"
-     ],
-     [
-      "されるだろうか。",
+      "がアップする。",
       null
      ]
     ]
@@ -15473,7 +15432,11 @@
    "アップ"
   ],
   "exam": {
-   "pos": "suru-noun"
+   "pos": "suru-noun",
+   "at": [
+    0,
+    7
+   ]
   }
  },
  {
@@ -15580,12 +15543,8 @@
       null
      ],
      [
-      "一",
-      "いち"
-     ],
-     [
-      "人",
-      "にん"
+      "一人",
+      "ひとり"
      ],
      [
       "だ。",
@@ -15911,48 +15870,41 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "その強打者に備えてセンターは守備位置を変えた。",
-    "en": "The center fielder shifted his position for the slugger.",
-    "source": "tatoeba",
+    "ja": "部屋のセンターに大きな机を置いた。",
+    "reading": "へやのセンターにおおきなつくえをおいた。",
+    "en": "I put a big desk in the center of the room.",
+    "source": "authored",
     "furigana": [
      [
-      "その",
+      "部屋",
+      "へや"
+     ],
+     [
+      "のセンターに",
       null
      ],
      [
-      "強打者",
-      "きょうだしゃ"
+      "大",
+      "おお"
      ],
      [
-      "に",
+      "きな",
       null
      ],
      [
-      "備",
-      "そな"
-     ],
-     [
-      "えてセンターは",
-      null
-     ],
-     [
-      "守備",
-      "しゅび"
-     ],
-     [
-      "位置",
-      "いち"
+      "机",
+      "つくえ"
      ],
      [
       "を",
       null
      ],
      [
-      "変",
-      "か"
+      "置",
+      "お"
      ],
      [
-      "えた。",
+      "いた。",
       null
      ]
     ]
@@ -15965,7 +15917,7 @@
    "pos": "noun",
    "at": [
     0,
-    9
+    3
    ],
    "synonyms": [
     "中心"
@@ -17060,36 +17012,17 @@
   "difficulty": 7,
   "examples": [
    {
-    "ja": "そろそろ本気で仕事に取り組むころだよ。",
-    "en": "It is time you get down to work.",
-    "source": "tatoeba",
+    "ja": "友達と組むと、仕事が早く終わる。",
+    "reading": "ともだちとくむと、しごとがはやくおわる。",
+    "en": "When I team up with a friend, the work gets done quickly.",
+    "source": "authored",
     "furigana": [
      [
-      "そろそろ",
-      null
+      "友達",
+      "ともだち"
      ],
      [
-      "本気",
-      "ほんき"
-     ],
-     [
-      "で",
-      null
-     ],
-     [
-      "仕事",
-      "しごと"
-     ],
-     [
-      "に",
-      null
-     ],
-     [
-      "取",
-      "と"
-     ],
-     [
-      "り",
+      "と",
       null
      ],
      [
@@ -17097,7 +17030,31 @@
       "く"
      ],
      [
-      "むころだよ。",
+      "むと、",
+      null
+     ],
+     [
+      "仕事",
+      "しごと"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "早",
+      "はや"
+     ],
+     [
+      "く",
+      null
+     ],
+     [
+      "終",
+      "お"
+     ],
+     [
+      "わる。",
       null
      ]
     ]
@@ -17107,7 +17064,16 @@
    "くむ"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "経む",
+    "約む",
+    "総む"
+   ]
   }
  },
  {
@@ -18314,17 +18280,14 @@
   "difficulty": 11,
   "examples": [
    {
-    "ja": "これはあなたの親切に対するささやかなお礼の印です。",
-    "en": "This is a small acknowledgement of your kindness.",
-    "source": "tatoeba",
+    "ja": "親に対する言葉に気をつけなさい。",
+    "reading": "おやにたいすることばにきをつけなさい。",
+    "en": "Be careful how you speak to your parents.",
+    "source": "authored",
     "furigana": [
      [
-      "これはあなたの",
-      null
-     ],
-     [
-      "親切",
-      "しんせつ"
+      "親",
+      "おや"
      ],
      [
       "に",
@@ -18335,23 +18298,23 @@
       "たい"
      ],
      [
-      "するささやかなお",
+      "する",
       null
      ],
      [
-      "礼",
-      "れい"
+      "言葉",
+      "ことば"
      ],
      [
-      "の",
+      "に",
       null
      ],
      [
-      "印",
-      "しるし"
+      "気",
+      "き"
      ],
      [
-      "です。",
+      "をつけなさい。",
       null
      ]
     ]
@@ -19355,7 +19318,7 @@
      ],
      [
       "後",
-      "ご"
+      "あと"
      ],
      [
       "の",
@@ -19682,12 +19645,8 @@
     "source": "tatoeba",
     "furigana": [
      [
-      "２",
-      null
-     ],
-     [
-      "人",
-      "にん"
+      "２人",
+      "ふたり"
      ],
      [
       "の",
@@ -20297,7 +20256,7 @@
      ],
      [
       "語",
-      "かたり"
+      "ご"
      ],
      [
       "は",
@@ -21673,20 +21632,17 @@
   "difficulty": 8,
   "examples": [
    {
-    "ja": "一両日中にも決まりそうだ。",
-    "en": "It should be decided in the next day or two.",
-    "source": "tatoeba",
+    "ja": "学校の決まりを守りましょう。",
+    "reading": "がっこうのきまりをまもりましょう。",
+    "en": "Let's follow the school rules.",
+    "source": "authored",
     "furigana": [
      [
-      "一両日",
-      "いちりょうじつ"
+      "学校",
+      "がっこう"
      ],
      [
-      "中",
-      "ちゅう"
-     ],
-     [
-      "にも",
+      "の",
       null
      ],
      [
@@ -21694,7 +21650,15 @@
       "き"
      ],
      [
-      "まりそうだ。",
+      "まりを",
+      null
+     ],
+     [
+      "守",
+      "まも"
+     ],
+     [
+      "りましょう。",
       null
      ]
     ]
@@ -21704,16 +21668,7 @@
    "きまり"
   ],
   "exam": {
-   "pos": "verb",
-   "at": [
-    0,
-    6
-   ],
-   "spelling": [
-    "快まり",
-    "内まり",
-    "法まり"
-   ]
+   "pos": "verb"
   }
  },
  {
@@ -22613,24 +22568,25 @@
   "difficulty": 60,
   "examples": [
    {
-    "ja": "子宝に恵まれに粗末でも、我が家にまさる所はない。",
-    "en": "Be it ever so humble, there's no place like home.",
-    "source": "tatoeba",
+    "ja": "食べ物を粗末にしてはいけません。",
+    "reading": "たべものをそまつにしてはいけません。",
+    "en": "You mustn't waste food.",
+    "source": "authored",
     "furigana": [
      [
-      "子宝",
-      "こだから"
+      "食",
+      "た"
      ],
      [
-      "に",
+      "べ",
       null
      ],
      [
-      "恵",
-      "めぐ"
+      "物",
+      "もの"
      ],
      [
-      "まれに",
+      "を",
       null
      ],
      [
@@ -22638,31 +22594,7 @@
       "そまつ"
      ],
      [
-      "でも、",
-      null
-     ],
-     [
-      "我",
-      "わ"
-     ],
-     [
-      "が",
-      null
-     ],
-     [
-      "家",
-      "や"
-     ],
-     [
-      "にまさる",
-      null
-     ],
-     [
-      "所",
-      "ところ"
-     ],
-     [
-      "はない。",
+      "にしてはいけません。",
       null
      ]
     ]
@@ -22675,7 +22607,7 @@
    "pos": "noun",
    "at": [
     0,
-    7
+    4
    ],
    "spelling": [
     "初末",
@@ -23510,28 +23442,17 @@
   "difficulty": 8,
   "examples": [
    {
-    "ja": "この都市には大きなテレビ局がある。",
-    "en": "This city has a big TV station.",
-    "source": "tatoeba",
+    "ja": "父はテレビの局で働いている。",
+    "reading": "ちちはテレビのきょくではたらいている。",
+    "en": "My father works at a TV station.",
+    "source": "authored",
     "furigana": [
      [
-      "この",
-      null
+      "父",
+      "ちち"
      ],
      [
-      "都市",
-      "とし"
-     ],
-     [
-      "には",
-      null
-     ],
-     [
-      "大",
-      "おお"
-     ],
-     [
-      "きなテレビ",
+      "はテレビの",
       null
      ],
      [
@@ -23539,7 +23460,15 @@
       "きょく"
      ],
      [
-      "がある。",
+      "で",
+      null
+     ],
+     [
+      "働",
+      "はたら"
+     ],
+     [
+      "いている。",
       null
      ]
     ]
@@ -23557,7 +23486,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    6
+   ],
+   "spelling": [
+    "国",
+    "事",
+    "民"
+   ]
   }
  },
  {
@@ -23812,28 +23750,33 @@
   "difficulty": 19,
   "examples": [
    {
-    "ja": "タイヤはゴムと路面の摩擦によってすり減る。",
-    "en": "Tires wear down because of friction between the rubber and the road surface.",
-    "source": "tatoeba",
+    "ja": "来年は子供の数が減るだろう。",
+    "reading": "らいねんはこどものかずがへるだろう。",
+    "en": "The number of children will probably decrease next year.",
+    "source": "authored",
     "furigana": [
      [
-      "タイヤはゴムと",
+      "来年",
+      "らいねん"
+     ],
+     [
+      "は",
       null
      ],
      [
-      "路面",
-      "ろめん"
+      "子供",
+      "こども"
      ],
      [
       "の",
       null
      ],
      [
-      "摩擦",
-      "まさつ"
+      "数",
+      "かず"
      ],
      [
-      "によってすり",
+      "が",
       null
      ],
      [
@@ -23841,7 +23784,7 @@
       "へ"
      ],
      [
-      "る。",
+      "るだろう。",
       null
      ]
     ]
@@ -23851,7 +23794,16 @@
    "へる"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    8
+   ],
+   "spelling": [
+    "済る",
+    "活る",
+    "海る"
+   ]
   }
  },
  {
@@ -24054,20 +24006,25 @@
   "difficulty": 2,
   "examples": [
    {
-    "ja": "コロンブスは地球が丸いと信じていた。",
-    "en": "Columbus believed that the earth was round.",
-    "source": "tatoeba",
+    "ja": "正しい答えに丸をつけてください。",
+    "reading": "ただしいこたえにまるをつけてください。",
+    "en": "Please circle the correct answer.",
+    "source": "authored",
     "furigana": [
      [
-      "コロンブスは",
+      "正",
+      "ただ"
+     ],
+     [
+      "しい",
       null
      ],
      [
-      "地球",
-      "ちきゅう"
+      "答",
+      "こた"
      ],
      [
-      "が",
+      "えに",
       null
      ],
      [
@@ -24075,15 +24032,7 @@
       "まる"
      ],
      [
-      "いと",
-      null
-     ],
-     [
-      "信",
-      "しん"
-     ],
-     [
-      "じていた。",
+      "をつけてください。",
       null
      ]
     ]
@@ -24101,7 +24050,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    6
+   ],
+   "spelling": [
+    "九",
+    "以",
+    "向"
+   ]
   }
  },
  {
@@ -24772,52 +24730,25 @@
   "difficulty": 6,
   "examples": [
    {
-    "ja": "大容量のＲＡＭが搭載されていると、メモリ不足を示すエラーメッセージが表示される。",
-    "en": "If a very large amount of memory is installed, an 'insufficient memory' error message is displayed.",
-    "source": "tatoeba",
+    "ja": "友達からメッセージが届いた。",
+    "reading": "ともだちからメッセージがとどいた。",
+    "en": "I got a message from a friend.",
+    "source": "authored",
     "furigana": [
      [
-      "大",
-      "だい"
+      "友達",
+      "ともだち"
      ],
      [
-      "容量",
-      "ようりょう"
-     ],
-     [
-      "のＲＡＭが",
+      "からメッセージが",
       null
      ],
      [
-      "搭載",
-      "とうさい"
+      "届",
+      "とど"
      ],
      [
-      "されていると、メモリ",
-      null
-     ],
-     [
-      "不足",
-      "ふそく"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "示",
-      "しめ"
-     ],
-     [
-      "すエラーメッセージが",
-      null
-     ],
-     [
-      "表示",
-      "ひょうじ"
-     ],
-     [
-      "される。",
+      "いた。",
       null
      ]
     ]
@@ -24827,7 +24758,11 @@
    "メッセージ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    4
+   ]
   }
  },
  {
@@ -25479,20 +25414,29 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "さびつかせるよりもすり切らしたほうがいい。",
-    "en": "Better wear out than rust out.",
-    "source": "tatoeba",
+    "ja": "この糸はよりが強い。",
+    "reading": "このいとはよりがつよい。",
+    "en": "This thread has a tight twist.",
+    "source": "authored",
     "furigana": [
      [
-      "さびつかせるよりもすり",
+      "この",
       null
      ],
      [
-      "切",
-      "き"
+      "糸",
+      "いと"
      ],
      [
-      "らしたほうがいい。",
+      "はよりが",
+      null
+     ],
+     [
+      "強",
+      "つよ"
+     ],
+     [
+      "い。",
       null
      ]
     ]
@@ -25502,7 +25446,11 @@
    "より"
   ],
   "exam": {
-   "pos": "adverb"
+   "pos": "adverb",
+   "at": [
+    0,
+    4
+   ]
   }
  },
  {
@@ -25522,40 +25470,25 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "率直に言って、君のヘアースタイルは好きじゃないよ。",
-    "en": "Frankly speaking, I don't like your haircut.",
-    "source": "tatoeba",
+    "ja": "新しいスタイルの店ができた。",
+    "reading": "あたらしいスタイルのみせができた。",
+    "en": "A new style of shop has opened.",
+    "source": "authored",
     "furigana": [
      [
-      "率直",
-      "そっちょく"
+      "新",
+      "あたら"
      ],
      [
-      "に",
+      "しいスタイルの",
       null
      ],
      [
-      "言",
-      "い"
+      "店",
+      "みせ"
      ],
      [
-      "って、",
-      null
-     ],
-     [
-      "君",
-      "きみ"
-     ],
-     [
-      "のヘアースタイルは",
-      null
-     ],
-     [
-      "好",
-      "す"
-     ],
-     [
-      "きじゃないよ。",
+      "ができた。",
       null
      ]
     ]
@@ -25565,7 +25498,11 @@
    "スタイル"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    3
+   ]
   }
  },
  {
@@ -27102,12 +27039,8 @@
       "しゅう"
      ],
      [
-      "５",
-      null
-     ],
-     [
-      "日",
-      "にち"
+      "５日",
+      "いつか"
      ],
      [
       "労働",
@@ -27346,28 +27279,49 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "この道はそこでハイウエイに合流する。",
-    "en": "This road joins the highway there.",
-    "source": "tatoeba",
+    "ja": "道が分からなかった。そこで、駅の人に聞いた。",
+    "reading": "みちがわからなかった。そこで、えきのひとにきいた。",
+    "en": "I didn't know the way. So I asked someone at the station.",
+    "source": "authored",
     "furigana": [
-     [
-      "この",
-      null
-     ],
      [
       "道",
       "みち"
      ],
      [
-      "はそこでハイウエイに",
+      "が",
       null
      ],
      [
-      "合流",
-      "ごうりゅう"
+      "分",
+      "わ"
      ],
      [
-      "する。",
+      "からなかった。そこで、",
+      null
+     ],
+     [
+      "駅",
+      "えき"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "人",
+      "ひと"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "聞",
+      "き"
+     ],
+     [
+      "いた。",
       null
      ]
     ]
@@ -27377,7 +27331,11 @@
    "そこで"
   ],
   "exam": {
-   "pos": "conjunction"
+   "pos": "conjunction",
+   "at": [
+    0,
+    10
+   ]
   }
  },
  {
@@ -27714,20 +27672,21 @@
   "difficulty": 17,
   "examples": [
    {
-    "ja": "その語に相当するようなフランス語を知っていますか。",
-    "en": "Do you know the French equivalent of the word?",
-    "source": "tatoeba",
+    "ja": "この仕事は相当難しい。",
+    "reading": "このしごとはそうとうむずかしい。",
+    "en": "This job is fairly difficult.",
+    "source": "authored",
     "furigana": [
      [
-      "その",
+      "この",
       null
      ],
      [
-      "語",
-      "かたり"
+      "仕事",
+      "しごと"
      ],
      [
-      "に",
+      "は",
       null
      ],
      [
@@ -27735,23 +27694,11 @@
       "そうとう"
      ],
      [
-      "するようなフランス",
-      null
+      "難",
+      "むずか"
      ],
      [
-      "語",
-      "ご"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "知",
-      "し"
-     ],
-     [
-      "っていますか。",
+      "しい。",
       null
      ]
     ]
@@ -27762,6 +27709,15 @@
   ],
   "exam": {
    "pos": "adverb",
+   "at": [
+    0,
+    5
+   ],
+   "spelling": [
+    "総当",
+    "相東",
+    "世当"
+   ],
    "synonyms": [
     "かなり"
    ]
@@ -28142,28 +28098,17 @@
   "difficulty": 16,
   "examples": [
    {
-    "ja": "彼はこの数年間ずっと身体の具合が良くない。",
-    "en": "He has not been in good health for some years.",
-    "source": "tatoeba",
+    "ja": "学校で身体検査を受けた。",
+    "reading": "がっこうでしんたいけんさをうけた。",
+    "en": "I had a physical examination at school.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "学校",
+      "がっこう"
      ],
      [
-      "はこの",
-      null
-     ],
-     [
-      "数",
-      "すう"
-     ],
-     [
-      "年間",
-      "ねんかん"
-     ],
-     [
-      "ずっと",
+      "で",
       null
      ],
      [
@@ -28171,23 +28116,19 @@
       "しんたい"
      ],
      [
-      "の",
+      "検査",
+      "けんさ"
+     ],
+     [
+      "を",
       null
      ],
      [
-      "具合",
-      "ぐあい"
+      "受",
+      "う"
      ],
      [
-      "が",
-      null
-     ],
-     [
-      "良",
-      "よ"
-     ],
-     [
-      "くない。",
+      "けた。",
       null
      ]
     ]
@@ -28200,7 +28141,7 @@
    "pos": "noun",
    "at": [
     0,
-    10
+    3
    ],
    "spelling": [
     "新体",
@@ -28292,40 +28233,29 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "彼は立ち止まってポスターをのぞき込んだ。",
-    "en": "He paused to look at the poster.",
-    "source": "tatoeba",
+    "ja": "彼女は世界的なスターになった。",
+    "reading": "かのじょはせかいてきなスターになった。",
+    "en": "She became a world-famous star.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "彼女",
+      "かのじょ"
      ],
      [
       "は",
       null
      ],
      [
-      "立",
-      "た"
+      "世界",
+      "せかい"
      ],
      [
-      "ち",
-      null
+      "的",
+      "てき"
      ],
      [
-      "止",
-      "ど"
-     ],
-     [
-      "まってポスターをのぞき",
-      null
-     ],
-     [
-      "込",
-      "こ"
-     ],
-     [
-      "んだ。",
+      "なスターになった。",
       null
      ]
     ]
@@ -28335,7 +28265,11 @@
    "スター"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    7
+   ]
   }
  },
  {
@@ -29750,32 +29684,29 @@
   "difficulty": 2,
   "examples": [
    {
-    "ja": "私は退職するつもりだときのう申し出た。",
-    "en": "I gave notice at work yesterday.",
-    "source": "tatoeba",
+    "ja": "この水道は水の出が悪い。",
+    "reading": "このすいどうはみずのでがわるい。",
+    "en": "The water doesn't come out of this tap well.",
+    "source": "authored",
     "furigana": [
      [
-      "私",
-      "わたし"
+      "この",
+      null
+     ],
+     [
+      "水道",
+      "すいどう"
      ],
      [
       "は",
       null
      ],
      [
-      "退職",
-      "たいしょく"
+      "水",
+      "みず"
      ],
      [
-      "するつもりだときのう",
-      null
-     ],
-     [
-      "申",
-      "もう"
-     ],
-     [
-      "し",
+      "の",
       null
      ],
      [
@@ -29783,7 +29714,15 @@
       "で"
      ],
      [
-      "た。",
+      "が",
+      null
+     ],
+     [
+      "悪",
+      "わる"
+     ],
+     [
+      "い。",
       null
      ]
     ]
@@ -29804,7 +29743,11 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    7
+   ]
   }
  },
  {
@@ -29971,7 +29914,7 @@
      ],
      [
       "日",
-      "にち"
+      "ひ"
      ],
      [
       "ごとに",
@@ -30030,32 +29973,33 @@
   "difficulty": 12,
   "examples": [
    {
-    "ja": "競争それ自体は善でも悪でもない。",
-    "en": "Competition is neither good nor evil in itself.",
-    "source": "tatoeba",
+    "ja": "映画の中で、彼は悪と戦う。",
+    "reading": "えいがのなかで、かれはあくとたたかう。",
+    "en": "In the film, he fights against evil.",
+    "source": "authored",
     "furigana": [
      [
-      "競争",
-      "きょうそう"
+      "映画",
+      "えいが"
      ],
      [
-      "それ",
+      "の",
       null
      ],
      [
-      "自体",
-      "じたい"
+      "中",
+      "なか"
+     ],
+     [
+      "で、",
+      null
+     ],
+     [
+      "彼",
+      "かれ"
      ],
      [
       "は",
-      null
-     ],
-     [
-      "善",
-      "ぜん"
-     ],
-     [
-      "でも",
       null
      ],
      [
@@ -30063,7 +30007,15 @@
       "あく"
      ],
      [
-      "でもない。",
+      "と",
+      null
+     ],
+     [
+      "戦",
+      "たたか"
+     ],
+     [
+      "う。",
       null
      ]
     ]
@@ -30338,12 +30290,33 @@
   "difficulty": 9,
   "examples": [
    {
-    "ja": "シップ・アイランドのあたりは、相も変わらぬ森林地帯で、相変わらず住む人とてなかった。",
-    "en": "The Ship Island region was as woody and tenantless as ever.",
-    "source": "tatoeba",
+    "ja": "病人の顔に死の相が出ていた。",
+    "reading": "びょうにんのかおにしのそうがでていた。",
+    "en": "The look of death was on the sick man's face.",
+    "source": "authored",
     "furigana": [
      [
-      "シップ・アイランドのあたりは、",
+      "病人",
+      "びょうにん"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "顔",
+      "かお"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "死",
+      "し"
+     ],
+     [
+      "の",
       null
      ],
      [
@@ -30351,47 +30324,15 @@
       "そう"
      ],
      [
-      "も",
+      "が",
       null
      ],
      [
-      "変",
-      "か"
+      "出",
+      "で"
      ],
      [
-      "わらぬ",
-      null
-     ],
-     [
-      "森林地帯",
-      "しんりんちたい"
-     ],
-     [
-      "で、",
-      null
-     ],
-     [
-      "相変",
-      "あいか"
-     ],
-     [
-      "わらず",
-      null
-     ],
-     [
-      "住",
-      "す"
-     ],
-     [
-      "む",
-      null
-     ],
-     [
-      "人",
-      "ひと"
-     ],
-     [
-      "とてなかった。",
+      "ていた。",
       null
      ]
     ]
@@ -31080,28 +31021,37 @@
   "difficulty": 9,
   "examples": [
    {
-    "ja": "ボブはいろいろな種類の木の実を見つけた。",
-    "en": "Bob found various kinds of nuts.",
-    "source": "tatoeba",
+    "ja": "この木は秋に赤い実がなる。",
+    "reading": "このきはあきにあかいみがなる。",
+    "en": "This tree bears red fruit in autumn.",
+    "source": "authored",
     "furigana": [
      [
-      "ボブはいろいろな",
-      null
-     ],
-     [
-      "種類",
-      "しゅるい"
-     ],
-     [
-      "の",
+      "この",
       null
      ],
      [
       "木",
-      "こ"
+      "き"
      ],
      [
-      "の",
+      "は",
+      null
+     ],
+     [
+      "秋",
+      "あき"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "赤",
+      "あか"
+     ],
+     [
+      "い",
       null
      ],
      [
@@ -31109,15 +31059,7 @@
       "み"
      ],
      [
-      "を",
-      null
-     ],
-     [
-      "見",
-      "み"
-     ],
-     [
-      "つけた。",
+      "がなる。",
       null
      ]
     ]
@@ -31139,7 +31081,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    8
+   ],
+   "spelling": [
+    "定",
+    "家",
+    "安"
+   ]
   }
  },
  {
@@ -32278,28 +32229,28 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "スーツケースが一つ見あたりません。",
-    "en": "One of my suitcases is missing.",
+    "ja": "この規則はすべてのケースに適応する。",
+    "en": "This rule applies to all cases.",
     "source": "tatoeba",
     "furigana": [
      [
-      "スーツケースが",
+      "この",
       null
      ],
      [
-      "一",
-      "ひと"
+      "規則",
+      "きそく"
      ],
      [
-      "つ",
+      "はすべてのケースに",
       null
      ],
      [
-      "見",
-      "み"
+      "適応",
+      "てきおう"
      ],
      [
-      "あたりません。",
+      "する。",
       null
      ]
     ]
@@ -32309,7 +32260,11 @@
    "ケース"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    9
+   ]
   }
  },
  {
@@ -32371,24 +32326,17 @@
     ]
    },
    {
-    "ja": "末の娘にはいつもリンゴの３分の１が与えられる。",
-    "en": "One-third of an apple is always given to our youngest daughter.",
-    "source": "tatoeba",
+    "ja": "自分の分は自分で払います。",
+    "reading": "じぶんのぶんはじぶんではらいます。",
+    "en": "I'll pay for my own share.",
+    "source": "authored",
     "furigana": [
      [
-      "末",
-      "すえ"
+      "自分",
+      "じぶん"
      ],
      [
       "の",
-      null
-     ],
-     [
-      "娘",
-      "むすめ"
-     ],
-     [
-      "にはいつもリンゴの３",
       null
      ],
      [
@@ -32396,15 +32344,23 @@
       "ぶん"
      ],
      [
-      "の１が",
+      "は",
       null
      ],
      [
-      "与",
-      "あた"
+      "自分",
+      "じぶん"
      ],
      [
-      "えられる。",
+      "で",
+      null
+     ],
+     [
+      "払",
+      "はら"
+     ],
+     [
+      "います。",
       null
      ]
     ]
@@ -32472,40 +32428,25 @@
   "difficulty": 11,
   "examples": [
    {
-    "ja": "別にサービス料を申し受けます。",
-    "en": "The service charge is extra.",
-    "source": "tatoeba",
+    "ja": "別に行きたくない。",
+    "reading": "べつにいきたくない。",
+    "en": "I don't particularly want to go.",
+    "source": "authored",
     "furigana": [
      [
       "別",
       "べつ"
      ],
      [
-      "にサービス",
+      "に",
       null
      ],
      [
-      "料",
-      "りょう"
+      "行",
+      "い"
      ],
      [
-      "を",
-      null
-     ],
-     [
-      "申",
-      "もう"
-     ],
-     [
-      "し",
-      null
-     ],
-     [
-      "受",
-      "う"
-     ],
-     [
-      "けます。",
+      "きたくない。",
       null
      ]
     ]
@@ -32515,16 +32456,7 @@
    "べつに"
   ],
   "exam": {
-   "pos": "adverb",
-   "at": [
-    0,
-    0
-   ],
-   "spelling": [
-    "国に",
-    "事に",
-    "前に"
-   ]
+   "pos": "adverb"
   }
  },
  {
@@ -33044,52 +32976,29 @@
   "difficulty": 13,
   "examples": [
    {
-    "ja": "感覚的にそれに違和感を感じるが、一体それが何なのかわからなかった。",
-    "en": "Even though I felt that there was something strange, I just didn't know what it was.",
-    "source": "tatoeba",
+    "ja": "一体何が起こったのですか。",
+    "reading": "いったいなにがおこったのですか。",
+    "en": "What on earth happened?",
+    "source": "authored",
     "furigana": [
-     [
-      "感覚",
-      "かんかく"
-     ],
-     [
-      "的",
-      "てき"
-     ],
-     [
-      "にそれに",
-      null
-     ],
-     [
-      "違和感",
-      "いわかん"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "感",
-      "かん"
-     ],
-     [
-      "じるが、",
-      null
-     ],
      [
       "一体",
       "いったい"
-     ],
-     [
-      "それが",
-      null
      ],
      [
       "何",
       "なに"
      ],
      [
-      "なのかわからなかった。",
+      "が",
+      null
+     ],
+     [
+      "起",
+      "お"
+     ],
+     [
+      "こったのですか。",
       null
      ]
     ]
@@ -33216,12 +33125,8 @@
     "source": "tatoeba",
     "furigana": [
      [
-      "一",
-      "いち"
-     ],
-     [
-      "人",
-      "にん"
+      "一人",
+      "ひとり"
      ],
      [
       "の",
@@ -33725,12 +33630,8 @@
       null
      ],
      [
-      "一",
-      "いち"
-     ],
-     [
-      "人",
-      "にん"
+      "一人",
+      "ひとり"
      ],
      [
       "が",
@@ -35617,44 +35518,17 @@
   "difficulty": 13,
   "examples": [
    {
-    "ja": "彼らは改革案を断固として推し進めるつもりのようだ。",
-    "en": "They seem determined to press forward with their program of reform.",
-    "source": "tatoeba",
+    "ja": "計画を進めることにした。",
+    "reading": "けいかくをすすめることにした。",
+    "en": "We decided to go ahead with the plan.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
-     ],
-     [
-      "らは",
-      null
-     ],
-     [
-      "改革",
-      "かいかく"
-     ],
-     [
-      "案",
-      "あん"
+      "計画",
+      "けいかく"
      ],
      [
       "を",
-      null
-     ],
-     [
-      "断固",
-      "だんこ"
-     ],
-     [
-      "として",
-      null
-     ],
-     [
-      "推",
-      "お"
-     ],
-     [
-      "し",
       null
      ],
      [
@@ -35662,7 +35536,7 @@
       "すす"
      ],
      [
-      "めるつもりのようだ。",
+      "めることにした。",
       null
      ]
     ]
@@ -35672,7 +35546,16 @@
    "すすめる"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "連める",
+    "通める",
+    "道める"
+   ]
   }
  },
  {
@@ -36217,12 +36100,12 @@
       "かいいん"
      ],
      [
-      "は１",
+      "は",
       null
      ],
      [
-      "人",
-      "にん"
+      "１人",
+      "ひとり"
      ],
      [
       "残",
@@ -36451,7 +36334,7 @@
      ],
      [
       "者",
-      "しゃ"
+      "もの"
      ],
      [
       "すべからく",
@@ -36524,12 +36407,8 @@
     "source": "tatoeba",
     "furigana": [
      [
-      "２",
-      null
-     ],
-     [
-      "人",
-      "にん"
+      "２人",
+      "ふたり"
      ],
      [
       "の",
@@ -37012,40 +36891,13 @@
   "difficulty": 2,
   "examples": [
    {
-    "ja": "彼女が欲しいって言ってたコート、目の玉が飛び出るほど高かったんだ。",
-    "en": "The coat she wanted was eye-poppingly expensive.",
-    "source": "tatoeba",
+    "ja": "ガラスの玉が床に落ちた。",
+    "reading": "ガラスのたまがゆかにおちた。",
+    "en": "A glass ball fell on the floor.",
+    "source": "authored",
     "furigana": [
      [
-      "彼女",
-      "かのじょ"
-     ],
-     [
-      "が",
-      null
-     ],
-     [
-      "欲",
-      "ほ"
-     ],
-     [
-      "しいって",
-      null
-     ],
-     [
-      "言",
-      "い"
-     ],
-     [
-      "ってたコート、",
-      null
-     ],
-     [
-      "目",
-      "め"
-     ],
-     [
-      "の",
+      "ガラスの",
       null
      ],
      [
@@ -37057,27 +36909,19 @@
       null
      ],
      [
-      "飛",
-      "と"
+      "床",
+      "ゆか"
      ],
      [
-      "び",
+      "に",
       null
      ],
      [
-      "出",
-      "で"
+      "落",
+      "お"
      ],
      [
-      "るほど",
-      null
-     ],
-     [
-      "高",
-      "たか"
-     ],
-     [
-      "かったんだ。",
+      "ちた。",
       null
      ]
     ]
@@ -37097,6 +36941,15 @@
   },
   "exam": {
    "pos": "noun",
+   "at": [
+    0,
+    4
+   ],
+   "spelling": [
+    "国",
+    "以",
+    "向"
+   ],
    "synonyms": [
     "球"
    ]
@@ -37203,20 +37056,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "ぼくにはまるでその理由がわからない。",
-    "en": "I have no idea why it is so.",
-    "source": "tatoeba",
+    "ja": "今日はまるで夏のように暑い。",
+    "reading": "きょうはまるでなつのようにあつい。",
+    "en": "Today is hot, just like summer.",
+    "source": "authored",
     "furigana": [
      [
-      "ぼくにはまるでその",
+      "今日",
+      "きょう"
+     ],
+     [
+      "はまるで",
       null
      ],
      [
-      "理由",
-      "りゆう"
+      "夏",
+      "なつ"
      ],
      [
-      "がわからない。",
+      "のように",
+      null
+     ],
+     [
+      "暑",
+      "あつ"
+     ],
+     [
+      "い。",
       null
      ]
     ]
@@ -37229,7 +37095,7 @@
    "pos": "adverb",
    "at": [
     0,
-    4
+    3
    ]
   }
  },
@@ -37251,76 +37117,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "その現在建設中の工場は、一日当たり3000台のビデオデッキを組み立てられる。",
-    "en": "The factory now under construction will assemble 3,000 VCR units per day.",
-    "source": "tatoeba",
+    "ja": "週末は家でビデオを見た。",
+    "reading": "しゅうまつはいえでビデオをみた。",
+    "en": "I watched a video at home over the weekend.",
+    "source": "authored",
     "furigana": [
      [
-      "その",
+      "週末",
+      "しゅうまつ"
+     ],
+     [
+      "は",
       null
      ],
      [
-      "現在",
-      "げんざい"
+      "家",
+      "いえ"
      ],
      [
-      "建設",
-      "けんせつ"
-     ],
-     [
-      "中",
-      "ちゅう"
-     ],
-     [
-      "の",
+      "でビデオを",
       null
      ],
      [
-      "工場",
-      "こうじょう"
+      "見",
+      "み"
      ],
      [
-      "は、",
-      null
-     ],
-     [
-      "一",
-      "いち"
-     ],
-     [
-      "日",
-      "にち"
-     ],
-     [
-      "当",
-      "あ"
-     ],
-     [
-      "たり3000",
-      null
-     ],
-     [
-      "台",
-      "だい"
-     ],
-     [
-      "のビデオデッキを",
-      null
-     ],
-     [
-      "組",
-      "く"
-     ],
-     [
-      "み",
-      null
-     ],
-     [
-      "立",
-      "た"
-     ],
-     [
-      "てられる。",
+      "た。",
       null
      ]
     ]
@@ -37330,7 +37153,11 @@
    "ビデオ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    5
+   ]
   }
  },
  {
@@ -37351,20 +37178,17 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "スミスは日曜日にはきまってやってくる。",
-    "en": "Mr. Smith is sure to come on Sunday.",
-    "source": "tatoeba",
+    "ja": "計算でミスをしてしまった。",
+    "reading": "けいさんでミスをしてしまった。",
+    "en": "I made a mistake in the calculation.",
+    "source": "authored",
     "furigana": [
      [
-      "スミスは",
-      null
+      "計算",
+      "けいさん"
      ],
      [
-      "日曜日",
-      "にちようび"
-     ],
-     [
-      "にはきまってやってくる。",
+      "でミスをしてしまった。",
       null
      ]
     ]
@@ -37374,7 +37198,11 @@
    "ミス"
   ],
   "exam": {
-   "pos": "suru-noun"
+   "pos": "suru-noun",
+   "at": [
+    0,
+    3
+   ]
   }
  },
  {
@@ -40396,32 +40224,25 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "今日は主にホームレスの問題をとりあげます。",
-    "en": "Today we're going to focus on the question of homeless people.",
-    "source": "tatoeba",
+    "ja": "電車がホームに入ってきた。",
+    "reading": "でんしゃがホームにはいってきた。",
+    "en": "The train came in to the platform.",
+    "source": "authored",
     "furigana": [
      [
-      "今日",
-      "きょう"
+      "電車",
+      "でんしゃ"
      ],
      [
-      "は",
+      "がホームに",
       null
      ],
      [
-      "主",
-      "おも"
+      "入",
+      "はい"
      ],
      [
-      "にホームレスの",
-      null
-     ],
-     [
-      "問題",
-      "もんだい"
-     ],
-     [
-      "をとりあげます。",
+      "ってきた。",
       null
      ]
     ]
@@ -40431,7 +40252,11 @@
    "ホーム"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    3
+   ]
   }
  },
  {
@@ -41031,24 +40856,25 @@
   "difficulty": 32,
   "examples": [
    {
-    "ja": "彼女は根っからのコーヒー党です。",
-    "en": "She's die-hard coffee drinker.",
-    "source": "tatoeba",
+    "ja": "彼は新しい党を作った。",
+    "reading": "かれはあたらしいとうをつくった。",
+    "en": "He formed a new political party.",
+    "source": "authored",
     "furigana": [
      [
-      "彼女",
-      "かのじょ"
+      "彼",
+      "かれ"
      ],
      [
       "は",
       null
      ],
      [
-      "根",
-      "ね"
+      "新",
+      "あたら"
      ],
      [
-      "っからのコーヒー",
+      "しい",
       null
      ],
      [
@@ -41056,7 +40882,15 @@
       "とう"
      ],
      [
-      "です。",
+      "を",
+      null
+     ],
+     [
+      "作",
+      "つく"
+     ],
+     [
+      "った。",
       null
      ]
     ]
@@ -41078,7 +40912,7 @@
    "pos": "noun",
    "at": [
     0,
-    12
+    5
    ],
    "spelling": [
     "常",
@@ -41171,32 +41005,17 @@
   "difficulty": 5,
   "examples": [
    {
-    "ja": "君の家の見取り図を書いてよ。",
-    "en": "Make a sketch of your house.",
-    "source": "tatoeba",
+    "ja": "次の図を見てください。",
+    "reading": "つぎのずをみてください。",
+    "en": "Please look at the following figure.",
+    "source": "authored",
     "furigana": [
      [
-      "君",
-      "きみ"
+      "次",
+      "つぎ"
      ],
      [
       "の",
-      null
-     ],
-     [
-      "家",
-      "いえ"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "見取",
-      "みと"
-     ],
-     [
-      "り",
       null
      ],
      [
@@ -41208,11 +41027,11 @@
       null
      ],
      [
-      "書",
-      "か"
+      "見",
+      "み"
      ],
      [
-      "いてよ。",
+      "てください。",
       null
      ]
     ]
@@ -41232,7 +41051,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "国",
+    "民",
+    "回"
+   ]
   }
  },
  {
@@ -41575,7 +41403,15 @@
       "おに"
      ],
      [
-      "の霍乱ともっぱらの",
+      "の",
+      null
+     ],
+     [
+      "霍乱",
+      "かくらん"
+     ],
+     [
+      "ともっぱらの",
       null
      ],
      [
@@ -42012,7 +41848,7 @@
      ],
      [
       "金",
-      "きん"
+      "かね"
      ],
      [
       "は",
@@ -42285,7 +42121,7 @@
      ],
      [
       "一目",
-      "いちもく"
+      "ひとめ"
      ],
      [
       "で",
@@ -44331,29 +44167,30 @@
   "difficulty": 29,
   "examples": [
    {
-    "ja": "悪政に苦しむ国民を無視するわけにはいけません。",
-    "en": "We must not ignore populations suffering under misgovernment.",
-    "source": "tatoeba",
+    "ja": "彼は私の質問を無視した。",
+    "reading": "かれはわたしのしつもんをむしした。",
+    "en": "He ignored my question.",
+    "source": "authored",
     "furigana": [
      [
-      "悪政",
-      "あくせい"
+      "彼",
+      "かれ"
      ],
      [
-      "に",
+      "は",
       null
      ],
      [
-      "苦",
-      "くる"
+      "私",
+      "わたし"
      ],
      [
-      "しむ",
+      "の",
       null
      ],
      [
-      "国民",
-      "こくみん"
+      "質問",
+      "しつもん"
      ],
      [
       "を",
@@ -44364,7 +44201,7 @@
       "むし"
      ],
      [
-      "するわけにはいけません。",
+      "した。",
       null
      ]
     ]
@@ -44377,7 +44214,7 @@
    "pos": "suru-noun",
    "at": [
     0,
-    9
+    7
    ],
    "spelling": [
     "生視",
@@ -46170,20 +46007,41 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "スージーほど上手にピアノをひけるとよいのだが。",
-    "en": "I wish I could play the piano as well as Susie.",
-    "source": "tatoeba",
+    "ja": "急いで行った。だが、店は閉まっていた。",
+    "reading": "いそいでいった。だが、みせはしまっていた。",
+    "en": "I hurried there. But the shop was closed.",
+    "source": "authored",
     "furigana": [
      [
-      "スージーほど",
+      "急",
+      "いそ"
+     ],
+     [
+      "いで",
       null
      ],
      [
-      "上手",
-      "じょうず"
+      "行",
+      "い"
      ],
      [
-      "にピアノをひけるとよいのだが。",
+      "った。だが、",
+      null
+     ],
+     [
+      "店",
+      "みせ"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "閉",
+      "し"
+     ],
+     [
+      "まっていた。",
       null
      ]
     ]
@@ -46193,7 +46051,11 @@
    "だが"
   ],
   "exam": {
-   "pos": "conjunction"
+   "pos": "conjunction",
+   "at": [
+    0,
+    7
+   ]
   }
  },
  {
@@ -46213,40 +46075,25 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "先生はノートを取ることの大切さを強調した。",
-    "en": "The teacher stressed the importance of taking notes.",
-    "source": "tatoeba",
+    "ja": "彼の答えはノーだった。",
+    "reading": "かれのこたえはノーだった。",
+    "en": "His answer was no.",
+    "source": "authored",
     "furigana": [
      [
-      "先生",
-      "せんせい"
+      "彼",
+      "かれ"
      ],
      [
-      "はノートを",
+      "の",
       null
      ],
      [
-      "取",
-      "と"
+      "答",
+      "こた"
      ],
      [
-      "ることの",
-      null
-     ],
-     [
-      "大切",
-      "たいせつ"
-     ],
-     [
-      "さを",
-      null
-     ],
-     [
-      "強調",
-      "きょうちょう"
-     ],
-     [
-      "した。",
+      "えはノーだった。",
       null
      ]
     ]
@@ -46893,16 +46740,17 @@
   "difficulty": 26,
   "examples": [
    {
-    "ja": "今日は汗ばむような陽気だ。",
-    "en": "It's warm enough today to bring out a slight sweat.",
-    "source": "tatoeba",
+    "ja": "走ったので汗をかいた。",
+    "reading": "はしったのであせをかいた。",
+    "en": "I sweated because I had been running.",
+    "source": "authored",
     "furigana": [
      [
-      "今日",
-      "きょう"
+      "走",
+      "はし"
      ],
      [
-      "は",
+      "ったので",
       null
      ],
      [
@@ -46910,15 +46758,7 @@
       "あせ"
      ],
      [
-      "ばむような",
-      null
-     ],
-     [
-      "陽気",
-      "ようき"
-     ],
-     [
-      "だ。",
+      "をかいた。",
       null
      ]
     ]
@@ -46936,7 +46776,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    5
+   ],
+   "spelling": [
+    "決",
+    "治",
+    "平"
+   ]
   }
  },
  {
@@ -47552,32 +47401,41 @@
   "difficulty": 14,
   "examples": [
    {
-    "ja": "働きすぎで彼は病気になってしまった。",
-    "en": "As a consequence of overwork, he became ill.",
-    "source": "tatoeba",
+    "ja": "薬の働きで熱が下がった。",
+    "reading": "くすりのはたらきでねつがさがった。",
+    "en": "The fever went down thanks to the action of the medicine.",
+    "source": "authored",
     "furigana": [
+     [
+      "薬",
+      "くすり"
+     ],
+     [
+      "の",
+      null
+     ],
      [
       "働",
       "はたら"
      ],
      [
-      "きすぎで",
+      "きで",
       null
      ],
      [
-      "彼",
-      "かれ"
+      "熱",
+      "ねつ"
      ],
      [
-      "は",
+      "が",
       null
      ],
      [
-      "病気",
-      "びょうき"
+      "下",
+      "さ"
      ],
      [
-      "になってしまった。",
+      "がった。",
       null
      ]
     ]
@@ -47590,7 +47448,7 @@
    "pos": "noun",
    "at": [
     0,
-    0
+    2
    ],
    "spelling": [
     "動き",
@@ -48666,48 +48524,29 @@
   "difficulty": 17,
   "examples": [
    {
-    "ja": "汽車の中で眠っている間に、財布と定期を盗まれてしまった。",
-    "en": "I had my purse and commuter ticket stolen while I was sleeping in the train.",
-    "source": "tatoeba",
+    "ja": "月に一度、定期の会議がある。",
+    "reading": "つきにいちど、ていきのかいぎがある。",
+    "en": "There is a regular meeting once a month.",
+    "source": "authored",
     "furigana": [
      [
-      "汽車",
-      "きしゃ"
+      "月",
+      "つき"
      ],
      [
-      "の",
+      "に",
       null
      ],
      [
-      "中",
-      "なか"
+      "一",
+      "いち"
      ],
      [
-      "で",
-      null
+      "度",
+      "ど"
      ],
      [
-      "眠",
-      "ねむ"
-     ],
-     [
-      "っている",
-      null
-     ],
-     [
-      "間",
-      "ま"
-     ],
-     [
-      "に、",
-      null
-     ],
-     [
-      "財布",
-      "さいふ"
-     ],
-     [
-      "と",
+      "、",
       null
      ],
      [
@@ -48715,15 +48554,15 @@
       "ていき"
      ],
      [
-      "を",
+      "の",
       null
      ],
      [
-      "盗",
-      "ぬす"
+      "会議",
+      "かいぎ"
      ],
      [
-      "まれてしまった。",
+      "がある。",
       null
      ]
     ]
@@ -48736,7 +48575,7 @@
    "pos": "noun",
    "at": [
     0,
-    16
+    5
    ],
    "spelling": [
     "体期",
@@ -48914,12 +48753,17 @@
   "difficulty": 11,
   "examples": [
    {
-    "ja": "その便せんには校章が打ち出しにされている。",
-    "en": "The note is embossed with the school emblem.",
-    "source": "tatoeba",
+    "ja": "次の便で東京へ行く。",
+    "reading": "つぎのびんでとうきょうへいく。",
+    "en": "I'm going to Tokyo on the next flight.",
+    "source": "authored",
     "furigana": [
      [
-      "その",
+      "次",
+      "つぎ"
+     ],
+     [
+      "の",
       null
      ],
      [
@@ -48927,31 +48771,23 @@
       "びん"
      ],
      [
-      "せんには",
+      "で",
       null
      ],
      [
-      "校章",
-      "こうしょう"
+      "東京",
+      "とうきょう"
      ],
      [
-      "が",
+      "へ",
       null
      ],
      [
-      "打",
-      "う"
+      "行",
+      "い"
      ],
      [
-      "ち",
-      null
-     ],
-     [
-      "出",
-      "だ"
-     ],
-     [
-      "しにされている。",
+      "く。",
       null
      ]
     ]
@@ -48970,7 +48806,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "更",
+    "使",
+    "低"
+   ]
   }
  },
  {
@@ -49400,20 +49245,37 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "カールが優等生だったはずがない。",
-    "en": "Carl cannot have been a model student.",
-    "source": "tatoeba",
+    "ja": "カー用品の店で働いている。",
+    "reading": "カーようひんのみせではたらいている。",
+    "en": "I work at a car accessories shop.",
+    "source": "authored",
     "furigana": [
      [
-      "カールが",
+      "カー",
       null
      ],
      [
-      "優等生",
-      "ゆうとうせい"
+      "用品",
+      "ようひん"
      ],
      [
-      "だったはずがない。",
+      "の",
+      null
+     ],
+     [
+      "店",
+      "みせ"
+     ],
+     [
+      "で",
+      null
+     ],
+     [
+      "働",
+      "はたら"
+     ],
+     [
+      "いている。",
       null
      ]
     ]
@@ -49423,7 +49285,11 @@
    "カー"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -50653,12 +50519,37 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "このシャフトはピストンとつながっている。",
-    "en": "This shaft links with a piston.",
-    "source": "tatoeba",
+    "ja": "このトラックは二トンの荷物を運べる。",
+    "reading": "このトラックはにトンのにもつをはこべる。",
+    "en": "This truck can carry two tons of cargo.",
+    "source": "authored",
     "furigana": [
      [
-      "このシャフトはピストンとつながっている。",
+      "このトラックは",
+      null
+     ],
+     [
+      "二",
+      "に"
+     ],
+     [
+      "トンの",
+      null
+     ],
+     [
+      "荷物",
+      "にもつ"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "運",
+      "はこ"
+     ],
+     [
+      "べる。",
       null
      ]
     ]
@@ -50668,7 +50559,11 @@
    "トン"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    8
+   ]
   }
  },
  {
@@ -51481,44 +51376,25 @@
   "difficulty": 19,
   "examples": [
    {
-    "ja": "あの老人は食べ物に難しい。",
-    "en": "That old man is a fussy eater.",
-    "source": "tatoeba",
+    "ja": "老人に席をゆずった。",
+    "reading": "ろうじんにせきをゆずった。",
+    "en": "I gave up my seat to an elderly person.",
+    "source": "authored",
     "furigana": [
-     [
-      "あの",
-      null
-     ],
      [
       "老人",
       "ろうじん"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "食",
-      "た"
-     ],
-     [
-      "べ",
-      null
-     ],
-     [
-      "物",
-      "もの"
      ],
      [
       "に",
       null
      ],
      [
-      "難",
-      "むずか"
+      "席",
+      "せき"
      ],
      [
-      "しい。",
+      "をゆずった。",
       null
      ]
     ]
@@ -51531,7 +51407,7 @@
    "pos": "noun",
    "at": [
     0,
-    2
+    0
    ],
    "spelling": [
     "労人",
@@ -52952,20 +52828,17 @@
   "difficulty": 11,
   "examples": [
    {
-    "ja": "かわいそうな事にその老いた女性はまたもバッグを盗まれた。",
-    "en": "The poor old woman had her bag stolen again.",
-    "source": "tatoeba",
+    "ja": "父も老いを感じるようになった。",
+    "reading": "ちちもおいをかんじるようになった。",
+    "en": "My father has also begun to feel his age.",
+    "source": "authored",
     "furigana": [
      [
-      "かわいそうな",
-      null
+      "父",
+      "ちち"
      ],
      [
-      "事",
-      "こと"
-     ],
-     [
-      "にその",
+      "も",
       null
      ],
      [
@@ -52973,23 +52846,15 @@
       "お"
      ],
      [
-      "いた",
+      "いを",
       null
      ],
      [
-      "女性",
-      "じょせい"
+      "感",
+      "かん"
      ],
      [
-      "はまたもバッグを",
-      null
-     ],
-     [
-      "盗",
-      "ぬす"
-     ],
-     [
-      "まれた。",
+      "じるようになった。",
       null
      ]
     ]
@@ -52999,7 +52864,16 @@
    "おい"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "者い",
+    "化い",
+    "北い"
+   ]
   }
  },
  {
@@ -54070,24 +53944,17 @@
   "difficulty": 11,
   "examples": [
    {
-    "ja": "先程のはＰ波でした。Ｓ波が来ます。",
-    "en": "That was the P-wave just now. The S-wave is coming.",
-    "source": "tatoeba",
+    "ja": "今日は波が高い。",
+    "reading": "きょうはなみがたかい。",
+    "en": "The waves are high today.",
+    "source": "authored",
     "furigana": [
      [
-      "先程",
-      "さきほど"
+      "今日",
+      "きょう"
      ],
      [
-      "のはＰ",
-      null
-     ],
-     [
-      "波",
-      "なみ"
-     ],
-     [
-      "でした。Ｓ",
+      "は",
       null
      ],
      [
@@ -54099,11 +53966,11 @@
       null
      ],
      [
-      "来",
-      "き"
+      "高",
+      "たか"
      ],
      [
-      "ます。",
+      "い。",
       null
      ]
     ]
@@ -54124,7 +53991,7 @@
    "pos": "noun",
    "at": [
     0,
-    5
+    3
    ],
    "spelling": [
     "決",
@@ -54975,28 +54842,21 @@
   "difficulty": 15,
   "examples": [
    {
-    "ja": "産科・婦人科の計６１床も満床で、受け入れは不可能と答えたという。",
-    "en": "They replied that because all 61 beds in the obstetrics/gynaecology department were full, no admissions were possible.",
-    "source": "tatoeba",
+    "ja": "参加者は計二十人だった。",
+    "reading": "さんかしゃはけいにじゅうにんだった。",
+    "en": "There were twenty participants in total.",
+    "source": "authored",
     "furigana": [
      [
-      "産科",
+      "参加",
       "さんか"
      ],
      [
-      "・",
-      null
+      "者",
+      "しゃ"
      ],
      [
-      "婦人",
-      "ふじん"
-     ],
-     [
-      "科",
-      "か"
-     ],
-     [
-      "の",
+      "は",
       null
      ],
      [
@@ -55004,59 +54864,19 @@
       "けい"
      ],
      [
-      "６１",
-      null
+      "二",
+      "に"
      ],
      [
-      "床",
-      "しょう"
+      "十",
+      "じゅう"
      ],
      [
-      "も",
-      null
+      "人",
+      "にん"
      ],
      [
-      "満",
-      "まん"
-     ],
-     [
-      "床",
-      "ゆか"
-     ],
-     [
-      "で、",
-      null
-     ],
-     [
-      "受",
-      "う"
-     ],
-     [
-      "け",
-      null
-     ],
-     [
-      "入",
-      "い"
-     ],
-     [
-      "れは",
-      null
-     ],
-     [
-      "不可能",
-      "ふかのう"
-     ],
-     [
-      "と",
-      null
-     ],
-     [
-      "答",
-      "こた"
-     ],
-     [
-      "えたという。",
+      "だった。",
       null
      ]
     ]
@@ -55415,52 +55235,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "一難去ってまた一難、またまた難題が社長からトップダウンで降りてきたよ。",
-    "en": "No sooner had we finished working on one tough problem than the president sent us yet another straight from the top.",
-    "source": "tatoeba",
+    "ja": "今月は売り上げがダウンした。",
+    "reading": "こんげつはうりあげがダウンした。",
+    "en": "Sales went down this month.",
+    "source": "authored",
     "furigana": [
      [
-      "一難",
-      "いちなん"
+      "今月",
+      "こんげつ"
      ],
      [
-      "去",
-      "さ"
-     ],
-     [
-      "ってまた",
+      "は",
       null
      ],
      [
-      "一難",
-      "いちなん"
+      "売",
+      "う"
      ],
      [
-      "、またまた",
+      "り",
       null
      ],
      [
-      "難題",
-      "なんだい"
+      "上",
+      "あ"
      ],
      [
-      "が",
-      null
-     ],
-     [
-      "社長",
-      "しゃちょう"
-     ],
-     [
-      "からトップダウンで",
-      null
-     ],
-     [
-      "降",
-      "お"
-     ],
-     [
-      "りてきたよ。",
+      "げがダウンした。",
       null
      ]
     ]
@@ -55470,7 +55271,11 @@
    "ダウン"
   ],
   "exam": {
-   "pos": "suru-noun"
+   "pos": "suru-noun",
+   "at": [
+    0,
+    8
+   ]
   }
  },
  {
@@ -55543,40 +55348,17 @@
   "difficulty": 32,
   "examples": [
    {
-    "ja": "その言葉は彼の自負心を傷つけた。",
-    "en": "The words hurt his pride.",
-    "source": "tatoeba",
+    "ja": "手の傷がまだ痛い。",
+    "reading": "てのきずがまだいたい。",
+    "en": "The cut on my hand still hurts.",
+    "source": "authored",
     "furigana": [
      [
-      "その",
-      null
-     ],
-     [
-      "言葉",
-      "ことば"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "彼",
-      "かれ"
+      "手",
+      "て"
      ],
      [
       "の",
-      null
-     ],
-     [
-      "自負",
-      "じふ"
-     ],
-     [
-      "心",
-      "しん"
-     ],
-     [
-      "を",
       null
      ],
      [
@@ -55584,7 +55366,15 @@
       "きず"
      ],
      [
-      "つけた。",
+      "がまだ",
+      null
+     ],
+     [
+      "痛",
+      "いた"
+     ],
+     [
+      "い。",
       null
      ]
     ]
@@ -55603,7 +55393,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "側",
+    "備",
+    "族"
+   ]
   }
  },
  {
@@ -55685,7 +55484,7 @@
      ],
      [
       "種",
-      "たね"
+      "しゅ"
      ],
      [
       "の",
@@ -55835,40 +55634,33 @@
   "difficulty": 7,
   "examples": [
    {
-    "ja": "この電話番号に電話する方法を教えてください。",
-    "en": "Could you tell me how to call this number?",
-    "source": "tatoeba",
+    "ja": "私は今でも先生の教えを守っている。",
+    "reading": "わたしはいまでもせんせいのおしえをまもっている。",
+    "en": "I still follow my teacher's teachings.",
+    "source": "authored",
     "furigana": [
      [
-      "この",
+      "私",
+      "わたし"
+     ],
+     [
+      "は",
       null
      ],
      [
-      "電話",
-      "でんわ"
+      "今",
+      "いま"
      ],
      [
-      "番号",
-      "ばんごう"
-     ],
-     [
-      "に",
+      "でも",
       null
      ],
      [
-      "電話",
-      "でんわ"
+      "先生",
+      "せんせい"
      ],
      [
-      "する",
-      null
-     ],
-     [
-      "方法",
-      "ほうほう"
-     ],
-     [
-      "を",
+      "の",
       null
      ],
      [
@@ -55876,7 +55668,15 @@
       "おし"
      ],
      [
-      "えてください。",
+      "えを",
+      null
+     ],
+     [
+      "守",
+      "まも"
+     ],
+     [
+      "っている。",
       null
      ]
     ]
@@ -55886,7 +55686,16 @@
    "おしえ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    8
+   ],
+   "spelling": [
+    "政え",
+    "後え",
+    "務え"
+   ]
   }
  },
  {
@@ -58685,20 +58494,25 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "その映像はピントがあっていない。",
-    "en": "The image is not in focus.",
-    "source": "tatoeba",
+    "ja": "紙をピンで止めた。",
+    "reading": "かみをピンでとめた。",
+    "en": "I fastened the paper with a pin.",
+    "source": "authored",
     "furigana": [
      [
-      "その",
+      "紙",
+      "かみ"
+     ],
+     [
+      "をピンで",
       null
      ],
      [
-      "映像",
-      "えいぞう"
+      "止",
+      "と"
      ],
      [
-      "はピントがあっていない。",
+      "めた。",
       null
      ]
     ]
@@ -58728,20 +58542,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "プラスチックは割れにくい。",
-    "en": "Plastic does not break easily.",
-    "source": "tatoeba",
+    "ja": "五プラス三は八だ。",
+    "reading": "ごプラスさんははちだ。",
+    "en": "Five plus three is eight.",
+    "source": "authored",
     "furigana": [
      [
-      "プラスチックは",
+      "五",
+      "ご"
+     ],
+     [
+      "プラス",
       null
      ],
      [
-      "割",
-      "わ"
+      "三",
+      "さん"
      ],
      [
-      "れにくい。",
+      "は",
+      null
+     ],
+     [
+      "八",
+      "はち"
+     ],
+     [
+      "だ。",
       null
      ]
     ]
@@ -58751,7 +58578,11 @@
    "プラス"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    1
+   ]
   }
  },
  {
@@ -60584,25 +60415,14 @@
   "difficulty": 38,
   "examples": [
    {
-    "ja": "来客達は彼の奥さんの料理を十分賞味した。",
-    "en": "All the guests did justice to his wife's cooking.",
-    "source": "tatoeba",
+    "ja": "部屋の奥に大きな窓がある。",
+    "reading": "へやのおくにおおきなまどがある。",
+    "en": "There is a big window at the back of the room.",
+    "source": "authored",
     "furigana": [
      [
-      "来客",
-      "らいきゃく"
-     ],
-     [
-      "達",
-      "たち"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "彼",
-      "かれ"
+      "部屋",
+      "へや"
      ],
      [
       "の",
@@ -60613,27 +60433,23 @@
       "おく"
      ],
      [
-      "さんの",
+      "に",
       null
      ],
      [
-      "料理",
-      "りょうり"
+      "大",
+      "おお"
      ],
      [
-      "を",
+      "きな",
       null
      ],
      [
-      "十分",
-      "じゅうぶん"
+      "窓",
+      "まど"
      ],
      [
-      "賞味",
-      "しょうみ"
-     ],
-     [
-      "した。",
+      "がある。",
       null
      ]
     ]
@@ -60652,7 +60468,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "料",
+    "断",
+    "南"
+   ]
   }
  },
  {
@@ -61490,7 +61315,7 @@
      ],
      [
       "頃",
-      "ころ"
+      "ごろ"
      ],
      [
       "は",
@@ -63296,20 +63121,17 @@
   "difficulty": 13,
   "examples": [
    {
-    "ja": "司会者から、一言お祝いのスピーチって言われて焦ちゃったよ。",
-    "en": "It made me nervous when I was asked by the host to offer some words of congratulation.",
-    "source": "tatoeba",
+    "ja": "彼は一言も話さなかった。",
+    "reading": "かれはひとこともはなさなかった。",
+    "en": "He didn't say a single word.",
+    "source": "authored",
     "furigana": [
      [
-      "司会",
-      "しかい"
+      "彼",
+      "かれ"
      ],
      [
-      "者",
-      "しゃ"
-     ],
-     [
-      "から、",
+      "は",
       null
      ],
      [
@@ -63317,31 +63139,15 @@
       "ひとこと"
      ],
      [
-      "お",
+      "も",
       null
      ],
      [
-      "祝",
-      "いわ"
+      "話",
+      "はな"
      ],
      [
-      "いのスピーチって",
-      null
-     ],
-     [
-      "言",
-      "い"
-     ],
-     [
-      "われて",
-      null
-     ],
-     [
-      "焦",
-      "あせ"
-     ],
-     [
-      "ちゃったよ。",
+      "さなかった。",
       null
      ]
     ]
@@ -63354,7 +63160,7 @@
    "pos": "noun",
    "at": [
     0,
-    6
+    2
    ],
    "spelling": [
     "人言",
@@ -63526,20 +63332,25 @@
   "difficulty": 14,
   "examples": [
    {
-    "ja": "これは格好のよい松の木だ。",
-    "en": "This is a well-shaped pine tree.",
-    "source": "tatoeba",
+    "ja": "庭に古い松がある。",
+    "reading": "にわにふるいまつがある。",
+    "en": "There is an old pine tree in the garden.",
+    "source": "authored",
     "furigana": [
      [
-      "これは",
+      "庭",
+      "にわ"
+     ],
+     [
+      "に",
       null
      ],
      [
-      "格好",
-      "かっこう"
+      "古",
+      "ふる"
      ],
      [
-      "のよい",
+      "い",
       null
      ],
      [
@@ -63547,15 +63358,7 @@
       "まつ"
      ],
      [
-      "の",
-      null
-     ],
-     [
-      "木",
-      "き"
-     ],
-     [
-      "だ。",
+      "がある。",
       null
      ]
     ]
@@ -63573,7 +63376,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    4
+   ],
+   "spelling": [
+    "東",
+    "査",
+    "村"
+   ]
   }
  },
  {
@@ -64221,28 +64033,25 @@
   "difficulty": 39,
   "examples": [
    {
-    "ja": "牧羊犬が、羊の群を牧場へ連れていく。",
-    "en": "A sheep dog drives the flock to the pasture.",
-    "source": "tatoeba",
+    "ja": "彼女の成績はクラスで群を抜いている。",
+    "reading": "かのじょのせいせきはクラスでぐんをぬいている。",
+    "en": "Her grades stand far above the rest of the group in her class.",
+    "source": "authored",
     "furigana": [
      [
-      "牧羊",
-      "ぼくよう"
-     ],
-     [
-      "犬",
-      "けん"
-     ],
-     [
-      "が、",
-      null
-     ],
-     [
-      "羊",
-      "ひつじ"
+      "彼女",
+      "かのじょ"
      ],
      [
       "の",
+      null
+     ],
+     [
+      "成績",
+      "せいせき"
+     ],
+     [
+      "はクラスで",
       null
      ],
      [
@@ -64254,19 +64063,11 @@
       null
      ],
      [
-      "牧場",
-      "ぼくじょう"
+      "抜",
+      "ぬ"
      ],
      [
-      "へ",
-      null
-     ],
-     [
-      "連",
-      "つ"
-     ],
-     [
-      "れていく。",
+      "いている。",
       null
      ]
     ]
@@ -64288,7 +64089,7 @@
    "pos": "noun",
    "at": [
     0,
-    7
+    10
    ],
    "spelling": [
     "業",
@@ -64773,7 +64574,7 @@
      ],
      [
       "後",
-      "のち"
+      "うしろ"
      ],
      [
       "に",
@@ -65171,28 +64972,29 @@
   "difficulty": 9,
   "examples": [
    {
-    "ja": "あなたのパーティーに喜んで出席させていただきます。",
-    "en": "I will be happy to attend your party.",
-    "source": "tatoeba",
+    "ja": "「いただきます」と言ってから食べます。",
+    "reading": "「いただきます」といってからたべます。",
+    "en": "We say \"itadakimasu\" before we eat.",
+    "source": "authored",
     "furigana": [
      [
-      "あなたのパーティーに",
+      "「いただきます」と",
       null
      ],
      [
-      "喜",
-      "よろこ"
+      "言",
+      "い"
      ],
      [
-      "んで",
+      "ってから",
       null
      ],
      [
-      "出席",
-      "しゅっせき"
+      "食",
+      "た"
      ],
      [
-      "させていただきます。",
+      "べます。",
       null
      ]
     ]
@@ -65205,7 +65007,7 @@
    "pos": "verb",
    "at": [
     0,
-    18
+    1
    ]
   }
  },
@@ -65760,9 +65562,10 @@
   "difficulty": 13,
   "examples": [
    {
-    "ja": "私の願いはパリで絵の勉強をすることです。",
-    "en": "My wish is to study painting in Paris.",
-    "source": "tatoeba",
+    "ja": "私の願いがかなった。",
+    "reading": "わたしのねがいがかなった。",
+    "en": "My wish came true.",
+    "source": "authored",
     "furigana": [
      [
       "私",
@@ -65777,23 +65580,7 @@
       "ねが"
      ],
      [
-      "いはパリで",
-      null
-     ],
-     [
-      "絵",
-      "え"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "勉強",
-      "べんきょう"
-     ],
-     [
-      "をすることです。",
+      "いがかなった。",
       null
      ]
     ]
@@ -65830,44 +65617,33 @@
   "difficulty": 14,
   "examples": [
    {
-    "ja": "能は伝統的な日本の芸術である。",
-    "en": "Noh is a traditional Japanese art.",
-    "source": "tatoeba",
+    "ja": "彼は仕事のほかに能がない。",
+    "reading": "かれはしごとのほかにのうがない。",
+    "en": "He has no talent for anything but work.",
+    "source": "authored",
     "furigana": [
      [
-      "能",
-      "のう"
+      "彼",
+      "かれ"
      ],
      [
       "は",
       null
      ],
      [
-      "伝統",
-      "でんとう"
+      "仕事",
+      "しごと"
      ],
      [
-      "的",
-      "てき"
-     ],
-     [
-      "な",
+      "のほかに",
       null
      ],
      [
-      "日本",
-      "にっぽん"
+      "能",
+      "のう"
      ],
      [
-      "の",
-      null
-     ],
-     [
-      "芸術",
-      "げいじゅつ"
-     ],
-     [
-      "である。",
+      "がない。",
       null
      ]
     ]
@@ -65888,7 +65664,7 @@
    "pos": "noun",
    "at": [
     0,
-    0
+    8
    ],
    "spelling": [
     "前",
@@ -66602,20 +66378,17 @@
   "difficulty": 19,
   "examples": [
    {
-    "ja": "ある出来事を記念したり先祖の伝説を伝えるために建てられたものであった。",
-    "en": "They were erected to commemorate a certain event or to tell an ancestral legend.",
-    "source": "tatoeba",
+    "ja": "卒業の記念に写真をとった。",
+    "reading": "そつぎょうのきねんにしゃしんをとった。",
+    "en": "We took a photo to commemorate our graduation.",
+    "source": "authored",
     "furigana": [
      [
-      "ある",
-      null
+      "卒業",
+      "そつぎょう"
      ],
      [
-      "出来事",
-      "できごと"
-     ],
-     [
-      "を",
+      "の",
       null
      ],
      [
@@ -66623,39 +66396,15 @@
       "きねん"
      ],
      [
-      "したり",
+      "に",
       null
      ],
      [
-      "先祖",
-      "せんぞ"
+      "写真",
+      "しゃしん"
      ],
      [
-      "の",
-      null
-     ],
-     [
-      "伝説",
-      "でんせつ"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "伝",
-      "つた"
-     ],
-     [
-      "えるために",
-      null
-     ],
-     [
-      "建",
-      "た"
-     ],
-     [
-      "てられたものであった。",
+      "をとった。",
       null
      ]
     ]
@@ -66668,7 +66417,7 @@
    "pos": "suru-noun",
    "at": [
     0,
-    6
+    3
    ],
    "spelling": [
     "生念",
@@ -66840,16 +66589,21 @@
   "difficulty": 14,
   "examples": [
    {
-    "ja": "思い残すことがないように頑張るぞ。",
-    "en": "I'll do my best to have no regrets.",
-    "source": "tatoeba",
+    "ja": "ご飯を残すのはもったいない。",
+    "reading": "ごはんをのこすのはもったいない。",
+    "en": "It's a waste to leave rice uneaten.",
+    "source": "authored",
     "furigana": [
      [
-      "思",
-      "おも"
+      "ご",
+      null
      ],
      [
-      "い",
+      "飯",
+      "はん"
+     ],
+     [
+      "を",
       null
      ],
      [
@@ -66857,15 +66611,7 @@
       "のこ"
      ],
      [
-      "すことがないように",
-      null
-     ],
-     [
-      "頑張",
-      "がんば"
-     ],
-     [
-      "るぞ。",
+      "すのはもったいない。",
       null
      ]
     ]
@@ -66875,7 +66621,11 @@
    "のこす"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    3
+   ]
   }
  },
  {
@@ -68220,20 +67970,25 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "パスポートを拝見できますか。",
-    "en": "May I see your passport, please?",
-    "source": "tatoeba",
+    "ja": "彼は友達にボールをパスした。",
+    "reading": "かれはともだちにボールをパスした。",
+    "en": "He passed the ball to his friend.",
+    "source": "authored",
     "furigana": [
      [
-      "パスポートを",
+      "彼",
+      "かれ"
+     ],
+     [
+      "は",
       null
      ],
      [
-      "拝見",
-      "はいけん"
+      "友達",
+      "ともだち"
      ],
      [
-      "できますか。",
+      "にボールをパスした。",
       null
      ]
     ]
@@ -68243,7 +67998,11 @@
    "パス"
   ],
   "exam": {
-   "pos": "suru-noun"
+   "pos": "suru-noun",
+   "at": [
+    0,
+    9
+   ]
   }
  },
  {
@@ -68264,20 +68023,25 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "メモリ増設しようかな。",
-    "en": "Maybe I ought to expand the memory.",
-    "source": "tatoeba",
+    "ja": "大切なことをメモに書いた。",
+    "reading": "たいせつなことをメモにかいた。",
+    "en": "I wrote the important things in a note.",
+    "source": "authored",
     "furigana": [
      [
-      "メモリ",
+      "大切",
+      "たいせつ"
+     ],
+     [
+      "なことをメモに",
       null
      ],
      [
-      "増設",
-      "ぞうせつ"
+      "書",
+      "か"
      ],
      [
-      "しようかな。",
+      "いた。",
       null
      ]
     ]
@@ -68287,7 +68051,11 @@
    "メモ"
   ],
   "exam": {
-   "pos": "suru-noun"
+   "pos": "suru-noun",
+   "at": [
+    0,
+    6
+   ]
   }
  },
  {
@@ -68481,28 +68249,17 @@
   "difficulty": 12,
   "examples": [
    {
-    "ja": "彼は科学者であると同時に音楽家でもある。",
-    "en": "He is a scientist and musician.",
-    "source": "tatoeba",
+    "ja": "二人は同時に答えた。",
+    "reading": "ふたりはどうじにこたえた。",
+    "en": "The two of them answered at the same time.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "二人",
+      "ふたり"
      ],
      [
       "は",
-      null
-     ],
-     [
-      "科学",
-      "かがく"
-     ],
-     [
-      "者",
-      "しゃ"
-     ],
-     [
-      "であると",
       null
      ],
      [
@@ -68514,11 +68271,11 @@
       null
      ],
      [
-      "音楽家",
-      "おんがくか"
+      "答",
+      "こた"
      ],
      [
-      "でもある。",
+      "えた。",
       null
      ]
     ]
@@ -68949,36 +68706,33 @@
   "difficulty": 9,
   "examples": [
    {
-    "ja": "とにかくよさげな事は試してみようと思っているとこです。",
-    "en": "In any case, now I'm considering trying out some likely things.",
-    "source": "tatoeba",
+    "ja": "試しに一つ食べてみてください。",
+    "reading": "ためしにひとつたべてみてください。",
+    "en": "Please eat one as a trial.",
+    "source": "authored",
     "furigana": [
-     [
-      "とにかくよさげな",
-      null
-     ],
-     [
-      "事",
-      "こと"
-     ],
-     [
-      "は",
-      null
-     ],
      [
       "試",
       "ため"
      ],
      [
-      "してみようと",
+      "しに",
       null
      ],
      [
-      "思",
-      "おも"
+      "一",
+      "ひと"
      ],
      [
-      "っているとこです。",
+      "つ",
+      null
+     ],
+     [
+      "食",
+      "た"
+     ],
+     [
+      "べてみてください。",
       null
      ]
     ]
@@ -68988,7 +68742,16 @@
    "ためし"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    0
+   ],
+   "spelling": [
+    "調し",
+    "話し",
+    "設し"
+   ]
   }
  },
  {
@@ -69385,28 +69148,21 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "マリーゴールドは太陽とともに起きる。",
-    "en": "The marigold rises with the sun.",
-    "source": "tatoeba",
+    "ja": "ゴールまであと少しだ。",
+    "reading": "ゴールまであとすこしだ。",
+    "en": "It's just a little further to the goal.",
+    "source": "authored",
     "furigana": [
      [
-      "マリーゴールドは",
+      "ゴールまであと",
       null
      ],
      [
-      "太陽",
-      "たいよう"
+      "少",
+      "すこ"
      ],
      [
-      "とともに",
-      null
-     ],
-     [
-      "起",
-      "お"
-     ],
-     [
-      "きる。",
+      "しだ。",
       null
      ]
     ]
@@ -69416,7 +69172,11 @@
    "ゴール"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -69866,20 +69626,17 @@
   "difficulty": 6,
   "examples": [
    {
-    "ja": "あんなやつを負かすのはお茶の子さいさいだ。",
-    "en": "I can beat him hands down.",
-    "source": "tatoeba",
+    "ja": "熱い茶を一杯飲んだ。",
+    "reading": "あついちゃをいっぱいのんだ。",
+    "en": "I drank a cup of hot tea.",
+    "source": "authored",
     "furigana": [
      [
-      "あんなやつを",
-      null
+      "熱",
+      "あつ"
      ],
      [
-      "負",
-      "ま"
-     ],
-     [
-      "かすのはお",
+      "い",
       null
      ],
      [
@@ -69887,15 +69644,19 @@
       "ちゃ"
      ],
      [
-      "の",
+      "を",
       null
      ],
      [
-      "子",
-      "こ"
+      "一杯",
+      "いっぱい"
      ],
      [
-      "さいさいだ。",
+      "飲",
+      "の"
+     ],
+     [
+      "んだ。",
       null
      ]
     ]
@@ -69912,7 +69673,16 @@
    "kun": []
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "術",
+    "備",
+    "述"
+   ]
   }
  },
  {
@@ -70359,44 +70129,49 @@
   "difficulty": 14,
   "examples": [
    {
-    "ja": "例えば、「喜び」の反対語は「悲しみ」です。",
-    "en": "For instance, \"delight\" is the opposite of \"sorrow.\"",
-    "source": "tatoeba",
+    "ja": "先生は分かりやすい例えを使って説明した。",
+    "reading": "せんせいはわかりやすいたとえをつかってせつめいした。",
+    "en": "The teacher explained it using an example that was easy to understand.",
+    "source": "authored",
     "furigana": [
+     [
+      "先生",
+      "せんせい"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "分",
+      "わ"
+     ],
+     [
+      "かりやすい",
+      null
+     ],
      [
       "例",
       "たと"
      ],
      [
-      "えば、「",
+      "えを",
       null
      ],
      [
-      "喜",
-      "よろこ"
+      "使",
+      "つか"
      ],
      [
-      "び」の",
+      "って",
       null
      ],
      [
-      "反対",
-      "はんたい"
+      "説明",
+      "せつめい"
      ],
      [
-      "語",
-      "ご"
-     ],
-     [
-      "は「",
-      null
-     ],
-     [
-      "悲",
-      "かな"
-     ],
-     [
-      "しみ」です。",
+      "した。",
       null
      ]
     ]
@@ -70406,7 +70181,16 @@
    "たとえ"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    9
+   ],
+   "spelling": [
+    "側え",
+    "倒え",
+    "列え"
+   ]
   }
  },
  {
@@ -70434,7 +70218,7 @@
     "furigana": [
      [
       "右腕",
-      "うわん"
+      "みぎうで"
      ],
      [
       "を",
@@ -70702,16 +70486,17 @@
   "difficulty": 14,
   "examples": [
    {
-    "ja": "彼は、まきを束ねた。",
-    "en": "He set up a bundle of firewood.",
-    "source": "tatoeba",
+    "ja": "花の束をもらった。",
+    "reading": "はなのたばをもらった。",
+    "en": "I was given a bunch of flowers.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "花",
+      "はな"
      ],
      [
-      "は、まきを",
+      "の",
       null
      ],
      [
@@ -70719,7 +70504,7 @@
       "たば"
      ],
      [
-      "ねた。",
+      "をもらった。",
       null
      ]
     ]
@@ -70738,7 +70523,11 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ]
   }
  },
  {
@@ -70976,61 +70765,22 @@
   "difficulty": 19,
   "examples": [
    {
-    "ja": "２番目の議論は日本の外国人労働者の帰化に関するものである。",
-    "en": "The second argument deals with the naturalization of foreign workers in Japan.",
-    "source": "tatoeba",
+    "ja": "日本の歴史に関する本を読んだ。",
+    "reading": "にほんのれきしにかんするほんをよんだ。",
+    "en": "I read a book about Japanese history.",
+    "source": "authored",
     "furigana": [
      [
-      "２",
-      null
-     ],
-     [
-      "番目",
-      "ばんめ"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "議論",
-      "ぎろん"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
       "日本",
-      "にっぽん"
+      "にほん"
      ],
      [
       "の",
       null
      ],
      [
-      "外国",
-      "がいこく"
-     ],
-     [
-      "人",
-      "じん"
-     ],
-     [
-      "労働",
-      "ろうどう"
-     ],
-     [
-      "者",
-      "しゃ"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "帰化",
-      "きか"
+      "歴史",
+      "れきし"
      ],
      [
       "に",
@@ -71041,7 +70791,23 @@
       "かん"
      ],
      [
-      "するものである。",
+      "する",
+      null
+     ],
+     [
+      "本",
+      "ほん"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "読",
+      "よ"
+     ],
+     [
+      "んだ。",
       null
      ]
     ]
@@ -71332,7 +71098,7 @@
      ],
      [
       "抱",
-      "だ"
+      "いだ"
      ],
      [
       "いています。",
@@ -71574,24 +71340,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "私のE-mailアドレスが変わりました。",
-    "en": "My e-mail address has been changed.",
-    "source": "tatoeba",
+    "ja": "姉は白いドレスを着ていた。",
+    "reading": "あねはしろいドレスをきていた。",
+    "en": "My older sister was wearing a white dress.",
+    "source": "authored",
     "furigana": [
      [
-      "私",
-      "わたし"
+      "姉",
+      "あね"
      ],
      [
-      "のE-mailアドレスが",
+      "は",
       null
      ],
      [
-      "変",
-      "か"
+      "白",
+      "しろ"
      ],
      [
-      "わりました。",
+      "いドレスを",
+      null
+     ],
+     [
+      "着",
+      "き"
+     ],
+     [
+      "ていた。",
       null
      ]
     ]
@@ -71601,7 +71376,11 @@
    "ドレス"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    4
+   ]
   }
  },
  {
@@ -71628,12 +71407,12 @@
     "source": "tatoeba",
     "furigana": [
      [
-      "ここらで１０",
+      "ここらで",
       null
      ],
      [
-      "分",
-      "ふん"
+      "１０分",
+      "じゅっぷん"
      ],
      [
       "、",
@@ -72183,12 +71962,12 @@
       "しまい"
      ],
      [
-      "のうち１",
+      "のうち",
       null
      ],
      [
-      "人",
-      "にん"
+      "１人",
+      "ひとり"
      ],
      [
       "は",
@@ -72575,28 +72354,12 @@
   "difficulty": 44,
   "examples": [
    {
-    "ja": "登山道に空き缶やゴミを捨てるのはやめてほしい。",
-    "en": "I wish people would stop throwing away empty cans and other trash along the path up the mountain.",
+    "ja": "その缶は灰皿の代わりになる。",
+    "en": "The can will do for an ashtray.",
     "source": "tatoeba",
     "furigana": [
      [
-      "登山",
-      "とざん"
-     ],
-     [
-      "道",
-      "どう"
-     ],
-     [
-      "に",
-      null
-     ],
-     [
-      "空",
-      "あ"
-     ],
-     [
-      "き",
+      "その",
       null
      ],
      [
@@ -72604,15 +72367,23 @@
       "かん"
      ],
      [
-      "やゴミを",
+      "は",
       null
      ],
      [
-      "捨",
-      "す"
+      "灰皿",
+      "はいざら"
      ],
      [
-      "てるのはやめてほしい。",
+      "の",
+      null
+     ],
+     [
+      "代",
+      "か"
+     ],
+     [
+      "わりになる。",
       null
      ]
     ]
@@ -72630,7 +72401,11 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ]
   }
  },
  {
@@ -72940,24 +72715,17 @@
   "difficulty": 10,
   "examples": [
    {
-    "ja": "私たちの小道は、しばしば出会いましたね。",
-    "en": "Our paths have crossed very often.",
-    "source": "tatoeba",
+    "ja": "彼女との出会いは十年前だった。",
+    "reading": "かのじょとのであいはじゅうねんまえだった。",
+    "en": "I first met her ten years ago.",
+    "source": "authored",
     "furigana": [
      [
-      "私",
-      "わたし"
+      "彼女",
+      "かのじょ"
      ],
      [
-      "たちの",
-      null
-     ],
-     [
-      "小道",
-      "こみち"
-     ],
-     [
-      "は、しばしば",
+      "との",
       null
      ],
      [
@@ -72965,7 +72733,23 @@
       "であ"
      ],
      [
-      "いましたね。",
+      "いは",
+      null
+     ],
+     [
+      "十",
+      "じゅう"
+     ],
+     [
+      "年",
+      "ねん"
+     ],
+     [
+      "前",
+      "まえ"
+     ],
+     [
+      "だった。",
       null
      ]
     ]
@@ -72975,7 +72759,16 @@
    "であい"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    4
+   ],
+   "spelling": [
+    "手会い",
+    "出上い",
+    "照会い"
+   ]
   }
  },
  {
@@ -73706,36 +73499,13 @@
   "difficulty": 14,
   "examples": [
    {
-    "ja": "この物語は実際の出来事に基づいている。",
-    "en": "This story is based on actual events.",
-    "source": "tatoeba",
+    "ja": "データを基に計画を立てた。",
+    "reading": "データをもとにけいかくをたてた。",
+    "en": "We made a plan on the basis of the data.",
+    "source": "authored",
     "furigana": [
      [
-      "この",
-      null
-     ],
-     [
-      "物語",
-      "ものがたり"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "実際",
-      "じっさい"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "出来事",
-      "できごと"
-     ],
-     [
-      "に",
+      "データを",
       null
      ],
      [
@@ -73743,7 +73513,23 @@
       "もと"
      ],
      [
-      "づいている。",
+      "に",
+      null
+     ],
+     [
+      "計画",
+      "けいかく"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "立",
+      "た"
+     ],
+     [
+      "てた。",
       null
      ]
     ]
@@ -73762,7 +73548,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    4
+   ],
+   "spelling": [
+    "期",
+    "増",
+    "域"
+   ]
   }
  },
  {
@@ -74070,32 +73865,21 @@
   "difficulty": 10,
   "examples": [
    {
-    "ja": "例によって彼は新聞を読みながら食事をしている。",
-    "en": "As is his way, he eats reading a newspaper.",
-    "source": "tatoeba",
+    "ja": "この漢字の読みを教えてください。",
+    "reading": "このかんじのよみをおしえてください。",
+    "en": "Please tell me the reading of this kanji.",
+    "source": "authored",
     "furigana": [
      [
-      "例",
-      "れい"
-     ],
-     [
-      "によって",
+      "この",
       null
      ],
      [
-      "彼",
-      "かれ"
+      "漢字",
+      "かんじ"
      ],
      [
-      "は",
-      null
-     ],
-     [
-      "新聞",
-      "しんぶん"
-     ],
-     [
-      "を",
+      "の",
       null
      ],
      [
@@ -74103,15 +73887,15 @@
       "よ"
      ],
      [
-      "みながら",
+      "みを",
       null
      ],
      [
-      "食事",
-      "しょくじ"
+      "教",
+      "おし"
      ],
      [
-      "をしている。",
+      "えてください。",
       null
      ]
     ]
@@ -74121,16 +73905,7 @@
    "よみ"
   ],
   "exam": {
-   "pos": "verb",
-   "at": [
-    0,
-    10
-   ],
-   "spelling": [
-    "調み",
-    "話み",
-    "続み"
-   ]
+   "pos": "verb"
   }
  },
  {
@@ -77499,60 +77274,25 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "ニコデモは言った。「人は老年になっていて、どのようにして生れる事が出来るのですか」",
-    "en": "\"How can a man be born when he is old?\" Nicodemus asked.",
-    "source": "tatoeba",
+    "ja": "駅前で大きなデモがあった。",
+    "reading": "えきまえでおおきなデモがあった。",
+    "en": "There was a big demonstration in front of the station.",
+    "source": "authored",
     "furigana": [
      [
-      "ニコデモは",
+      "駅前",
+      "えきまえ"
+     ],
+     [
+      "で",
       null
      ],
      [
-      "言",
-      "い"
+      "大",
+      "おお"
      ],
      [
-      "った。「",
-      null
-     ],
-     [
-      "人",
-      "ひと"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "老年",
-      "ろうねん"
-     ],
-     [
-      "になっていて、どのようにして",
-      null
-     ],
-     [
-      "生",
-      "うま"
-     ],
-     [
-      "れる",
-      null
-     ],
-     [
-      "事",
-      "こと"
-     ],
-     [
-      "が",
-      null
-     ],
-     [
-      "出来",
-      "でき"
-     ],
-     [
-      "るのですか」",
+      "きなデモがあった。",
       null
      ]
     ]
@@ -77562,7 +77302,11 @@
    "デモ"
   ],
   "exam": {
-   "pos": "suru-noun"
+   "pos": "suru-noun",
+   "at": [
+    0,
+    6
+   ]
   }
  },
  {
@@ -77655,24 +77399,17 @@
   "difficulty": 18,
   "examples": [
    {
-    "ja": "私たちは週ぎめでアパートを借りた。",
-    "en": "We rented the apartment by the week.",
-    "source": "tatoeba",
+    "ja": "彼にはまだ借りがある。",
+    "reading": "かれにはまだかりがある。",
+    "en": "I still owe him something.",
+    "source": "authored",
     "furigana": [
      [
-      "私",
-      "わたし"
+      "彼",
+      "かれ"
      ],
      [
-      "たちは",
-      null
-     ],
-     [
-      "週",
-      "しゅう"
-     ],
-     [
-      "ぎめでアパートを",
+      "にはまだ",
       null
      ],
      [
@@ -77680,7 +77417,7 @@
       "か"
      ],
      [
-      "りた。",
+      "りがある。",
       null
      ]
     ]
@@ -77693,7 +77430,7 @@
    "pos": "verb",
    "at": [
     0,
-    13
+    5
    ],
    "spelling": [
     "体り",
@@ -79023,7 +78760,7 @@
     "furigana": [
      [
       "雄",
-      "ゆう"
+      "おす"
      ],
      [
       "のくじゃくは",
@@ -79677,40 +79414,17 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "あなたの定期購読予約は六月号で切れます。",
-    "en": "Your subscription expires with the June issue.",
-    "source": "tatoeba",
+    "ja": "古い切れでかばんを作った。",
+    "reading": "ふるいきれでかばんをつくった。",
+    "en": "I made a bag out of old cloth.",
+    "source": "authored",
     "furigana": [
      [
-      "あなたの",
-      null
+      "古",
+      "ふる"
      ],
      [
-      "定期",
-      "ていき"
-     ],
-     [
-      "購読",
-      "こうどく"
-     ],
-     [
-      "予約",
-      "よやく"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "六月",
-      "ろくがつ"
-     ],
-     [
-      "号",
-      "ごう"
-     ],
-     [
-      "で",
+      "い",
       null
      ],
      [
@@ -79718,7 +79432,15 @@
       "き"
      ],
      [
-      "れます。",
+      "れでかばんを",
+      null
+     ],
+     [
+      "作",
+      "つく"
+     ],
+     [
+      "った。",
       null
      ]
     ]
@@ -79728,7 +79450,16 @@
    "きれ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "七れ",
+    "成れ",
+    "初れ"
+   ]
   }
  },
  {
@@ -79813,16 +79544,17 @@
   "difficulty": 31,
   "examples": [
    {
-    "ja": "彼はひ孫を見るまで生きた。",
-    "en": "He lived to see great-grandchildren.",
-    "source": "tatoeba",
+    "ja": "祖母は孫と公園へ行った。",
+    "reading": "そぼはまごとこうえんへいった。",
+    "en": "Grandmother went to the park with her grandchild.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "祖母",
+      "そぼ"
      ],
      [
-      "はひ",
+      "は",
       null
      ],
      [
@@ -79830,23 +79562,23 @@
       "まご"
      ],
      [
-      "を",
+      "と",
       null
      ],
      [
-      "見",
-      "み"
+      "公園",
+      "こうえん"
      ],
      [
-      "るまで",
+      "へ",
       null
      ],
      [
-      "生",
+      "行",
       "い"
      ],
      [
-      "きた。",
+      "った。",
       null
      ]
     ]
@@ -79864,7 +79596,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "厚",
+    "承",
+    "浮"
+   ]
   }
  },
  {
@@ -80140,28 +79881,29 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "それは当社の関知するところではない。",
-    "en": "It is no concern of our firm.",
-    "source": "tatoeba",
+    "ja": "ところで、明日は何をしますか。",
+    "reading": "ところで、あしたはなにをしますか。",
+    "en": "By the way, what are you doing tomorrow?",
+    "source": "authored",
     "furigana": [
      [
-      "それは",
+      "ところで、",
       null
      ],
      [
-      "当社",
-      "とうしゃ"
+      "明日",
+      "あした"
      ],
      [
-      "の",
+      "は",
       null
      ],
      [
-      "関知",
-      "かんち"
+      "何",
+      "なに"
      ],
      [
-      "するところではない。",
+      "をしますか。",
       null
      ]
     ]
@@ -80171,7 +79913,11 @@
    "ところで"
   ],
   "exam": {
-   "pos": "conjunction"
+   "pos": "conjunction",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -80518,7 +80264,7 @@
      ],
      [
       "海",
-      "うみ"
+      "かい"
      ],
      [
       "パン。",
@@ -80986,36 +80732,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "マイクは君の妹のこと、とびきりいかしてるって思ってるんだ。",
-    "en": "Mike really thought your sister was something else.",
-    "source": "tatoeba",
+    "ja": "先生はマイクを使って話した。",
+    "reading": "せんせいはマイクをつかってはなした。",
+    "en": "The teacher spoke using a microphone.",
+    "source": "authored",
     "furigana": [
      [
-      "マイクは",
+      "先生",
+      "せんせい"
+     ],
+     [
+      "はマイクを",
       null
      ],
      [
-      "君",
-      "きみ"
+      "使",
+      "つか"
      ],
      [
-      "の",
+      "って",
       null
      ],
      [
-      "妹",
-      "いもうと"
+      "話",
+      "はな"
      ],
      [
-      "のこと、とびきりいかしてるって",
-      null
-     ],
-     [
-      "思",
-      "おも"
-     ],
-     [
-      "ってるんだ。",
+      "した。",
       null
      ]
     ]
@@ -81028,7 +80771,7 @@
    "pos": "noun",
    "at": [
     0,
-    0
+    3
    ]
   }
  },
@@ -81707,12 +81450,25 @@
   "difficulty": 16,
   "examples": [
    {
-    "ja": "そんなことをすれば笑いものの種なるよ。",
-    "en": "If you do that, you're going to subject yourself to ridicule.",
-    "source": "tatoeba",
+    "ja": "会場から大きな笑いが起こった。",
+    "reading": "かいじょうからおおきなわらいがおこった。",
+    "en": "Loud laughter rose from the audience.",
+    "source": "authored",
     "furigana": [
      [
-      "そんなことをすれば",
+      "会場",
+      "かいじょう"
+     ],
+     [
+      "から",
+      null
+     ],
+     [
+      "大",
+      "おお"
+     ],
+     [
+      "きな",
       null
      ],
      [
@@ -81720,15 +81476,15 @@
       "わら"
      ],
      [
-      "いものの",
+      "いが",
       null
      ],
      [
-      "種",
-      "たね"
+      "起",
+      "お"
      ],
      [
-      "なるよ。",
+      "こった。",
       null
      ]
     ]
@@ -81738,7 +81494,16 @@
    "わらい"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    7
+   ],
+   "spelling": [
+    "送い",
+    "答い",
+    "等い"
+   ]
   }
  },
  {
@@ -84109,24 +83874,25 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "２１２ー８３６ー１７２５に指名通話をかけたいんだけど。",
-    "en": "I want to make a person-to person call to 212-836-1725.",
-    "source": "tatoeba",
+    "ja": "高い。だけど、買いたい。",
+    "reading": "たかい。だけど、かいたい。",
+    "en": "It's expensive. But I want to buy it.",
+    "source": "authored",
     "furigana": [
      [
-      "２１２ー８３６ー１７２５に",
+      "高",
+      "たか"
+     ],
+     [
+      "い。だけど、",
       null
      ],
      [
-      "指名",
-      "しめい"
+      "買",
+      "か"
      ],
      [
-      "通話",
-      "つうわ"
-     ],
-     [
-      "をかけたいんだけど。",
+      "いたい。",
       null
      ]
     ]
@@ -84136,7 +83902,11 @@
    "だけど"
   ],
   "exam": {
-   "pos": "conjunction"
+   "pos": "conjunction",
+   "at": [
+    0,
+    3
+   ]
   }
  },
  {
@@ -84375,32 +84145,37 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "彼が帰ってきたのは、ホームシックにかかったからではなく、ふところが心細くなったからである。",
-    "en": "He came back not because he was homesick, but because he was running short of money.",
-    "source": "tatoeba",
+    "ja": "ふと昔のことを思い出した。",
+    "reading": "ふとむかしのことをおもいだした。",
+    "en": "I suddenly remembered the old days.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
-     ],
-     [
-      "が",
+      "ふと",
       null
      ],
      [
-      "帰",
-      "かえ"
+      "昔",
+      "むかし"
      ],
      [
-      "ってきたのは、ホームシックにかかったからではなく、ふところが",
+      "のことを",
       null
      ],
      [
-      "心細",
-      "こころぼそ"
+      "思",
+      "おも"
      ],
      [
-      "くなったからである。",
+      "い",
+      null
+     ],
+     [
+      "出",
+      "だ"
+     ],
+     [
+      "した。",
       null
      ]
     ]
@@ -84410,7 +84185,11 @@
    "ふと"
   ],
   "exam": {
-   "pos": "adverb"
+   "pos": "adverb",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -85909,20 +85688,17 @@
   "difficulty": 18,
   "examples": [
    {
-    "ja": "そんなことをすれば笑いものの種なるよ。",
-    "en": "If you do that, you're going to subject yourself to ridicule.",
-    "source": "tatoeba",
+    "ja": "花の種をまいた。",
+    "reading": "はなのたねをまいた。",
+    "en": "I sowed flower seeds.",
+    "source": "authored",
     "furigana": [
      [
-      "そんなことをすれば",
-      null
+      "花",
+      "はな"
      ],
      [
-      "笑",
-      "わら"
-     ],
-     [
-      "いものの",
+      "の",
       null
      ],
      [
@@ -85930,7 +85706,7 @@
       "たね"
      ],
      [
-      "なるよ。",
+      "をまいた。",
       null
      ]
     ]
@@ -85952,7 +85728,7 @@
    "pos": "noun",
    "at": [
     0,
-    14
+    2
    ],
    "spelling": [
     "動",
@@ -86136,12 +85912,8 @@
       null
      ],
      [
-      "入",
-      "いり"
-     ],
-     [
-      "市",
-      "し"
+      "入市",
+      "にゅうし"
      ],
      [
       "を",
@@ -86728,28 +86500,17 @@
   "difficulty": 11,
   "examples": [
    {
-    "ja": "ジョーンは夫をさっさと見限って別れてしまった。",
-    "en": "Joan dropped her husband like a hot potato.",
-    "source": "tatoeba",
+    "ja": "友達との別れはつらい。",
+    "reading": "ともだちとのわかれはつらい。",
+    "en": "Parting from friends is hard.",
+    "source": "authored",
     "furigana": [
      [
-      "ジョーンは",
-      null
+      "友達",
+      "ともだち"
      ],
      [
-      "夫",
-      "おっと"
-     ],
-     [
-      "をさっさと",
-      null
-     ],
-     [
-      "見限",
-      "みかぎ"
-     ],
-     [
-      "って",
+      "との",
       null
      ],
      [
@@ -86757,7 +86518,7 @@
       "わか"
      ],
      [
-      "れてしまった。",
+      "れはつらい。",
       null
      ]
     ]
@@ -86767,7 +86528,16 @@
    "わかれ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    4
+   ],
+   "spelling": [
+    "国れ",
+    "事れ",
+    "前れ"
+   ]
   }
  },
  {
@@ -88347,33 +88117,18 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "博文は天井にグラスファイバーの断熱材を入れた。",
-    "en": "Hirofumi installed fibreglass insulation in the ceiling.",
-    "source": "tatoeba",
+    "ja": "グラスに水を入れてください。",
+    "reading": "グラスにみずをいれてください。",
+    "en": "Please put some water in the glass.",
+    "source": "authored",
     "furigana": [
      [
-      "博文",
-      "ひろぶみ"
-     ],
-     [
-      "は",
+      "グラスに",
       null
      ],
      [
-      "天井",
-      "てんじょう"
-     ],
-     [
-      "にグラスファイバーの",
-      null
-     ],
-     [
-      "断熱",
-      "だんねつ"
-     ],
-     [
-      "材",
-      "ざい"
+      "水",
+      "みず"
      ],
      [
       "を",
@@ -88384,7 +88139,7 @@
       "い"
      ],
      [
-      "れた。",
+      "れてください。",
       null
      ]
     ]
@@ -88397,7 +88152,7 @@
    "pos": "noun",
    "at": [
     0,
-    6
+    0
    ]
   }
  },
@@ -90088,12 +89843,8 @@
       null
      ],
      [
-      "何",
-      "なん"
-     ],
-     [
-      "百",
-      "ひゃく"
+      "何百",
+      "なんびゃく"
      ],
      [
       "万",
@@ -91105,36 +90856,25 @@
   "difficulty": 19,
   "examples": [
    {
-    "ja": "でもさ、母を連れて行かなくてはいけないんだ。",
-    "en": "But, I have to take my mother.",
-    "source": "tatoeba",
+    "ja": "連れがもうすぐ来ます。",
+    "reading": "つれがもうすぐきます。",
+    "en": "My companion will be here soon.",
+    "source": "authored",
     "furigana": [
-     [
-      "でもさ、",
-      null
-     ],
-     [
-      "母",
-      "はは"
-     ],
-     [
-      "を",
-      null
-     ],
      [
       "連",
       "つ"
      ],
      [
-      "れて",
+      "れがもうすぐ",
       null
      ],
      [
-      "行",
-      "い"
+      "来",
+      "き"
      ],
      [
-      "かなくてはいけないんだ。",
+      "ます。",
       null
      ]
     ]
@@ -91144,7 +90884,16 @@
    "つれ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    0
+   ],
+   "spelling": [
+    "運れ",
+    "進れ",
+    "軍れ"
+   ]
   }
  },
  {
@@ -91167,28 +90916,13 @@
   "difficulty": 19,
   "examples": [
    {
-    "ja": "どれくらいこの寒い天気は続きますか。",
-    "en": "How long will this cold weather go on?",
-    "source": "tatoeba",
+    "ja": "ドラマの続きが早く見たい。",
+    "reading": "ドラマのつづきがはやくみたい。",
+    "en": "I want to see the rest of the drama soon.",
+    "source": "authored",
     "furigana": [
      [
-      "どれくらいこの",
-      null
-     ],
-     [
-      "寒",
-      "さむ"
-     ],
-     [
-      "い",
-      null
-     ],
-     [
-      "天気",
-      "てんき"
-     ],
-     [
-      "は",
+      "ドラマの",
       null
      ],
      [
@@ -91196,7 +90930,23 @@
       "つづ"
      ],
      [
-      "きますか。",
+      "きが",
+      null
+     ],
+     [
+      "早",
+      "はや"
+     ],
+     [
+      "く",
+      null
+     ],
+     [
+      "見",
+      "み"
+     ],
+     [
+      "たい。",
       null
      ]
     ]
@@ -91206,16 +90956,7 @@
    "つづき"
   ],
   "exam": {
-   "pos": "verb",
-   "at": [
-    0,
-    12
-   ],
-   "spelling": [
-    "経き",
-    "総き",
-    "組き"
-   ]
+   "pos": "verb"
   }
  },
  {
@@ -92124,44 +91865,17 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "８時も過ぎたのでその日は打ち切りにした。",
-    "en": "As it was past 8 p.m. we called it a day.",
-    "source": "tatoeba",
+    "ja": "仕事に切りをつけて帰った。",
+    "reading": "しごとにきりをつけてかえった。",
+    "en": "I brought my work to a stopping point and went home.",
+    "source": "authored",
     "furigana": [
      [
-      "８",
-      null
+      "仕事",
+      "しごと"
      ],
      [
-      "時",
-      "じ"
-     ],
-     [
-      "も",
-      null
-     ],
-     [
-      "過",
-      "す"
-     ],
-     [
-      "ぎたのでその",
-      null
-     ],
-     [
-      "日",
-      "ひ"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "打",
-      "う"
-     ],
-     [
-      "ち",
+      "に",
       null
      ],
      [
@@ -92169,7 +91883,15 @@
       "き"
      ],
      [
-      "りにした。",
+      "りをつけて",
+      null
+     ],
+     [
+      "帰",
+      "かえ"
+     ],
+     [
+      "った。",
       null
      ]
     ]
@@ -92179,7 +91901,16 @@
    "きり"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "七り",
+    "成り",
+    "初り"
+   ]
   }
  },
  {
@@ -92538,28 +92269,41 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "海外旅行をすれば得るところがありますよ。",
-    "en": "You will benefit from a trip abroad.",
-    "source": "tatoeba",
+    "ja": "駅まで急いだ。ところが、電車はもう出ていた。",
+    "reading": "えきまでいそいだ。ところが、でんしゃはもうでていた。",
+    "en": "I hurried to the station. However, the train had already left.",
+    "source": "authored",
     "furigana": [
      [
-      "海外",
-      "かいがい"
+      "駅",
+      "えき"
      ],
      [
-      "旅行",
-      "りょこう"
-     ],
-     [
-      "をすれば",
+      "まで",
       null
      ],
      [
-      "得",
-      "え"
+      "急",
+      "いそ"
      ],
      [
-      "るところがありますよ。",
+      "いだ。ところが、",
+      null
+     ],
+     [
+      "電車",
+      "でんしゃ"
+     ],
+     [
+      "はもう",
+      null
+     ],
+     [
+      "出",
+      "で"
+     ],
+     [
+      "ていた。",
       null
      ]
     ]
@@ -92569,7 +92313,11 @@
    "ところが"
   ],
   "exam": {
-   "pos": "conjunction"
+   "pos": "conjunction",
+   "at": [
+    0,
+    7
+   ]
   }
  },
  {
@@ -96626,60 +96374,29 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "再使用型有翼ハイブリッドロケットシステムの基本設計と飛行性能予測。",
-    "en": "Baseline design and flight capability predictions for reusable winged hybrid rocket system.",
-    "source": "tatoeba",
+    "ja": "ロケットが空に上がった。",
+    "reading": "ロケットがそらにあがった。",
+    "en": "The rocket went up into the sky.",
+    "source": "authored",
     "furigana": [
      [
-      "再",
-      "さい"
-     ],
-     [
-      "使用",
-      "しよう"
-     ],
-     [
-      "型",
-      "がた"
-     ],
-     [
-      "有",
-      "ゆう"
-     ],
-     [
-      "翼",
-      "つばさ"
-     ],
-     [
-      "ハイブリッドロケットシステムの",
+      "ロケットが",
       null
      ],
      [
-      "基本",
-      "きほん"
+      "空",
+      "そら"
      ],
      [
-      "設計",
-      "せっけい"
-     ],
-     [
-      "と",
+      "に",
       null
      ],
      [
-      "飛行",
-      "ひこう"
+      "上",
+      "あ"
      ],
      [
-      "性能",
-      "せいのう"
-     ],
-     [
-      "予測",
-      "よそく"
-     ],
-     [
-      "。",
+      "がった。",
       null
      ]
     ]
@@ -96689,7 +96406,11 @@
    "ロケット"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -97203,12 +96924,8 @@
       "たいへん"
      ],
      [
-      "心地",
-      "ごこち"
-     ],
-     [
-      "良",
-      "よ"
+      "心地良",
+      "ここちよ"
      ],
      [
       "い",
@@ -97661,28 +97378,29 @@
   "difficulty": 27,
   "examples": [
    {
-    "ja": "この事件に手を貸してください。",
-    "en": "Give me a hand with this case.",
-    "source": "tatoeba",
+    "ja": "彼には千円の貸しがある。",
+    "reading": "かれにはせんえんのかしがある。",
+    "en": "He owes me a thousand yen.",
+    "source": "authored",
     "furigana": [
      [
-      "この",
+      "彼",
+      "かれ"
+     ],
+     [
+      "には",
       null
      ],
      [
-      "事件",
-      "じけん"
+      "千",
+      "せん"
      ],
      [
-      "に",
-      null
+      "円",
+      "えん"
      ],
      [
-      "手",
-      "て"
-     ],
-     [
-      "を",
+      "の",
       null
      ],
      [
@@ -97690,7 +97408,7 @@
       "か"
      ],
      [
-      "してください。",
+      "しがある。",
       null
      ]
     ]
@@ -97700,7 +97418,16 @@
    "かし"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    6
+   ],
+   "spelling": [
+    "員し",
+    "資し",
+    "側し"
+   ]
   }
  },
  {
@@ -97720,28 +97447,29 @@
   "difficulty": 9,
   "examples": [
    {
-    "ja": "あなたはご両親のどちらに似ていらっしゃいますか。",
-    "en": "Which of your parents do you take after?",
-    "source": "tatoeba",
+    "ja": "いらっしゃい。どうぞ中に入ってください。",
+    "reading": "いらっしゃい。どうぞなかにはいってください。",
+    "en": "Welcome. Please come in.",
+    "source": "authored",
     "furigana": [
      [
-      "あなたはご",
+      "いらっしゃい。どうぞ",
       null
      ],
      [
-      "両親",
-      "りょうしん"
+      "中",
+      "なか"
      ],
      [
-      "のどちらに",
+      "に",
       null
      ],
      [
-      "似",
-      "に"
+      "入",
+      "はい"
      ],
      [
-      "ていらっしゃいますか。",
+      "ってください。",
       null
      ]
     ]
@@ -97751,7 +97479,11 @@
    "いらっしゃい"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -97773,24 +97505,45 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "彼女の美しさはたとえようもない。",
-    "en": "Her beauty is incomparable.",
-    "source": "tatoeba",
+    "ja": "たとえ雨が降っても、試合は行います。",
+    "reading": "たとえあめがふっても、しあいはおこないます。",
+    "en": "Even if it rains, we will hold the match.",
+    "source": "authored",
     "furigana": [
      [
-      "彼女",
-      "かのじょ"
-     ],
-     [
-      "の",
+      "たとえ",
       null
      ],
      [
-      "美",
-      "うつく"
+      "雨",
+      "あめ"
      ],
      [
-      "しさはたとえようもない。",
+      "が",
+      null
+     ],
+     [
+      "降",
+      "ふ"
+     ],
+     [
+      "っても、",
+      null
+     ],
+     [
+      "試合",
+      "しあい"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "行",
+      "おこな"
+     ],
+     [
+      "います。",
       null
      ]
     ]
@@ -97800,7 +97553,11 @@
    "たとえ"
   ],
   "exam": {
-   "pos": "adverb"
+   "pos": "adverb",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -98220,48 +97977,21 @@
   "difficulty": 7,
   "examples": [
    {
-    "ja": "彼は店の入り口に閉店の札をかけた。",
-    "en": "He put a Closed sign on the front door of the store.",
-    "source": "tatoeba",
+    "ja": "さいふの中に札が三枚ある。",
+    "reading": "さいふのなかにさつがさんまいある。",
+    "en": "There are three bills in my wallet.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
-     ],
-     [
-      "は",
+      "さいふの",
       null
      ],
      [
-      "店",
-      "みせ"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "入",
-      "い"
-     ],
-     [
-      "り",
-      null
-     ],
-     [
-      "口",
-      "くち"
+      "中",
+      "なか"
      ],
      [
       "に",
-      null
-     ],
-     [
-      "閉店",
-      "へいてん"
-     ],
-     [
-      "の",
       null
      ],
      [
@@ -98269,7 +97999,19 @@
       "さつ"
      ],
      [
-      "をかけた。",
+      "が",
+      null
+     ],
+     [
+      "三",
+      "さん"
+     ],
+     [
+      "枚",
+      "まい"
+     ],
+     [
+      "ある。",
       null
      ]
     ]
@@ -98290,7 +98032,7 @@
    "pos": "noun",
    "at": [
     0,
-    11
+    6
    ],
    "spelling": [
     "東",
@@ -98474,12 +98216,12 @@
       "はは"
      ],
      [
-      "は１",
+      "は",
       null
      ],
      [
-      "本",
-      "ほん"
+      "１本",
+      "いっぽん"
      ],
      [
       "の",
@@ -98490,12 +98232,12 @@
       "ひも"
      ],
      [
-      "で３",
+      "で",
       null
      ],
      [
-      "本",
-      "ほん"
+      "３本",
+      "さんぼん"
      ],
      [
       "の",
@@ -98640,44 +98382,21 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "研修生達は彼から与えられた指示がさっぱりわからなかった。",
-    "en": "He gave instructions to the trainees, but they couldn't make heads or tails of them.",
-    "source": "tatoeba",
+    "ja": "おふろに入ってさっぱりした。",
+    "reading": "おふろにはいってさっぱりした。",
+    "en": "I took a bath and felt refreshed.",
+    "source": "authored",
     "furigana": [
      [
-      "研修生",
-      "けんしゅうせい"
-     ],
-     [
-      "達",
-      "たち"
-     ],
-     [
-      "は",
+      "おふろに",
       null
      ],
      [
-      "彼",
-      "かれ"
+      "入",
+      "はい"
      ],
      [
-      "から",
-      null
-     ],
-     [
-      "与",
-      "あた"
-     ],
-     [
-      "えられた",
-      null
-     ],
-     [
-      "指示",
-      "しじ"
-     ],
-     [
-      "がさっぱりわからなかった。",
+      "ってさっぱりした。",
       null
      ]
     ]
@@ -98690,7 +98409,7 @@
    "pos": "adverb",
    "at": [
     0,
-    16
+    7
    ]
   }
  },
@@ -99886,7 +99605,7 @@
      ],
      [
       "語",
-      "かたり"
+      "ご"
      ],
      [
       "を",
@@ -100176,12 +99895,8 @@
     "source": "tatoeba",
     "furigana": [
      [
-      "二",
-      "に"
-     ],
-     [
-      "人",
-      "にん"
+      "二人",
+      "ふたり"
      ],
      [
       "は",
@@ -100726,56 +100441,21 @@
   "difficulty": 45,
   "examples": [
    {
-    "ja": "彼は新聞を取り上げて何気なく１面を眺めた。",
-    "en": "He picked up the newspaper and glanced casually over the front page.",
-    "source": "tatoeba",
+    "ja": "この部屋は眺めがいい。",
+    "reading": "このへやはながめがいい。",
+    "en": "This room has a nice view.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "この",
+      null
+     ],
+     [
+      "部屋",
+      "へや"
      ],
      [
       "は",
-      null
-     ],
-     [
-      "新聞",
-      "しんぶん"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "取",
-      "と"
-     ],
-     [
-      "り",
-      null
-     ],
-     [
-      "上",
-      "あ"
-     ],
-     [
-      "げて",
-      null
-     ],
-     [
-      "何気",
-      "なにげ"
-     ],
-     [
-      "なく１",
-      null
-     ],
-     [
-      "面",
-      "めん"
-     ],
-     [
-      "を",
       null
      ],
      [
@@ -100783,7 +100463,7 @@
       "なが"
      ],
      [
-      "めた。",
+      "めがいい。",
       null
      ]
     ]
@@ -100794,6 +100474,15 @@
   ],
   "exam": {
    "pos": "noun",
+   "at": [
+    0,
+    5
+   ],
+   "spelling": [
+    "相め",
+    "県め",
+    "直め"
+   ],
    "synonyms": [
     "光景"
    ]
@@ -102647,28 +102336,21 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "イングランドはかつて内乱で分裂したことがあった。",
-    "en": "England was once torn by civil war.",
-    "source": "tatoeba",
+    "ja": "グランドでサッカーの練習をした。",
+    "reading": "グランドでサッカーのれんしゅうをした。",
+    "en": "We practised soccer on the sports ground.",
+    "source": "authored",
     "furigana": [
      [
-      "イングランドはかつて",
+      "グランドでサッカーの",
       null
      ],
      [
-      "内乱",
-      "ないらん"
+      "練習",
+      "れんしゅう"
      ],
      [
-      "で",
-      null
-     ],
-     [
-      "分裂",
-      "ぶんれつ"
-     ],
-     [
-      "したことがあった。",
+      "をした。",
       null
      ]
     ]
@@ -102678,7 +102360,11 @@
    "グランド"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -102776,32 +102462,25 @@
   "difficulty": 20,
   "examples": [
    {
-    "ja": "下手な職人はいつも道具に難くせをつける。",
-    "en": "A bad workman always blames his tools.",
-    "source": "tatoeba",
+    "ja": "彼は危ないところで難を逃れた。",
+    "reading": "かれはあぶないところでなんをのがれた。",
+    "en": "He narrowly escaped disaster.",
+    "source": "authored",
     "furigana": [
      [
-      "下手",
-      "へた"
+      "彼",
+      "かれ"
      ],
      [
-      "な",
+      "は",
       null
      ],
      [
-      "職人",
-      "しょくにん"
+      "危",
+      "あぶ"
      ],
      [
-      "はいつも",
-      null
-     ],
-     [
-      "道具",
-      "どうぐ"
-     ],
-     [
-      "に",
+      "ないところで",
       null
      ],
      [
@@ -102809,7 +102488,15 @@
       "なん"
      ],
      [
-      "くせをつける。",
+      "を",
+      null
+     ],
+     [
+      "逃",
+      "のが"
+     ],
+     [
+      "れた。",
       null
      ]
     ]
@@ -102833,6 +102520,15 @@
   },
   "exam": {
    "pos": "noun",
+   "at": [
+    0,
+    9
+   ],
+   "spelling": [
+    "権",
+    "確",
+    "観"
+   ],
    "synonyms": [
     "困難"
    ]
@@ -102934,24 +102630,21 @@
   "difficulty": 20,
   "examples": [
    {
-    "ja": "彼の感情を害しないかと心配した。",
-    "en": "We were afraid that we might hurt him.",
-    "source": "tatoeba",
+    "ja": "たばこは体に害がある。",
+    "reading": "たばこはからだにがいがある。",
+    "en": "Smoking does harm to your body.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
-     ],
-     [
-      "の",
+      "たばこは",
       null
      ],
      [
-      "感情",
-      "かんじょう"
+      "体",
+      "からだ"
      ],
      [
-      "を",
+      "に",
       null
      ],
      [
@@ -102959,15 +102652,7 @@
       "がい"
      ],
      [
-      "しないかと",
-      null
-     ],
-     [
-      "心配",
-      "しんぱい"
-     ],
-     [
-      "した。",
+      "がある。",
       null
      ]
     ]
@@ -102983,7 +102668,16 @@
    "kun": []
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    6
+   ],
+   "spelling": [
+    "割",
+    "客",
+    "喫"
+   ]
   }
  },
  {
@@ -104941,24 +104635,29 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "君のわがままには閉口する。",
-    "en": "I'm annoyed at your selfishness.",
-    "source": "tatoeba",
+    "ja": "あの子は少しわがままだ。",
+    "reading": "あのこはすこしわがままだ。",
+    "en": "That child is a little selfish.",
+    "source": "authored",
     "furigana": [
      [
-      "君",
-      "きみ"
-     ],
-     [
-      "のわがままには",
+      "あの",
       null
      ],
      [
-      "閉口",
-      "へいこう"
+      "子",
+      "こ"
      ],
      [
-      "する。",
+      "は",
+      null
+     ],
+     [
+      "少",
+      "すこ"
+     ],
+     [
+      "しわがままだ。",
       null
      ]
     ]
@@ -105098,48 +104797,33 @@
   "difficulty": 21,
   "examples": [
    {
-    "ja": "首相の留守中は外務大臣が代理を務める。",
-    "en": "The foreign minister will act for the Prime Minister in his absence.",
-    "source": "tatoeba",
+    "ja": "子供を守るのは親の務めだ。",
+    "reading": "こどもをまもるのはおやのつとめだ。",
+    "en": "It is a parent's duty to protect their child.",
+    "source": "authored",
     "furigana": [
      [
-      "首相",
-      "しゅしょう"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "留守",
-      "るす"
-     ],
-     [
-      "中",
-      "ちゅう"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "外務",
-      "がいむ"
-     ],
-     [
-      "大臣",
-      "だいじん"
-     ],
-     [
-      "が",
-      null
-     ],
-     [
-      "代理",
-      "だいり"
+      "子供",
+      "こども"
      ],
      [
       "を",
+      null
+     ],
+     [
+      "守",
+      "まも"
+     ],
+     [
+      "るのは",
+      null
+     ],
+     [
+      "親",
+      "おや"
+     ],
+     [
+      "の",
       null
      ],
      [
@@ -105147,7 +104831,7 @@
       "つと"
      ],
      [
-      "める。",
+      "めだ。",
       null
      ]
     ]
@@ -105157,7 +104841,16 @@
    "つとめ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    9
+   ],
+   "spelling": [
+    "政め",
+    "後め",
+    "動め"
+   ]
   }
  },
  {
@@ -105586,32 +105279,29 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "深夜テレビでカウボーイの映画を見ましたか。",
-    "en": "Did you see the cowboy film on TV last night?",
-    "source": "tatoeba",
+    "ja": "ホテルのボーイが荷物を運んでくれた。",
+    "reading": "ホテルのボーイがにもつをはこんでくれた。",
+    "en": "The hotel porter carried my luggage for me.",
+    "source": "authored",
     "furigana": [
      [
-      "深夜",
-      "しんや"
-     ],
-     [
-      "テレビでカウボーイの",
+      "ホテルのボーイが",
       null
      ],
      [
-      "映画",
-      "えいが"
+      "荷物",
+      "にもつ"
      ],
      [
       "を",
       null
      ],
      [
-      "見",
-      "み"
+      "運",
+      "はこ"
      ],
      [
-      "ましたか。",
+      "んでくれた。",
       null
      ]
     ]
@@ -105621,7 +105311,11 @@
    "ボーイ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    4
+   ]
   }
  },
  {
@@ -106239,12 +105933,8 @@
     "source": "tatoeba",
     "furigana": [
      [
-      "過去",
-      "かこ"
-     ],
-     [
-      "問",
-      "とい"
+      "過去問",
+      "かこもん"
      ],
      [
       "がもしあるならば",
@@ -107221,24 +106911,17 @@
   "difficulty": 45,
   "examples": [
    {
-    "ja": "この主要道路のお陰でずいぶん時間が節約できる。",
-    "en": "This highway saves us a lot of time.",
-    "source": "tatoeba",
+    "ja": "木の陰で少し休んだ。",
+    "reading": "きのかげですこしやすんだ。",
+    "en": "I rested a little in the shade of a tree.",
+    "source": "authored",
     "furigana": [
      [
-      "この",
-      null
+      "木",
+      "き"
      ],
      [
-      "主要",
-      "しゅよう"
-     ],
-     [
-      "道路",
-      "どうろ"
-     ],
-     [
-      "のお",
+      "の",
       null
      ],
      [
@@ -107246,23 +106929,23 @@
       "かげ"
      ],
      [
-      "でずいぶん",
+      "で",
       null
      ],
      [
-      "時間",
-      "じかん"
+      "少",
+      "すこ"
      ],
      [
-      "が",
+      "し",
       null
      ],
      [
-      "節約",
-      "せつやく"
+      "休",
+      "やす"
      ],
      [
-      "できる。",
+      "んだ。",
       null
      ]
     ]
@@ -107280,7 +106963,16 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "部",
+    "院",
+    "転"
+   ]
   }
  },
  {
@@ -107536,16 +107228,13 @@
   "difficulty": 21,
   "examples": [
    {
-    "ja": "固体が解けると液体になる。",
-    "en": "When a solid melts, it becomes liquid.",
-    "source": "tatoeba",
+    "ja": "くつのひもが解けると危ない。",
+    "reading": "くつのひもがとけるとあぶない。",
+    "en": "It's dangerous if your shoelaces come untied.",
+    "source": "authored",
     "furigana": [
      [
-      "固体",
-      "こたい"
-     ],
-     [
-      "が",
+      "くつのひもが",
       null
      ],
      [
@@ -107557,11 +107246,11 @@
       null
      ],
      [
-      "液体",
-      "えきたい"
+      "危",
+      "あぶ"
      ],
      [
-      "になる。",
+      "ない。",
       null
      ]
     ]
@@ -107574,7 +107263,7 @@
    "pos": "verb",
    "at": [
     0,
-    3
+    6
    ],
    "spelling": [
     "特ける",
@@ -108337,7 +108026,7 @@
      ],
      [
       "値",
-      "ね"
+      "あたい"
      ],
      [
       "が",
@@ -108495,12 +108184,8 @@
     "source": "tatoeba",
     "furigana": [
      [
-      "星",
-      "ほし"
-     ],
-     [
-      "印",
-      "しるし"
+      "星印",
+      "ほしじるし"
      ],
      [
       "は",
@@ -109727,52 +109412,25 @@
   "difficulty": 30,
   "examples": [
    {
-    "ja": "その会社では、会長が院政を敷いていて、社長はお飾りにすぎない。",
-    "en": "The \"retired\" president of that company runs the whole show from behind the scenes, so the current president is nothing but a figurehead.",
-    "source": "tatoeba",
+    "ja": "窓に新しい飾りをつけた。",
+    "reading": "まどにあたらしいかざりをつけた。",
+    "en": "I put a new decoration on the window.",
+    "source": "authored",
     "furigana": [
      [
-      "その",
+      "窓",
+      "まど"
+     ],
+     [
+      "に",
       null
      ],
      [
-      "会社",
-      "かいしゃ"
+      "新",
+      "あたら"
      ],
      [
-      "では、",
-      null
-     ],
-     [
-      "会長",
-      "かいちょう"
-     ],
-     [
-      "が",
-      null
-     ],
-     [
-      "院政",
-      "いんせい"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "敷",
-      "し"
-     ],
-     [
-      "いていて、",
-      null
-     ],
-     [
-      "社長",
-      "しゃちょう"
-     ],
-     [
-      "はお",
+      "しい",
       null
      ],
      [
@@ -109780,7 +109438,7 @@
       "かざ"
      ],
      [
-      "りにすぎない。",
+      "りをつけた。",
       null
      ]
     ]
@@ -109790,7 +109448,16 @@
    "かざり"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    5
+   ],
+   "spelling": [
+    "常り",
+    "席り",
+    "族り"
+   ]
   }
  },
  {
@@ -113672,16 +113339,8 @@
       null
      ],
      [
-      "十",
-      "じゅう"
-     ],
-     [
-      "二",
-      "に"
-     ],
-     [
-      "分",
-      "ふん"
+      "十二分",
+      "じゅうにぶん"
      ],
      [
       "に",
@@ -114319,12 +113978,12 @@
       "はいゆう"
      ],
      [
-      "はせりふを１",
+      "はせりふを",
       null
      ],
      [
-      "行",
-      "こう"
+      "１行",
+      "いちぎょう"
      ],
      [
       "とばした。",
@@ -114625,16 +114284,8 @@
       null
      ],
      [
-      "目",
-      "め"
-     ],
-     [
-      "一",
-      "いち"
-     ],
-     [
-      "杯",
-      "はい"
+      "目一杯",
+      "めいっぱい"
      ],
      [
       "活用",
@@ -114684,32 +114335,29 @@
   "difficulty": 26,
   "examples": [
    {
-    "ja": "内面の欠点はきっと外面に現れるものだ。",
-    "en": "The inside defects never fail to express themselves outwardly.",
-    "source": "tatoeba",
+    "ja": "この結果は努力の現れだ。",
+    "reading": "このけっかはどりょくのあらわれだ。",
+    "en": "This result is a sign of hard work.",
+    "source": "authored",
     "furigana": [
      [
-      "内面",
-      "ないめん"
+      "この",
+      null
+     ],
+     [
+      "結果",
+      "けっか"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "努力",
+      "どりょく"
      ],
      [
       "の",
-      null
-     ],
-     [
-      "欠点",
-      "けってん"
-     ],
-     [
-      "はきっと",
-      null
-     ],
-     [
-      "外面",
-      "がいめん"
-     ],
-     [
-      "に",
       null
      ],
      [
@@ -114717,7 +114365,7 @@
       "あらわ"
      ],
      [
-      "れるものだ。",
+      "れだ。",
       null
      ]
     ]
@@ -114727,7 +114375,16 @@
    "あらわれ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    8
+   ],
+   "spelling": [
+    "国れ",
+    "理れ",
+    "球れ"
+   ]
   }
  },
  {
@@ -116173,40 +115830,17 @@
   "difficulty": 24,
   "examples": [
    {
-    "ja": "日本では老いも若きも正月を祝います。",
-    "en": "Young and old in Japan celebrate New Year's Day.",
-    "source": "tatoeba",
+    "ja": "卒業の祝いに時計をもらった。",
+    "reading": "そつぎょうのいわいにとけいをもらった。",
+    "en": "I was given a watch to celebrate my graduation.",
+    "source": "authored",
     "furigana": [
      [
-      "日本",
-      "にっぽん"
+      "卒業",
+      "そつぎょう"
      ],
      [
-      "では",
-      null
-     ],
-     [
-      "老",
-      "お"
-     ],
-     [
-      "いも",
-      null
-     ],
-     [
-      "若",
-      "わか"
-     ],
-     [
-      "きも",
-      null
-     ],
-     [
-      "正月",
-      "しょうがつ"
-     ],
-     [
-      "を",
+      "の",
       null
      ],
      [
@@ -116214,7 +115848,15 @@
       "いわ"
      ],
      [
-      "います。",
+      "いに",
+      null
+     ],
+     [
+      "時計",
+      "とけい"
+     ],
+     [
+      "をもらった。",
       null
      ]
     ]
@@ -116224,7 +115866,16 @@
    "いわい"
   ],
   "exam": {
-   "pos": "suru-noun"
+   "pos": "suru-noun",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "社い",
+    "党い",
+    "初い"
+   ]
   }
  },
  {
@@ -116319,48 +115970,41 @@
   "difficulty": 15,
   "examples": [
    {
-    "ja": "あの通訳は５か国語を自由に操る。",
-    "en": "That interpreter is a master of five languages.",
-    "source": "tatoeba",
+    "ja": "今日の一時間目は国語だ。",
+    "reading": "きょうのいちじかんめはこくごだ。",
+    "en": "First period today is Japanese.",
+    "source": "authored",
     "furigana": [
      [
-      "あの",
+      "今日",
+      "きょう"
+     ],
+     [
+      "の",
       null
      ],
      [
-      "通訳",
-      "つうやく"
+      "一",
+      "いち"
      ],
      [
-      "は５か",
+      "時間",
+      "じかん"
+     ],
+     [
+      "目",
+      "め"
+     ],
+     [
+      "は",
       null
      ],
      [
-      "国",
-      "こく"
+      "国語",
+      "こくご"
      ],
      [
-      "語",
-      "ご"
-     ],
-     [
-      "を",
-      null
-     ],
-     [
-      "自由",
-      "じゆう"
-     ],
-     [
-      "に",
-      null
-     ],
-     [
-      "操",
-      "あやつ"
-     ],
-     [
-      "る。",
+      "だ。",
       null
      ]
     ]
@@ -116370,7 +116014,16 @@
    "こくご"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    8
+   ],
+   "spelling": [
+    "告語",
+    "国後",
+    "石語"
+   ]
   }
  },
  {
@@ -118266,12 +117919,17 @@
   "difficulty": 24,
   "examples": [
    {
-    "ja": "おもってたのとまるっきり違いますねえ。",
-    "en": "It's really different from what I expected.",
-    "source": "tatoeba",
+    "ja": "二つの違いを説明してください。",
+    "reading": "ふたつのちがいをせつめいしてください。",
+    "en": "Please explain the difference between the two.",
+    "source": "authored",
     "furigana": [
      [
-      "おもってたのとまるっきり",
+      "二",
+      "ふた"
+     ],
+     [
+      "つの",
       null
      ],
      [
@@ -118279,7 +117937,15 @@
       "ちが"
      ],
      [
-      "いますねえ。",
+      "いを",
+      null
+     ],
+     [
+      "説明",
+      "せつめい"
+     ],
+     [
+      "してください。",
       null
      ]
     ]
@@ -118290,6 +117956,15 @@
   ],
   "exam": {
    "pos": "noun",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "連い",
+    "選い",
+    "通い"
+   ],
    "synonyms": [
     "差"
    ]
@@ -120103,32 +119778,41 @@
   "difficulty": 6,
   "examples": [
    {
-    "ja": "私の設計にしたがって、作ってもらいました。",
-    "en": "I had it made after my own plan.",
-    "source": "tatoeba",
+    "ja": "今日は日曜日だ。したがって、銀行は休みだ。",
+    "reading": "きょうはにちようびだ。したがって、ぎんこうはやすみだ。",
+    "en": "Today is Sunday. Therefore, the bank is closed.",
+    "source": "authored",
     "furigana": [
      [
-      "私",
-      "わたし"
+      "今日",
+      "きょう"
      ],
      [
-      "の",
+      "は",
       null
      ],
      [
-      "設計",
-      "せっけい"
+      "日曜日",
+      "にちようび"
      ],
      [
-      "にしたがって、",
+      "だ。したがって、",
       null
      ],
      [
-      "作",
-      "つく"
+      "銀行",
+      "ぎんこう"
      ],
      [
-      "ってもらいました。",
+      "は",
+      null
+     ],
+     [
+      "休",
+      "やす"
+     ],
+     [
+      "みだ。",
       null
      ]
     ]
@@ -120139,6 +119823,10 @@
   ],
   "exam": {
    "pos": "conjunction",
+   "at": [
+    0,
+    8
+   ],
    "synonyms": [
     "ですから"
    ]
@@ -121187,12 +120875,8 @@
       null
      ],
      [
-      "小",
-      "しょう"
-     ],
-     [
-      "象",
-      "ぞう"
+      "小象",
+      "こぞう"
      ],
      [
       "の",
@@ -121723,24 +121407,17 @@
   "difficulty": 24,
   "examples": [
    {
-    "ja": "彼女は私のお供をするように仕向けられた。",
-    "en": "She was tempted to come with me.",
-    "source": "tatoeba",
+    "ja": "社長は供を連れて出かけた。",
+    "reading": "しゃちょうはともをつれてでかけた。",
+    "en": "The company president went out with an attendant.",
+    "source": "authored",
     "furigana": [
      [
-      "彼女",
-      "かのじょ"
+      "社長",
+      "しゃちょう"
      ],
      [
       "は",
-      null
-     ],
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "のお",
       null
      ],
      [
@@ -121748,15 +121425,23 @@
       "とも"
      ],
      [
-      "をするように",
+      "を",
       null
      ],
      [
-      "仕向",
-      "しむ"
+      "連",
+      "つ"
      ],
      [
-      "けられた。",
+      "れて",
+      null
+     ],
+     [
+      "出",
+      "で"
+     ],
+     [
+      "かけた。",
       null
      ]
     ]
@@ -121779,7 +121464,16 @@
    ]
   },
   "exam": {
-   "pos": "suru-noun"
+   "pos": "suru-noun",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "代",
+    "体",
+    "信"
+   ]
   }
  },
  {
@@ -123487,36 +123181,33 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "その会合は延期されました。なぜならばジョンが病気だったからです。",
-    "en": "The meeting was put off because John was sick.",
-    "source": "tatoeba",
+    "ja": "今日は行けない。なぜなら、仕事があるからだ。",
+    "reading": "きょうはいけない。なぜなら、しごとがあるからだ。",
+    "en": "I can't go today. That's because I have work.",
+    "source": "authored",
     "furigana": [
      [
-      "その",
-      null
-     ],
-     [
-      "会合",
-      "かいごう"
+      "今日",
+      "きょう"
      ],
      [
       "は",
       null
      ],
      [
-      "延期",
-      "えんき"
+      "行",
+      "い"
      ],
      [
-      "されました。なぜならばジョンが",
+      "けない。なぜなら、",
       null
      ],
      [
-      "病気",
-      "びょうき"
+      "仕事",
+      "しごと"
      ],
      [
-      "だったからです。",
+      "があるからだ。",
       null
      ]
     ]
@@ -123526,7 +123217,11 @@
    "なぜなら"
   ],
   "exam": {
-   "pos": "conjunction"
+   "pos": "conjunction",
+   "at": [
+    0,
+    8
+   ]
   }
  },
  {
@@ -123546,28 +123241,37 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "あなたはあの車をどう処理したのですか？",
-    "en": "What did you do with that car?",
-    "source": "tatoeba",
+    "ja": "はあ、今日は本当に疲れた。",
+    "reading": "はあ、きょうはほんとうにつかれた。",
+    "en": "Sigh... I'm really tired today.",
+    "source": "authored",
     "furigana": [
      [
-      "あなたはあの",
+      "はあ、",
       null
      ],
      [
-      "車",
-      "くるま"
+      "今日",
+      "きょう"
      ],
      [
-      "をどう",
+      "は",
       null
      ],
      [
-      "処理",
-      "しょり"
+      "本当",
+      "ほんとう"
      ],
      [
-      "したのですか？",
+      "に",
+      null
+     ],
+     [
+      "疲",
+      "つか"
+     ],
+     [
+      "れた。",
       null
      ]
     ]
@@ -123577,7 +123281,11 @@
    "はあ"
   ],
   "exam": {
-   "pos": "other"
+   "pos": "other",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -123843,40 +123551,17 @@
   "difficulty": 13,
   "examples": [
    {
-    "ja": "花子は不信に思って本当かどうか問いただした。",
-    "en": "Hanako questioned his sincerity.",
-    "source": "tatoeba",
+    "ja": "次の問いに答えなさい。",
+    "reading": "つぎのといにこたえなさい。",
+    "en": "Answer the following question.",
+    "source": "authored",
     "furigana": [
      [
-      "花子",
-      "はなこ"
+      "次",
+      "つぎ"
      ],
      [
-      "は",
-      null
-     ],
-     [
-      "不信",
-      "ふしん"
-     ],
-     [
-      "に",
-      null
-     ],
-     [
-      "思",
-      "おも"
-     ],
-     [
-      "って",
-      null
-     ],
-     [
-      "本当",
-      "ほんとう"
-     ],
-     [
-      "かどうか",
+      "の",
       null
      ],
      [
@@ -123884,7 +123569,15 @@
       "と"
      ],
      [
-      "いただした。",
+      "いに",
+      null
+     ],
+     [
+      "答",
+      "こた"
+     ],
+     [
+      "えなさい。",
       null
      ]
     ]
@@ -123895,6 +123588,15 @@
   ],
   "exam": {
    "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "国い",
+    "事い",
+    "間い"
+   ],
    "synonyms": [
     "疑問"
    ]
@@ -124926,24 +124628,25 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "真相を知っておいたほうがいい。",
-    "en": "You may as well know the truth.",
-    "source": "tatoeba",
+    "ja": "家に帰ったら、うがいをしてください。",
+    "reading": "いえにかえったら、うがいをしてください。",
+    "en": "Please gargle when you get home.",
+    "source": "authored",
     "furigana": [
      [
-      "真相",
-      "しんそう"
+      "家",
+      "いえ"
      ],
      [
-      "を",
+      "に",
       null
      ],
      [
-      "知",
-      "し"
+      "帰",
+      "かえ"
      ],
      [
-      "っておいたほうがいい。",
+      "ったら、うがいをしてください。",
       null
      ]
     ]
@@ -126935,7 +126638,7 @@
      ],
      [
       "歪",
-      "いが"
+      "ゆが"
      ],
      [
       "んでいる。",
@@ -128941,32 +128644,41 @@
   "difficulty": 47,
   "examples": [
    {
-    "ja": "司教は、自暴自棄になった移民たちを哀れんで助けを与えた。",
-    "en": "The bishop felt pity for the immigrants who were abandoned, and gave them help.",
-    "source": "tatoeba",
+    "ja": "雨の中で泣いている犬が哀れだった。",
+    "reading": "あめのなかでないているいぬがあわれだった。",
+    "en": "The dog crying in the rain was pitiful.",
+    "source": "authored",
     "furigana": [
      [
-      "司教",
-      "しきょう"
+      "雨",
+      "あめ"
      ],
      [
-      "は、",
+      "の",
       null
      ],
      [
-      "自暴自棄",
-      "じぼうじき"
+      "中",
+      "なか"
      ],
      [
-      "になった",
+      "で",
       null
      ],
      [
-      "移民",
-      "いみん"
+      "泣",
+      "な"
      ],
      [
-      "たちを",
+      "いている",
+      null
+     ],
+     [
+      "犬",
+      "いぬ"
+     ],
+     [
+      "が",
       null
      ],
      [
@@ -128974,23 +128686,7 @@
       "あわ"
      ],
      [
-      "れんで",
-      null
-     ],
-     [
-      "助",
-      "たす"
-     ],
-     [
-      "けを",
-      null
-     ],
-     [
-      "与",
-      "あた"
-     ],
-     [
-      "えた。",
+      "れだった。",
       null
      ]
     ]
@@ -129000,7 +128696,16 @@
    "あわれ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    11
+   ],
+   "spelling": [
+    "高れ",
+    "京れ",
+    "国れ"
+   ]
   }
  },
  {
@@ -129740,40 +129445,16 @@
   "difficulty": 16,
   "examples": [
    {
-    "ja": "彼は食べる必要はない食い意地が張っているだけだ。",
-    "en": "He does not need to eat, he is just greedy.",
+    "ja": "君はあくまで意地を張るのだね。",
+    "en": "You're never going to give in, are you?",
     "source": "tatoeba",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "君",
+      "きみ"
      ],
      [
-      "は",
-      null
-     ],
-     [
-      "食",
-      "た"
-     ],
-     [
-      "べる",
-      null
-     ],
-     [
-      "必要",
-      "ひつよう"
-     ],
-     [
-      "はない",
-      null
-     ],
-     [
-      "食",
-      "く"
-     ],
-     [
-      "い",
+      "はあくまで",
       null
      ],
      [
@@ -129781,7 +129462,7 @@
       "いじ"
      ],
      [
-      "が",
+      "を",
       null
      ],
      [
@@ -129789,7 +129470,7 @@
       "は"
      ],
      [
-      "っているだけだ。",
+      "るのだね。",
       null
      ]
     ]
@@ -129799,7 +129480,16 @@
    "いじ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    6
+   ],
+   "spelling": [
+    "出地",
+    "意二",
+    "行地"
+   ]
   }
  },
  {
@@ -129840,12 +129530,8 @@
       "はっしゃ"
      ],
      [
-      "１０",
-      null
-     ],
-     [
-      "分",
-      "ふん"
+      "１０分",
+      "じゅっぷん"
      ],
      [
       "前",
@@ -134897,7 +134583,7 @@
      ],
      [
       "金",
-      "きん"
+      "かね"
      ],
      [
       "を",
@@ -137304,7 +136990,7 @@
      ],
      [
       "年",
-      "とし"
+      "ねん"
      ],
      [
       "に２、３",
@@ -137378,24 +137064,25 @@
   "difficulty": 29,
   "examples": [
    {
-    "ja": "雪がしんしんと降り積もる・・・オレの体に。",
-    "en": "Snow falls silently and piles up ... on top of me.",
-    "source": "tatoeba",
+    "ja": "今夜は雪が積もるだろう。",
+    "reading": "こんやはゆきがつもるだろう。",
+    "en": "Snow will probably pile up tonight.",
+    "source": "authored",
     "furigana": [
+     [
+      "今夜",
+      "こんや"
+     ],
+     [
+      "は",
+      null
+     ],
      [
       "雪",
       "ゆき"
      ],
      [
-      "がしんしんと",
-      null
-     ],
-     [
-      "降",
-      "ふ"
-     ],
-     [
-      "り",
+      "が",
       null
      ],
      [
@@ -137403,15 +137090,7 @@
       "つ"
      ],
      [
-      "もる・・・オレの",
-      null
-     ],
-     [
-      "体",
-      "からだ"
-     ],
-     [
-      "に。",
+      "もるだろう。",
       null
      ]
     ]
@@ -137421,7 +137100,11 @@
    "つもる"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    5
+   ]
   }
  },
  {
@@ -137441,14 +137124,11 @@
   "difficulty": 47,
   "examples": [
    {
-    "ja": "スプリンクラーが芝生の一条の水を噴出している。",
-    "en": "The sprinkler is shooting out a stream of water onto the grass.",
-    "source": "tatoeba",
+    "ja": "芝生の上で昼ご飯を食べた。",
+    "reading": "しばふのうえでひるごはんをたべた。",
+    "en": "We ate lunch on the lawn.",
+    "source": "authored",
     "furigana": [
-     [
-      "スプリンクラーが",
-      null
-     ],
      [
       "芝生",
       "しばふ"
@@ -137458,31 +137138,35 @@
       null
      ],
      [
-      "一",
-      "いち"
+      "上",
+      "うえ"
      ],
      [
-      "条",
-      "じょう"
-     ],
-     [
-      "の",
+      "で",
       null
      ],
      [
-      "水",
-      "みず"
+      "昼",
+      "ひる"
+     ],
+     [
+      "ご",
+      null
+     ],
+     [
+      "飯",
+      "はん"
      ],
      [
       "を",
       null
      ],
      [
-      "噴出",
-      "ふんしゅつ"
+      "食",
+      "た"
      ],
      [
-      "している。",
+      "べた。",
       null
      ]
     ]
@@ -137495,7 +137179,7 @@
    "pos": "noun",
    "at": [
     0,
-    8
+    0
    ]
   }
  },
@@ -138128,44 +137812,21 @@
   "difficulty": 30,
   "examples": [
    {
-    "ja": "あなたの助けがなければ、私はその難局を乗り越えることができなかったでしょう。",
-    "en": "But for your help I could not have got over the hardship.",
-    "source": "tatoeba",
+    "ja": "この山を越えると、海が見える。",
+    "reading": "このやまをこえると、うみがみえる。",
+    "en": "Once you cross this mountain, you can see the sea.",
+    "source": "authored",
     "furigana": [
      [
-      "あなたの",
+      "この",
       null
      ],
      [
-      "助",
-      "たす"
-     ],
-     [
-      "けがなければ、",
-      null
-     ],
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "はその",
-      null
-     ],
-     [
-      "難局",
-      "なんきょく"
+      "山",
+      "やま"
      ],
      [
       "を",
-      null
-     ],
-     [
-      "乗",
-      "の"
-     ],
-     [
-      "り",
       null
      ],
      [
@@ -138173,7 +137834,23 @@
       "こ"
      ],
      [
-      "えることができなかったでしょう。",
+      "えると、",
+      null
+     ],
+     [
+      "海",
+      "うみ"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "見",
+      "み"
+     ],
+     [
+      "える。",
       null
      ]
     ]
@@ -138183,7 +137860,16 @@
    "こえる"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    4
+   ],
+   "spelling": [
+    "起える",
+    "城える",
+    "徒える"
+   ]
   }
  },
  {
@@ -139749,32 +139435,21 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "彼の手紙はその事件にそれとなくふれている。",
-    "en": "His letter alludes to the event.",
-    "source": "tatoeba",
+    "ja": "パンをください。それと、コーヒーもお願いします。",
+    "reading": "パンをください。それと、コーヒーもおねがいします。",
+    "en": "Bread, please. And a coffee too.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
-     ],
-     [
-      "の",
+      "パンをください。それと、コーヒーもお",
       null
      ],
      [
-      "手紙",
-      "てがみ"
+      "願",
+      "ねが"
      ],
      [
-      "はその",
-      null
-     ],
-     [
-      "事件",
-      "じけん"
-     ],
-     [
-      "にそれとなくふれている。",
+      "いします。",
       null
      ]
     ]
@@ -140361,12 +140036,17 @@
   "difficulty": 55,
   "examples": [
    {
-    "ja": "きめの粗い材質がその子の柔らかい肌を傷つけた。",
-    "en": "The rough material hurt the child's tender skin.",
-    "source": "tatoeba",
+    "ja": "人の粗を探すのはよくない。",
+    "reading": "ひとのあらをさがすのはよくない。",
+    "en": "It's not good to look for other people's faults.",
+    "source": "authored",
     "furigana": [
      [
-      "きめの",
+      "人",
+      "ひと"
+     ],
+     [
+      "の",
       null
      ],
      [
@@ -140374,47 +140054,15 @@
       "あら"
      ],
      [
-      "い",
-      null
-     ],
-     [
-      "材質",
-      "ざいしつ"
-     ],
-     [
-      "がその",
-      null
-     ],
-     [
-      "子",
-      "こ"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "柔",
-      "やわ"
-     ],
-     [
-      "らかい",
-      null
-     ],
-     [
-      "肌",
-      "はだ"
-     ],
-     [
       "を",
       null
      ],
      [
-      "傷",
-      "きず"
+      "探",
+      "さが"
      ],
      [
-      "つけた。",
+      "すのはよくない。",
       null
      ]
     ]
@@ -141617,32 +141265,17 @@
   "difficulty": 32,
   "examples": [
    {
-    "ja": "幸せで実りある新年を迎えられますように。",
-    "en": "Best wishes for a happy and prosperous New Year.",
-    "source": "tatoeba",
+    "ja": "空港に迎えの車が来ていた。",
+    "reading": "くうこうにむかえのくるまがきていた。",
+    "en": "A car had come to the airport to pick us up.",
+    "source": "authored",
     "furigana": [
      [
-      "幸",
-      "しあわ"
+      "空港",
+      "くうこう"
      ],
      [
-      "せで",
-      null
-     ],
-     [
-      "実",
-      "みの"
-     ],
-     [
-      "りある",
-      null
-     ],
-     [
-      "新年",
-      "しんねん"
-     ],
-     [
-      "を",
+      "に",
       null
      ],
      [
@@ -141650,7 +141283,23 @@
       "むか"
      ],
      [
-      "えられますように。",
+      "えの",
+      null
+     ],
+     [
+      "車",
+      "くるま"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "来",
+      "き"
+     ],
+     [
+      "ていた。",
       null
      ]
     ]
@@ -141663,7 +141312,7 @@
    "pos": "verb",
    "at": [
     0,
-    10
+    3
    ],
    "spelling": [
     "連え",
@@ -142277,7 +141926,7 @@
      ],
      [
       "金",
-      "きん"
+      "かね"
      ],
      [
       "もある",
@@ -144511,40 +144160,17 @@
   "difficulty": 35,
   "examples": [
    {
-    "ja": "戦車や飛行機は軍隊を打ち破ることはできようが、国民を征服することはできない。",
-    "en": "Tanks and planes may defeat the troops but they cannot conquer the people.",
-    "source": "tatoeba",
+    "ja": "約束を破る人は嫌いだ。",
+    "reading": "やくそくをやぶるひとはきらいだ。",
+    "en": "I dislike people who break promises.",
+    "source": "authored",
     "furigana": [
      [
-      "戦車",
-      "せんしゃ"
-     ],
-     [
-      "や",
-      null
-     ],
-     [
-      "飛行機",
-      "ひこうき"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "軍隊",
-      "ぐんたい"
+      "約束",
+      "やくそく"
      ],
      [
       "を",
-      null
-     ],
-     [
-      "打",
-      "う"
-     ],
-     [
-      "ち",
       null
      ],
      [
@@ -144552,23 +144178,23 @@
       "やぶ"
      ],
      [
-      "ることはできようが、",
+      "る",
       null
      ],
      [
-      "国民",
-      "こくみん"
+      "人",
+      "ひと"
      ],
      [
-      "を",
+      "は",
       null
      ],
      [
-      "征服",
-      "せいふく"
+      "嫌",
+      "きら"
      ],
      [
-      "することはできない。",
+      "いだ。",
       null
      ]
     ]
@@ -144579,6 +144205,15 @@
   ],
   "exam": {
    "pos": "verb",
+   "at": [
+    0,
+    3
+   ],
+   "spelling": [
+    "研る",
+    "彼る",
+    "波る"
+   ],
    "synonyms": [
     "裂く"
    ]
@@ -145017,32 +144652,33 @@
   "difficulty": 35,
   "examples": [
    {
-    "ja": "彼は時代の流れに遅れないようにしている。",
-    "en": "He is trying to keep up with the current of the times.",
-    "source": "tatoeba",
+    "ja": "電車に三十分の遅れが出ている。",
+    "reading": "でんしゃにさんじゅっぷんのおくれがでている。",
+    "en": "There is a thirty-minute delay on the train.",
+    "source": "authored",
     "furigana": [
      [
-      "彼",
-      "かれ"
+      "電車",
+      "でんしゃ"
      ],
      [
-      "は",
+      "に",
       null
      ],
      [
-      "時代",
-      "じだい"
+      "三",
+      "さん"
+     ],
+     [
+      "十",
+      "じゅっ"
+     ],
+     [
+      "分",
+      "ぷん"
      ],
      [
       "の",
-      null
-     ],
-     [
-      "流",
-      "なが"
-     ],
-     [
-      "れに",
       null
      ],
      [
@@ -145050,7 +144686,15 @@
       "おく"
      ],
      [
-      "れないようにしている。",
+      "れが",
+      null
+     ],
+     [
+      "出",
+      "で"
+     ],
+     [
+      "ている。",
       null
      ]
     ]
@@ -145060,7 +144704,16 @@
    "おくれ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    7
+   ],
+   "spelling": [
+    "業れ",
+    "選れ",
+    "通れ"
+   ]
   }
  },
  {
@@ -145628,32 +145281,17 @@
   "difficulty": 33,
   "examples": [
    {
-    "ja": "冬の日は速く暮れる。",
-    "en": "The night falls fast in winter.",
-    "source": "tatoeba",
+    "ja": "年の暮れはいつも忙しい。",
+    "reading": "としのくれはいつもいそがしい。",
+    "en": "The end of the year is always busy.",
+    "source": "authored",
     "furigana": [
      [
-      "冬",
-      "ふゆ"
+      "年",
+      "とし"
      ],
      [
       "の",
-      null
-     ],
-     [
-      "日",
-      "ひ"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "速",
-      "はや"
-     ],
-     [
-      "く",
       null
      ],
      [
@@ -145661,7 +145299,15 @@
       "く"
      ],
      [
-      "れる。",
+      "れはいつも",
+      null
+     ],
+     [
+      "忙",
+      "いそが"
+     ],
+     [
+      "しい。",
       null
      ]
     ]
@@ -146694,36 +146340,25 @@
   "difficulty": 43,
   "examples": [
    {
-    "ja": "オレの醜い部分がオレを引き裂く。",
-    "en": "The ugly side of myself tears me up.",
-    "source": "tatoeba",
+    "ja": "布を二つに裂く音がした。",
+    "reading": "ぬのをふたつにさくおとがした。",
+    "en": "There was the sound of cloth being torn in two.",
+    "source": "authored",
     "furigana": [
      [
-      "オレの",
+      "布",
+      "ぬの"
+     ],
+     [
+      "を",
       null
      ],
      [
-      "醜",
-      "みにく"
+      "二",
+      "ふた"
      ],
      [
-      "い",
-      null
-     ],
-     [
-      "部分",
-      "ぶぶん"
-     ],
-     [
-      "がオレを",
-      null
-     ],
-     [
-      "引",
-      "ひ"
-     ],
-     [
-      "き",
+      "つに",
       null
      ],
      [
@@ -146731,7 +146366,15 @@
       "さ"
      ],
      [
-      "く。",
+      "く",
+      null
+     ],
+     [
+      "音",
+      "おと"
+     ],
+     [
+      "がした。",
       null
      ]
     ]
@@ -146742,6 +146385,15 @@
   ],
   "exam": {
    "pos": "verb",
+   "at": [
+    0,
+    5
+   ],
+   "spelling": [
+    "前く",
+    "側く",
+    "副く"
+   ],
    "synonyms": [
     "破る"
    ]
@@ -146765,28 +146417,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "うなるほど金を持っている。",
-    "en": "He's in the money.",
-    "source": "tatoeba",
+    "ja": "犬がうなる声が聞こえた。",
+    "reading": "いぬがうなるこえがきこえた。",
+    "en": "I heard a dog growling.",
+    "source": "authored",
     "furigana": [
      [
-      "うなるほど",
+      "犬",
+      "いぬ"
+     ],
+     [
+      "がうなる",
       null
      ],
      [
-      "金",
-      "きん"
+      "声",
+      "こえ"
      ],
      [
-      "を",
+      "が",
       null
      ],
      [
-      "持",
-      "も"
+      "聞",
+      "き"
      ],
      [
-      "っている。",
+      "こえた。",
       null
      ]
     ]
@@ -146796,7 +146453,11 @@
    "うなる"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    2
+   ]
   }
  },
  {
@@ -146998,20 +146659,29 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "ドアに指をはさみました。",
-    "en": "I caught my finger in the door.",
-    "source": "tatoeba",
+    "ja": "はさみで紙を切った。",
+    "reading": "はさみでかみをきった。",
+    "en": "I cut the paper with scissors.",
+    "source": "authored",
     "furigana": [
      [
-      "ドアに",
+      "はさみで",
       null
      ],
      [
-      "指",
-      "ゆび"
+      "紙",
+      "かみ"
      ],
      [
-      "をはさみました。",
+      "を",
+      null
+     ],
+     [
+      "切",
+      "き"
+     ],
+     [
+      "った。",
       null
      ]
     ]
@@ -147021,7 +146691,11 @@
    "はさみ"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    0
+   ]
   }
  },
  {
@@ -147317,32 +146991,41 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "行き当たりばったりの仕事をするな。",
-    "en": "Don't leave everything to chance.",
-    "source": "tatoeba",
+    "ja": "駅で昔の友達にばったり会った。",
+    "reading": "えきでむかしのともだちにばったりあった。",
+    "en": "I ran into an old friend at the station.",
+    "source": "authored",
     "furigana": [
      [
-      "行",
-      "い"
+      "駅",
+      "えき"
      ],
      [
-      "き",
+      "で",
       null
      ],
      [
-      "当",
+      "昔",
+      "むかし"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "友達",
+      "ともだち"
+     ],
+     [
+      "にばったり",
+      null
+     ],
+     [
+      "会",
       "あ"
      ],
      [
-      "たりばったりの",
-      null
-     ],
-     [
-      "仕事",
-      "しごと"
-     ],
-     [
-      "をするな。",
+      "った。",
       null
      ]
     ]
@@ -147355,7 +147038,7 @@
    "pos": "adverb",
    "at": [
     0,
-    5
+    7
    ]
   }
  },
@@ -147564,16 +147247,17 @@
   "difficulty": 10,
   "examples": [
    {
-    "ja": "必要なのは四角いテーブルで、円卓ではない。",
-    "en": "We need a square table, not a round one.",
-    "source": "tatoeba",
+    "ja": "紙を四角に切った。",
+    "reading": "かみをしかくにきった。",
+    "en": "I cut the paper into a square.",
+    "source": "authored",
     "furigana": [
      [
-      "必要",
-      "ひつよう"
+      "紙",
+      "かみ"
      ],
      [
-      "なのは",
+      "を",
       null
      ],
      [
@@ -147581,15 +147265,15 @@
       "しかく"
      ],
      [
-      "いテーブルで、",
+      "に",
       null
      ],
      [
-      "円卓",
-      "えんたく"
+      "切",
+      "き"
      ],
      [
-      "ではない。",
+      "った。",
       null
      ]
     ]
@@ -147599,7 +147283,16 @@
    "しかく"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    2
+   ],
+   "spelling": [
+    "自角",
+    "四画",
+    "市角"
+   ]
   }
  },
  {
@@ -147725,7 +147418,7 @@
      ],
      [
       "平地",
-      "ひらち"
+      "へいち"
      ],
      [
       "のように",
@@ -148719,28 +148412,20 @@
   "difficulty": 35,
   "examples": [
    {
-    "ja": "女の子達はみんなお互いに助け合った。",
-    "en": "All the girls helped each other.",
+    "ja": "テレビと新聞は互いの機能を補完しあっている。",
+    "en": "Television and newspapers play complementary roles.",
     "source": "tatoeba",
     "furigana": [
      [
-      "女",
-      "おんな"
-     ],
-     [
-      "の",
+      "テレビと",
       null
      ],
      [
-      "子",
-      "こ"
+      "新聞",
+      "しんぶん"
      ],
      [
-      "達",
-      "たち"
-     ],
-     [
-      "はみんなお",
+      "は",
       null
      ],
      [
@@ -148748,23 +148433,23 @@
       "たが"
      ],
      [
-      "いに",
+      "いの",
       null
      ],
      [
-      "助",
-      "たす"
+      "機能",
+      "きのう"
      ],
      [
-      "け",
+      "を",
       null
      ],
      [
-      "合",
-      "あ"
+      "補完",
+      "ほかん"
      ],
      [
-      "った。",
+      "しあっている。",
       null
      ]
     ]
@@ -148774,7 +148459,16 @@
    "たがい"
   ],
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    7
+   ],
+   "spelling": [
+    "一い",
+    "三い",
+    "同い"
+   ]
   }
  },
  {
@@ -149513,48 +149207,41 @@
   "difficulty": 30,
   "examples": [
    {
-    "ja": "自然がそうした生き延びるための手段を与えているのである。",
-    "en": "Nature provides them with the means of survival.",
-    "source": "tatoeba",
+    "ja": "会議は一時間延びる予定だ。",
+    "reading": "かいぎはいちじかんのびるよていだ。",
+    "en": "The meeting is expected to run an hour longer.",
+    "source": "authored",
     "furigana": [
      [
-      "自然",
-      "しぜん"
+      "会議",
+      "かいぎ"
      ],
      [
-      "がそうした",
+      "は",
       null
      ],
      [
-      "生",
-      "い"
+      "一",
+      "いち"
      ],
      [
-      "き",
-      null
+      "時間",
+      "じかん"
      ],
      [
       "延",
       "の"
      ],
      [
-      "びるための",
+      "びる",
       null
      ],
      [
-      "手段",
-      "しゅだん"
+      "予定",
+      "よてい"
      ],
      [
-      "を",
-      null
-     ],
-     [
-      "与",
-      "あた"
-     ],
-     [
-      "えているのである。",
+      "だ。",
       null
      ]
     ]
@@ -149564,7 +149251,16 @@
    "のびる"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    6
+   ],
+   "spelling": [
+    "政びる",
+    "定びる",
+    "建びる"
+   ]
   }
  },
  {
@@ -150901,44 +150597,41 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "ご迷惑をおかけしますが、急を要することが起こったものですから。",
-    "en": "Sorry to bother you, but I'm afraid something urgent has come up.",
-    "source": "tatoeba",
+    "ja": "明日は試験です。ですから、今夜は勉強します。",
+    "reading": "あしたはしけんです。ですから、こんやはべんきょうします。",
+    "en": "I have an exam tomorrow. So I'm going to study tonight.",
+    "source": "authored",
     "furigana": [
      [
-      "ご",
+      "明日",
+      "あした"
+     ],
+     [
+      "は",
       null
      ],
      [
-      "迷惑",
-      "めいわく"
+      "試験",
+      "しけん"
      ],
      [
-      "をおかけしますが、",
+      "です。ですから、",
       null
      ],
      [
-      "急",
-      "きゅう"
+      "今夜",
+      "こんや"
      ],
      [
-      "を",
+      "は",
       null
      ],
      [
-      "要",
-      "よう"
+      "勉強",
+      "べんきょう"
      ],
      [
-      "することが",
-      null
-     ],
-     [
-      "起",
-      "お"
-     ],
-     [
-      "こったものですから。",
+      "します。",
       null
      ]
     ]
@@ -152088,32 +151781,33 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "彼女は今にも泣き出しそうだった。",
-    "en": "She was on the verge of crying.",
-    "source": "tatoeba",
+    "ja": "今に雨が降り出すだろう。",
+    "reading": "いまにあめがふりだすだろう。",
+    "en": "It will start raining before long.",
+    "source": "authored",
     "furigana": [
-     [
-      "彼女",
-      "かのじょ"
-     ],
-     [
-      "は",
-      null
-     ],
      [
       "今",
       "いま"
      ],
      [
-      "にも",
+      "に",
       null
      ],
      [
-      "泣",
-      "な"
+      "雨",
+      "あめ"
      ],
      [
-      "き",
+      "が",
+      null
+     ],
+     [
+      "降",
+      "ふ"
+     ],
+     [
+      "り",
       null
      ],
      [
@@ -152121,7 +151815,7 @@
       "だ"
      ],
      [
-      "しそうだった。",
+      "すだろう。",
       null
      ]
     ]
@@ -152132,6 +151826,10 @@
   ],
   "exam": {
    "pos": "adverb",
+   "at": [
+    0,
+    0
+   ],
    "synonyms": [
     "やがて"
    ]
@@ -152265,24 +151963,17 @@
   "difficulty": 40,
   "examples": [
    {
-    "ja": "ここの数枚の銅貨がある。",
-    "en": "Here are a few coppers.",
-    "source": "tatoeba",
+    "ja": "古い銅貨を一枚見つけた。",
+    "reading": "ふるいどうかをいちまいみつけた。",
+    "en": "I found an old copper coin.",
+    "source": "authored",
     "furigana": [
      [
-      "ここの",
-      null
+      "古",
+      "ふる"
      ],
      [
-      "数",
-      "すう"
-     ],
-     [
-      "枚",
-      "まい"
-     ],
-     [
-      "の",
+      "い",
       null
      ],
      [
@@ -152290,7 +151981,23 @@
       "どうか"
      ],
      [
-      "がある。",
+      "を",
+      null
+     ],
+     [
+      "一",
+      "いち"
+     ],
+     [
+      "枚",
+      "まい"
+     ],
+     [
+      "見",
+      "み"
+     ],
+     [
+      "つけた。",
       null
      ]
     ]
@@ -152303,7 +152010,7 @@
    "pos": "noun",
    "at": [
     0,
-    6
+    2
    ],
    "spelling": [
     "同貨",
@@ -152598,28 +152305,17 @@
   "difficulty": 36,
   "examples": [
    {
-    "ja": "キャロルは拒絶した。言い換えると、彼女の答えは「ノー」だった。",
-    "en": "Carol refused; in other words her answer was \"no.\"",
-    "source": "tatoeba",
+    "ja": "円をドルに換えるつもりだ。",
+    "reading": "えんをドルにかえるつもりだ。",
+    "en": "I intend to change yen into dollars.",
+    "source": "authored",
     "furigana": [
      [
-      "キャロルは",
-      null
+      "円",
+      "えん"
      ],
      [
-      "拒絶",
-      "きょぜつ"
-     ],
-     [
-      "した。",
-      null
-     ],
-     [
-      "言",
-      "い"
-     ],
-     [
-      "い",
+      "をドルに",
       null
      ],
      [
@@ -152627,23 +152323,7 @@
       "か"
      ],
      [
-      "えると、",
-      null
-     ],
-     [
-      "彼女",
-      "かのじょ"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "答",
-      "こた"
-     ],
-     [
-      "えは「ノー」だった。",
+      "えるつもりだ。",
       null
      ]
     ]
@@ -152653,7 +152333,16 @@
    "かえる"
   ],
   "exam": {
-   "pos": "verb"
+   "pos": "verb",
+   "at": [
+    0,
+    5
+   ],
+   "spelling": [
+    "喫える",
+    "員える",
+    "問える"
+   ]
   }
  },
  {

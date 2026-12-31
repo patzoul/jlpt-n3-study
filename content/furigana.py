@@ -23,8 +23,10 @@ Anything that cannot be fitted returns None, and the caller falls back to
 showing the plain sentence rather than guessing.
 """
 
+import json
 import re
 from functools import lru_cache
+from pathlib import Path
 
 KANJI_RE = re.compile(r'[一-鿿々]')  # 々 counts as kanji here
 # Characters whose reading is not simply themselves: kanji, digits, Latin.
@@ -164,6 +166,49 @@ def tokenize(sentence):
     return tuple(tokens)
 
 
+# "入[い]り口[ぐち]": a reading covers the kanji and digits just before it.
+MARKED = re.compile(r'([一-鿿々0-9０-９]+)\[([^\]]+)\]')
+used_corrections = set()
+
+
+@lru_cache(maxsize=None)
+def corrections():
+    """(text, segments) from sources/furigana_corrections.json, longest first."""
+    path = Path(__file__).resolve().parent / 'sources' / 'furigana_corrections.json'
+    out = []
+    for marked in json.loads(path.read_text(encoding='utf-8'))['readings']:
+        segments, end = [], 0
+        for match in MARKED.finditer(marked):
+            if match.start() > end:
+                segments.append([marked[end:match.start()], None])
+            segments.append([match.group(1), match.group(2)])
+            end = match.end()
+        if end < len(marked):
+            segments.append([marked[end:], None])
+        out.append((''.join(text for text, _ in segments), segments))
+    return sorted(out, key=lambda entry: -len(entry[0]))
+
+
+def unused_corrections():
+    return [text for text, _ in corrections() if text not in used_corrections]
+
+
+def corrected(tokens, index):
+    """(segments, next index) if a correction covers the tokens from index."""
+    rest = ''.join(surface for surface, _ in tokens[index:])
+    for text, segments in corrections():
+        if not rest.startswith(text):
+            continue
+        length, end = 0, index
+        while length < len(text):
+            length += len(tokens[end][0])
+            end += 1
+        if length == len(text):
+            used_corrections.add(text)
+            return [list(segment) for segment in segments], end
+    return None
+
+
 def token_segments(surface, reading):
     """Segments for one token whose reading is known."""
     if not has_kanji(surface):
@@ -185,7 +230,15 @@ def from_tokenizer(sentence):
         return None
 
     segments = []
-    for surface, reading in tokens:
+    index = 0
+    while index < len(tokens):
+        fixed = corrected(tokens, index)
+        if fixed:
+            segments.extend(fixed[0])
+            index = fixed[1]
+            continue
+        surface, reading = tokens[index]
+        index += 1
         if not has_kanji(surface) or reading is None:
             # janome has no reading for words outside its dictionary. Show
             # that token bare — missing help is fine, a guess would not be.
