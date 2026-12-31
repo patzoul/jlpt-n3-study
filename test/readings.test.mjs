@@ -27,6 +27,22 @@ test('kun readings only WaniKani lists are not filed under on readings', () => {
   assert.ok(card(kanji, '察').readingsOn.includes('さっ'));
 });
 
+test('everyday readings from the N5 and N4 lists are accepted, with their own meaning', () => {
+  const everyday = {
+    後: 'あと', 上: 'うえ', 方: 'かた', 角: 'かど', 魚: 'さかな', 四: 'し', 下: 'した', 空: 'そら',
+    中: 'なか', 夜: 'よる', 表: 'おもて', 日: 'ひ', 音: 'おと', 都: 'と', 間: 'あいだ', 訳: 'わけ',
+  };
+  for (const [characters, reading] of Object.entries(everyday)) {
+    const word = card(words, characters);
+    assert.equal(checkAnswer(word, 'reading', reading), true, characters);
+    assert.equal(checkAnswer(word, 'reading', word.reading), true, characters);
+    assert.ok(word.senses.find((sense) => sense.reading === reading)?.meanings.length, characters);
+    assert.equal(word.examples.length, word.senses.length, `${characters}: a sentence for each reading`);
+  }
+  assert.equal(checkAnswer(card(words, '空'), 'meaning', 'sky'), true);
+  assert.equal(checkAnswer(card(words, '空'), 'meaning', 'empty'), true);
+});
+
 test('a single-kanji word shows the readings of its kanji without accepting them', () => {
   for (const word of words) {
     assert.equal(Boolean(word.kanjiReadings), word.characters in source, word.characters);
