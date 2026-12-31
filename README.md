@@ -121,6 +121,10 @@ session. Readings are typed in romaji and converted to kana as you type
 (`gakkou` → `がっこう`), or you can type kana directly. Grammar is asked for
 meaning only.
 
+A word written with one kanji also shows all the on'yomi and kun'yomi of that
+kanji, since most of those kanji have no kanji card. They are for reference:
+only the readings of the word itself are accepted, as 魚 alone is not read ぎょ.
+
 **Your own wording.** If a card's meanings read oddly, use *Edit meanings*
 under its details (in a lesson, after answering a review, or in Browse). Your
 wording replaces the deck's on screen and when answers are checked, syncs to
@@ -301,7 +305,7 @@ frequency source; the syllabus scoping comes from the lists above.
 npm test
 ```
 
-101 tests, no dependencies beyond Node:
+104 tests, no dependencies beyond Node:
 
 - `answer.test.mjs` — romaji-to-kana conversion, answer grading (including an
   exhaustive check that junk input is rejected by every subject in the deck),
@@ -312,6 +316,8 @@ npm test
   round-trip, ciphertext leaks nothing, a wrong passphrase or a tampered blob is
   rejected.
 - `worker.test.mjs` — the sync endpoint's HTTP contract against a KV stub.
+- `readings.test.mjs` — every kanji has its on'yomi and kun'yomi, each in the
+  right place, and reference readings are not accepted as answers.
 - `lesson-order.test.mjs` — kanji are taught before waiting words, common words
   before rare ones, with easy and hard ones mixed and grammar spread among them.
 - `similar.test.mjs` — every look-alike group is real and named in its note,

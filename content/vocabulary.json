@@ -238,6 +238,17 @@
   "readings": [
    "にち"
   ],
+  "kanjiReadings": {
+   "on": [
+    "にち",
+    "じつ"
+   ],
+   "kun": [
+    "ひ",
+    "び",
+    "か"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -315,6 +326,14 @@
    "もの",
    "しゃ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゃ"
+   ],
+   "kun": [
+    "もの"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -388,6 +407,16 @@
   "readings": [
    "ちゅう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ちゅう"
+   ],
+   "kun": [
+    "なか",
+    "うち",
+    "あた(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -455,6 +484,15 @@
   "readings": [
    "ほう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ほう"
+   ],
+   "kun": [
+    "かた",
+    "がた"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -719,6 +757,16 @@
   "aliases": [
    "v-円-まる"
   ],
+  "kanjiReadings": {
+   "on": [
+    "えん"
+   ],
+   "kun": [
+    "まる",
+    "まど",
+    "まろ(やか)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -840,6 +888,19 @@
   "aliases": [
    "v-後-のち"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ご",
+    "こう"
+   ],
+   "kun": [
+    "のち",
+    "うし(ろ)",
+    "うしろ",
+    "あと",
+    "おく(れる)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -924,6 +985,15 @@
   "readings": [
    "だい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "だい",
+    "たい"
+   ],
+   "kun": [
+    "おお"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -1124,6 +1194,21 @@
    "v-上-うわ",
    "v-上-かみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じょう",
+    "しょう",
+    "しゃん"
+   ],
+   "kun": [
+    "うえ",
+    "うわ",
+    "かみ",
+    "あ(げる)",
+    "のぼ(る)",
+    "たてまつ(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -1250,6 +1335,14 @@
   "readings": [
    "けん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けん"
+   ],
+   "kun": [
+    "か(ける)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -1322,6 +1415,17 @@
   "readings": [
    "たび"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ど",
+    "と",
+    "たく"
+   ],
+   "kun": [
+    "たび",
+    "た(い)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -1655,6 +1759,18 @@
   "aliases": [
    "v-金-きん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きん",
+    "こん",
+    "ごん"
+   ],
+   "kun": [
+    "かね",
+    "かな",
+    "がね"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -1731,6 +1847,17 @@
   "readings": [
    "ま"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かん",
+    "けん"
+   ],
+   "kun": [
+    "あいだ",
+    "ま",
+    "あい"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -1892,6 +2019,15 @@
   "readings": [
    "な"
   ],
+  "kanjiReadings": {
+   "on": [
+    "めい",
+    "みょう"
+   ],
+   "kun": [
+    "な"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -2016,6 +2152,14 @@
   "readings": [
    "ただ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "し"
+   ],
+   "kun": [
+    "ただ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -2133,6 +2277,15 @@
   "aliases": [
    "v-唯-たった"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ゆい",
+    "い"
+   ],
+   "kun": [
+    "ただ"
+   ]
+  },
   "exam": {
    "pos": "adverb",
    "at": [
@@ -2341,6 +2494,24 @@
   "aliases": [
    "v-生-なま"
   ],
+  "kanjiReadings": {
+   "on": [
+    "せい",
+    "しょう"
+   ],
+   "kun": [
+    "い(きる)",
+    "う(まれる)",
+    "うま(れる)",
+    "うまれ",
+    "お(う)",
+    "は(える)",
+    "き",
+    "なま",
+    "な(る)",
+    "む(す)"
+   ]
+  },
   "exam": {
    "pos": "na-adj",
    "at": [
@@ -2451,6 +2622,13 @@
   "readings": [
    "おう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "おう",
+    "のう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -3709,6 +3887,14 @@
   "aliases": [
    "v-他-ほか"
   ],
+  "kanjiReadings": {
+   "on": [
+    "た"
+   ],
+   "kun": [
+    "ほか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -3911,6 +4097,12 @@
   "readings": [
    "はん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "はん"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -4070,6 +4262,20 @@
   "aliases": [
    "v-下-げ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "か",
+    "げ"
+   ],
+   "kun": [
+    "した",
+    "しも",
+    "もと",
+    "さ(げる)",
+    "くだ(る)",
+    "お(ろす)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -4127,6 +4333,15 @@
   "readings": [
    "もと"
   ],
+  "kanjiReadings": {
+   "on": [
+    "げん",
+    "がん"
+   ],
+   "kun": [
+    "もと"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -4199,6 +4414,14 @@
   "readings": [
    "し"
   ],
+  "kanjiReadings": {
+   "on": [
+    "し"
+   ],
+   "kun": [
+    "うじ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -4334,6 +4557,15 @@
   "readings": [
    "かた"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けい"
+   ],
+   "kun": [
+    "かた",
+    "がた"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -4662,6 +4894,15 @@
   "readings": [
    "よ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "や"
+   ],
+   "kun": [
+    "よ",
+    "よる"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -4877,6 +5118,15 @@
   "readings": [
    "ば"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じょう",
+    "ちょう"
+   ],
+   "kun": [
+    "ば"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -5216,6 +5466,17 @@
   "aliases": [
    "v-音-ね"
   ],
+  "kanjiReadings": {
+   "on": [
+    "おん",
+    "いん",
+    "のん"
+   ],
+   "kun": [
+    "おと",
+    "ね"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -5511,6 +5772,15 @@
   "aliases": [
    "v-無-ぶ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "む",
+    "ぶ"
+   ],
+   "kun": [
+    "な(い)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -6142,6 +6412,13 @@
   "readings": [
    "ち"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ち",
+    "じ"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun"
   }
@@ -8004,6 +8281,15 @@
   "readings": [
    "ぜん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぜん"
+   ],
+   "kun": [
+    "まった(く)",
+    "すべ(て)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -8288,6 +8574,14 @@
   "readings": [
    "すがた"
   ],
+  "kanjiReadings": {
+   "on": [
+    "し"
+   ],
+   "kun": [
+    "すがた"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -8367,6 +8661,16 @@
   "readings": [
    "りつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そつ",
+    "りつ",
+    "しゅつ"
+   ],
+   "kun": [
+    "ひき(いる)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -8502,6 +8806,15 @@
   "readings": [
    "まち"
   ],
+  "kanjiReadings": {
+   "on": [
+    "がい",
+    "かい"
+   ],
+   "kun": [
+    "まち"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -8783,6 +9096,14 @@
   "readings": [
    "ぐん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぐん"
+   ],
+   "kun": [
+    "いくさ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -10111,6 +10432,15 @@
   "aliases": [
    "v-品-ひん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ひん",
+    "ほん"
+   ],
+   "kun": [
+    "しな"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -10203,6 +10533,15 @@
   "readings": [
    "ぎゃく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぎゃく",
+    "げき"
+   ],
+   "kun": [
+    "さか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -10413,6 +10752,16 @@
   "readings": [
    "てき"
   ],
+  "kanjiReadings": {
+   "on": [
+    "てき"
+   ],
+   "kun": [
+    "かたき",
+    "あだ",
+    "かな(う)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -10546,6 +10895,17 @@
   "readings": [
    "しょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しょう"
+   ],
+   "kun": [
+    "ちい(さい)",
+    "こ",
+    "お",
+    "さ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -11839,6 +12199,18 @@
   "readings": [
    "じき"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ちょく",
+    "じき",
+    "じか"
+   ],
+   "kun": [
+    "ただ(ちに)",
+    "なお(す)",
+    "す(ぐ)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -12773,6 +13145,16 @@
   "readings": [
    "くみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そ"
+   ],
+   "kun": [
+    "く(む)",
+    "くみ",
+    "ぐみ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -13089,6 +13471,12 @@
   "readings": [
    "びょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "びょう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -13161,6 +13549,14 @@
   "readings": [
    "やく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "やく"
+   ],
+   "kun": [
+    "わけ"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -13878,6 +14274,14 @@
   "readings": [
    "し"
   ],
+  "kanjiReadings": {
+   "on": [
+    "し"
+   ],
+   "kun": [
+    "し(ぬ)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "synonyms": [
@@ -14505,6 +14909,14 @@
    "み",
    "しん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しん"
+   ],
+   "kun": [
+    "み"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -14919,6 +15331,18 @@
   "readings": [
    "から"
   ],
+  "kanjiReadings": {
+   "on": [
+    "くう"
+   ],
+   "kun": [
+    "そら",
+    "あ(く)",
+    "から",
+    "す(く)",
+    "むな(しい)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -15165,6 +15589,16 @@
   "readings": [
    "よん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "し"
+   ],
+   "kun": [
+    "よ",
+    "よっ(つ)",
+    "よん"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -17175,6 +17609,22 @@
   "aliases": [
    "v-数-かず"
   ],
+  "kanjiReadings": {
+   "on": [
+    "すう",
+    "す",
+    "さく",
+    "そく",
+    "しゅ"
+   ],
+   "kun": [
+    "かず",
+    "かぞ(える)",
+    "しばしば",
+    "せ(める)",
+    "わずらわ(しい)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -17453,6 +17903,14 @@
   "readings": [
    "がく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "がく"
+   ],
+   "kun": [
+    "まな(ぶ)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -17546,6 +18004,19 @@
   "readings": [
    "たま"
   ],
+  "kanjiReadings": {
+   "on": [
+    "だん",
+    "たん"
+   ],
+   "kun": [
+    "ひ(く)",
+    "はず(む)",
+    "たま",
+    "はじ(く)",
+    "ただ(す)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -17692,6 +18163,17 @@
   "readings": [
    "らく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "がく",
+    "らく",
+    "ごう"
+   ],
+   "kun": [
+    "たの(しい)",
+    "この(む)"
+   ]
+  },
   "exam": {
    "pos": "na-adj",
    "at": [
@@ -18054,6 +18536,13 @@
   "aliases": [
    "v-不-ぶ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ふ",
+    "ぶ"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "other"
   }
@@ -18310,6 +18799,15 @@
   "readings": [
    "まつり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さい"
+   ],
+   "kun": [
+    "まつ(る)",
+    "まつり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -18395,6 +18893,15 @@
   "readings": [
    "のう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "のう",
+    "どう"
+   ],
+   "kun": [
+    "のうずる"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -18951,6 +19458,15 @@
   "readings": [
    "こい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "れん"
+   ],
+   "kun": [
+    "こ(う)",
+    "こい"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -19013,6 +19529,14 @@
   "readings": [
    "たび"
   ],
+  "kanjiReadings": {
+   "on": [
+    "りょ"
+   ],
+   "kun": [
+    "たび"
+   ]
+  },
   "exam": {
    "pos": "suru-noun",
    "at": [
@@ -19421,6 +19945,14 @@
   "readings": [
    "ぐん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぐん"
+   ],
+   "kun": [
+    "こおり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -19724,6 +20256,14 @@
   "readings": [
    "しょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しょう"
+   ],
+   "kun": [
+    "ほ(める)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -20206,6 +20746,20 @@
   "aliases": [
    "v-対-つい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "たい",
+    "つい"
+   ],
+   "kun": [
+    "あいて",
+    "こた(える)",
+    "そろ(い)",
+    "つれあ(い)",
+    "なら(ぶ)",
+    "むか(う)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -20340,6 +20894,15 @@
   "aliases": [
    "v-末-まつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "まつ",
+    "ばつ"
+   ],
+   "kun": [
+    "すえ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -21674,6 +22237,15 @@
   "readings": [
    "うま"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ば"
+   ],
+   "kun": [
+    "うま",
+    "ま"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -21744,6 +22316,13 @@
   "readings": [
    "やく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "やく",
+    "えき"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -22020,6 +22599,12 @@
   "readings": [
    "わく"
   ],
+  "kanjiReadings": {
+   "on": [],
+   "kun": [
+    "わく"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -22094,6 +22679,12 @@
   "readings": [
    "きゅう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きゅう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -22381,6 +22972,14 @@
   "readings": [
    "きょく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きょく"
+   ],
+   "kun": [
+    "つぼね"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -22441,6 +23040,15 @@
   "readings": [
    "しゅう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゅう",
+    "す"
+   ],
+   "kun": [
+    "す"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -22722,6 +23330,12 @@
   "readings": [
    "たい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "たい"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -22902,6 +23516,14 @@
   "readings": [
    "まる"
   ],
+  "kanjiReadings": {
+   "on": [
+    "がん"
+   ],
+   "kun": [
+    "まる"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -22975,6 +23597,15 @@
   "readings": [
    "つち"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ど",
+    "と"
+   ],
+   "kun": [
+    "つち"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -23218,6 +23849,15 @@
   "readings": [
    "むね"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きょう"
+   ],
+   "kun": [
+    "むね",
+    "むな"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -23280,6 +23920,15 @@
   "readings": [
    "なぞ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "めい",
+    "べい"
+   ],
+   "kun": [
+    "なぞ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -24406,6 +25055,14 @@
   "readings": [
    "あな"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けつ"
+   ],
+   "kun": [
+    "あな"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -26216,6 +26873,14 @@
   "readings": [
    "とも"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ゆう"
+   ],
+   "kun": [
+    "とも"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -26377,6 +27042,15 @@
   "readings": [
    "きゅう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きゅう"
+   ],
+   "kun": [
+    "ふる(い)",
+    "もと"
+   ]
+  },
   "exam": {
    "pos": "other",
    "at": [
@@ -26661,6 +27335,16 @@
   "readings": [
    "ひょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ひょう"
+   ],
+   "kun": [
+    "おもて",
+    "あらわ(す)",
+    "あら(わす)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -27159,6 +27843,15 @@
   "readings": [
    "しろ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じょう",
+    "せい"
+   ],
+   "kun": [
+    "しろ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -27286,6 +27979,15 @@
   "readings": [
    "さくら"
   ],
+  "kanjiReadings": {
+   "on": [
+    "おう",
+    "よう"
+   ],
+   "kun": [
+    "さくら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -28026,6 +28728,16 @@
   "readings": [
    "ぶん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぶん",
+    "もん"
+   ],
+   "kun": [
+    "ふみ",
+    "あや"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -28444,6 +29156,17 @@
   "readings": [
    "で"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゅつ",
+    "すい"
+   ],
+   "kun": [
+    "で(る)",
+    "だ(す)",
+    "い(でる)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -28713,6 +29436,20 @@
   "readings": [
    "あく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "あく",
+    "お"
+   ],
+   "kun": [
+    "わる",
+    "あ(し)",
+    "にく(い)",
+    "ああ",
+    "いずくに",
+    "いずくんぞ"
+   ]
+  },
   "exam": {
    "pos": "i-adj"
   }
@@ -29027,6 +29764,15 @@
   "readings": [
    "そう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そう",
+    "しょう"
+   ],
+   "kun": [
+    "あい"
+   ]
+  },
   "exam": {
    "pos": "other"
   }
@@ -29744,6 +30490,18 @@
   "readings": [
    "み"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じつ",
+    "しつ"
+   ],
+   "kun": [
+    "み",
+    "みの",
+    "まこと",
+    "みち(る)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -31042,6 +31800,16 @@
   "aliases": [
    "v-分-ぶん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぶん",
+    "ふん",
+    "ぶ"
+   ],
+   "kun": [
+    "わ(ける)"
+   ]
+  },
   "exam": {
    "pos": "suru-noun",
    "at": [
@@ -31176,6 +31944,14 @@
   "readings": [
    "しり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "こう"
+   ],
+   "kun": [
+    "しり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -31491,6 +32267,12 @@
   "readings": [
    "しゅう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゅう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -31752,6 +32534,15 @@
   "readings": [
    "おび"
   ],
+  "kanjiReadings": {
+   "on": [
+    "たい"
+   ],
+   "kun": [
+    "お(びる)",
+    "おび"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -32755,6 +33546,16 @@
   "readings": [
    "うお"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぎょ"
+   ],
+   "kun": [
+    "うお",
+    "さかな",
+    "ざかな"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -33810,6 +34611,16 @@
   "readings": [
    "く"
   ],
+  "kanjiReadings": {
+   "on": [
+    "く"
+   ],
+   "kun": [
+    "くる(しい)",
+    "ぐる(しい)",
+    "にが(い)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -34437,6 +35248,12 @@
   "readings": [
    "ぜい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぜい"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -34582,6 +35399,14 @@
   "readings": [
    "じゅう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じゅう"
+   ],
+   "kun": [
+    "つつ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -34791,6 +35616,12 @@
   "readings": [
    "けん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けん"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -35238,6 +36069,18 @@
   "readings": [
    "らい～"
   ],
+  "kanjiReadings": {
+   "on": [
+    "らい",
+    "たい"
+   ],
+   "kun": [
+    "く(る)",
+    "きた(る)",
+    "き",
+    "こ"
+   ]
+  },
   "exam": {
    "pos": "verb"
   }
@@ -35290,6 +36133,15 @@
   "readings": [
    "いた"
   ],
+  "kanjiReadings": {
+   "on": [
+    "はん",
+    "ばん"
+   ],
+   "kun": [
+    "いた"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -35536,6 +36388,15 @@
   "readings": [
    "たま"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぎょく"
+   ],
+   "kun": [
+    "たま",
+    "だま"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "synonyms": [
@@ -36237,6 +37098,14 @@
   "readings": [
    "うん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "うん"
+   ],
+   "kun": [
+    "はこ(ぶ)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -38054,6 +38923,15 @@
   "readings": [
    "さけ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゅ"
+   ],
+   "kun": [
+    "さけ",
+    "さか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -38595,6 +39473,14 @@
   "readings": [
    "すじ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きん"
+   ],
+   "kun": [
+    "すじ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -38977,6 +39863,14 @@
   "readings": [
    "うわさ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そん"
+   ],
+   "kun": [
+    "うわさ"
+   ]
+  },
   "exam": {
    "pos": "suru-noun",
    "at": [
@@ -39052,6 +39946,14 @@
   "readings": [
    "はだ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "き"
+   ],
+   "kun": [
+    "はだ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -39209,6 +40111,19 @@
   "readings": [
    "しつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しつ",
+    "しち",
+    "ち"
+   ],
+   "kun": [
+    "たち",
+    "ただ(す)",
+    "もと",
+    "わりふ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -39452,6 +40367,15 @@
   "readings": [
    "とう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "とう"
+   ],
+   "kun": [
+    "なかま",
+    "むら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -39599,6 +40523,16 @@
   "readings": [
    "ず"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ず",
+    "と"
+   ],
+   "kun": [
+    "え",
+    "はか(る)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -39960,6 +40894,14 @@
   "readings": [
    "おに"
   ],
+  "kanjiReadings": {
+   "on": [
+    "き"
+   ],
+   "kun": [
+    "おに"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -40793,6 +41735,16 @@
   "readings": [
    "よ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "せい",
+    "せ",
+    "そう"
+   ],
+   "kun": [
+    "よ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -42091,6 +43043,15 @@
   "readings": [
    "くらい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "い"
+   ],
+   "kun": [
+    "くらい",
+    "ぐらい"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -42157,6 +43118,17 @@
   "readings": [
    "かみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しん",
+    "じん"
+   ],
+   "kun": [
+    "かみ",
+    "かん",
+    "こう"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -42307,6 +43279,15 @@
   "readings": [
    "いのち"
   ],
+  "kanjiReadings": {
+   "on": [
+    "めい",
+    "みょう"
+   ],
+   "kun": [
+    "いのち"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -42613,6 +43594,14 @@
   "readings": [
    "かぶ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゅ"
+   ],
+   "kun": [
+    "かぶ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -43046,6 +44035,12 @@
   "readings": [
    "しょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しょう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -43174,6 +44169,15 @@
   "aliases": [
    "v-角-かく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かく"
+   ],
+   "kun": [
+    "かど",
+    "つの"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -43245,6 +44249,14 @@
   "readings": [
    "ぎん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぎん"
+   ],
+   "kun": [
+    "しろがね"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -43352,6 +44364,14 @@
   "aliases": [
    "v-額-ひたい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "がく"
+   ],
+   "kun": [
+    "ひたい"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -43830,6 +44850,12 @@
   "readings": [
    "かく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かく"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -43907,6 +44933,14 @@
   "readings": [
    "うし"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぎゅう"
+   ],
+   "kun": [
+    "うし"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -45144,6 +46178,14 @@
   "readings": [
    "あせ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かん"
+   ],
+   "kun": [
+    "あせ"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -46703,6 +47745,15 @@
   "readings": [
    "みやこ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "と",
+    "つ"
+   ],
+   "kun": [
+    "みやこ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -47103,6 +48154,15 @@
   "readings": [
    "びん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "べん",
+    "びん"
+   ],
+   "kun": [
+    "たよ(り)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -47235,6 +48295,15 @@
   "readings": [
    "なみだ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "るい",
+    "れい"
+   ],
+   "kun": [
+    "なみだ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -47307,6 +48376,14 @@
   "readings": [
    "ほのお"
   ],
+  "kanjiReadings": {
+   "on": [
+    "えん"
+   ],
+   "kun": [
+    "ほのお"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -47366,6 +48443,14 @@
   "readings": [
    "ほね"
   ],
+  "kanjiReadings": {
+   "on": [
+    "こつ"
+   ],
+   "kun": [
+    "ほね"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -47898,6 +48983,15 @@
   "readings": [
    "ゆか"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しょう"
+   ],
+   "kun": [
+    "とこ",
+    "ゆか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -48106,6 +49200,14 @@
   "readings": [
    "あん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "あん"
+   ],
+   "kun": [
+    "つくえ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -48158,6 +49260,15 @@
   "readings": [
    "ふくろ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "たい",
+    "だい"
+   ],
+   "kun": [
+    "ふくろ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -48613,6 +49724,14 @@
   "readings": [
    "わ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "りん"
+   ],
+   "kun": [
+    "わ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -49222,6 +50341,14 @@
   "readings": [
    "かた"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けん"
+   ],
+   "kun": [
+    "かた"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -49989,6 +51116,14 @@
   "aliases": [
    "v-球-たま"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きゅう"
+   ],
+   "kun": [
+    "たま"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -51563,6 +52698,14 @@
   "readings": [
    "かげ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "えい"
+   ],
+   "kun": [
+    "かげ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -52163,6 +53306,14 @@
   "readings": [
    "なみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "は"
+   ],
+   "kun": [
+    "なみ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -52236,6 +53387,15 @@
   "readings": [
    "い"
   ],
+  "kanjiReadings": {
+   "on": [
+    "い"
+   ],
+   "kun": [
+    "こと",
+    "け"
+   ]
+  },
   "exam": {
    "pos": "i-adj"
   }
@@ -52418,6 +53578,14 @@
   "readings": [
    "なか"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ちゅう"
+   ],
+   "kun": [
+    "なか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -53091,6 +54259,14 @@
   "readings": [
    "けい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けい"
+   ],
+   "kun": [
+    "はか(る)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -53233,6 +54409,14 @@
   "readings": [
    "めし"
   ],
+  "kanjiReadings": {
+   "on": [
+    "はん"
+   ],
+   "kun": [
+    "めし"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -53603,6 +54787,15 @@
   "readings": [
    "きず"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しょう"
+   ],
+   "kun": [
+    "きず",
+    "いた(む)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -53746,6 +54939,14 @@
   "readings": [
    "あらし"
   ],
+  "kanjiReadings": {
+   "on": [
+    "らん"
+   ],
+   "kun": [
+    "あらし"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -53999,6 +55200,14 @@
   "readings": [
    "いき"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そく"
+   ],
+   "kun": [
+    "いき"
+   ]
+  },
   "exam": {
    "pos": "suru-noun",
    "at": [
@@ -56552,6 +57761,14 @@
   "readings": [
    "てつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "てつ"
+   ],
+   "kun": [
+    "くろがね"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -56944,6 +58161,15 @@
   "readings": [
    "か"
   ],
+  "kanjiReadings": {
+   "on": [
+    "か",
+    "こく"
+   ],
+   "kun": [
+    "べ(き)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -57428,6 +58654,14 @@
   "readings": [
    "はば"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ふく"
+   ],
+   "kun": [
+    "はば"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -57595,6 +58829,16 @@
   "readings": [
    "せい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "せい",
+    "しょう"
+   ],
+   "kun": [
+    "ただ(しい)",
+    "まさ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -57809,6 +59053,14 @@
   "readings": [
    "こし"
   ],
+  "kanjiReadings": {
+   "on": [
+    "よう"
+   ],
+   "kun": [
+    "こし"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -58023,6 +59275,15 @@
   "readings": [
    "たに"
   ],
+  "kanjiReadings": {
+   "on": [
+    "こく"
+   ],
+   "kun": [
+    "たに",
+    "きわ(まる)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -58575,6 +59836,15 @@
   "readings": [
    "おく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "おう"
+   ],
+   "kun": [
+    "おく",
+    "くま"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -58711,6 +59981,12 @@
   "readings": [
    "どく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "どく"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -58777,6 +60053,12 @@
   "readings": [
    "さく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さく"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -59219,6 +60501,12 @@
   "readings": [
    "ふく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ふく"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -59575,6 +60863,16 @@
   "readings": [
    "じょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じょう",
+    "せい"
+   ],
+   "kun": [
+    "なさ(け)",
+    "なさけ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -59951,6 +61249,15 @@
   "readings": [
    "せい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "せい",
+    "しょう"
+   ],
+   "kun": [
+    "さが"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -60083,6 +61390,15 @@
   "readings": [
    "やく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "やく"
+   ],
+   "kun": [
+    "つづ(まる)",
+    "つづま(やか)"
+   ]
+  },
   "exam": {
    "pos": "other",
    "at": [
@@ -61442,6 +62758,14 @@
   "readings": [
    "まつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しょう"
+   ],
+   "kun": [
+    "まつ"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -61566,6 +62890,15 @@
   "readings": [
    "の"
   ],
+  "kanjiReadings": {
+   "on": [
+    "や",
+    "しょ"
+   ],
+   "kun": [
+    "の"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -61682,6 +63015,15 @@
   "readings": [
    "かたな"
   ],
+  "kanjiReadings": {
+   "on": [
+    "とう"
+   ],
+   "kun": [
+    "かたな",
+    "そり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -62034,6 +63376,20 @@
   "aliases": [
    "v-縁-ふち"
   ],
+  "kanjiReadings": {
+   "on": [
+    "えん",
+    "ねん"
+   ],
+   "kun": [
+    "ふち",
+    "ふちど(る)",
+    "ゆかり",
+    "よすが",
+    "へり",
+    "えにし"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -62113,6 +63469,15 @@
   "readings": [
    "ぐん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぐん"
+   ],
+   "kun": [
+    "む(れる)",
+    "むら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -62324,6 +63689,12 @@
   "readings": [
    "じゅん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じゅん"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -62689,6 +64060,17 @@
   "readings": [
    "よめ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "か"
+   ],
+   "kun": [
+    "よめ",
+    "とつ(ぐ)",
+    "い(く)",
+    "ゆ(く)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -63218,6 +64600,12 @@
   "readings": [
    "ぞう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぞう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -63371,6 +64759,15 @@
   "readings": [
    "かく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かく",
+    "こう",
+    "きゃく",
+    "ごう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -63447,6 +64844,14 @@
   "readings": [
    "やど"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゅく"
+   ],
+   "kun": [
+    "やど"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -63665,6 +65070,14 @@
   "readings": [
    "のう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "のう"
+   ],
+   "kun": [
+    "よ(く)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -64266,6 +65679,17 @@
   "readings": [
    "ほう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ほう",
+    "はっ",
+    "ほっ",
+    "ふらん"
+   ],
+   "kun": [
+    "のり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -64715,6 +66139,14 @@
   "readings": [
    "れい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "れい"
+   ],
+   "kun": [
+    "たと(える)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -65621,6 +67053,17 @@
   "readings": [
    "ごく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きょく",
+    "ごく"
+   ],
+   "kun": [
+    "きわ(める)",
+    "き(める)",
+    "ぎ(め)"
+   ]
+  },
   "exam": {
    "pos": "adverb",
    "at": [
@@ -65702,6 +67145,16 @@
   "readings": [
    "こおり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ひょう"
+   ],
+   "kun": [
+    "こおり",
+    "ひ",
+    "こお(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -65774,6 +67227,15 @@
   "readings": [
    "あぶら"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ゆ",
+    "ゆう"
+   ],
+   "kun": [
+    "あぶら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -66315,6 +67777,14 @@
   "readings": [
    "そこ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "てい"
+   ],
+   "kun": [
+    "そこ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -66561,6 +68031,16 @@
   "readings": [
    "はね"
   ],
+  "kanjiReadings": {
+   "on": [
+    "う"
+   ],
+   "kun": [
+    "は",
+    "わ",
+    "はね"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -66846,6 +68326,14 @@
   "readings": [
    "りょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "りょう"
+   ],
+   "kun": [
+    "はか(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -67392,6 +68880,12 @@
   "readings": [
    "ぼう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぼう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -67466,6 +68960,12 @@
   "readings": [
    "ひょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ひょう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -67598,6 +69098,13 @@
   "readings": [
    "ちゃ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ちゃ",
+    "さ"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun"
   }
@@ -68415,6 +69922,15 @@
   "readings": [
    "たば"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そく"
+   ],
+   "kun": [
+    "たば",
+    "つか"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -68565,6 +70081,12 @@
   "readings": [
    "さく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さく"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "other"
   }
@@ -69088,6 +70610,13 @@
   "readings": [
    "れつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "れつ",
+    "れ"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -69543,6 +71072,14 @@
   "readings": [
    "かわ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ひ"
+   ],
+   "kun": [
+    "かわ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -69961,6 +71498,14 @@
   "readings": [
    "いわ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "がん"
+   ],
+   "kun": [
+    "いわ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -70270,6 +71815,14 @@
   "readings": [
    "かん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かん"
+   ],
+   "kun": [
+    "かま"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -70539,6 +72092,16 @@
   "readings": [
    "さく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さく",
+    "さ"
+   ],
+   "kun": [
+    "つく(る)",
+    "づく(り)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -71383,6 +72946,15 @@
   "readings": [
    "もと"
   ],
+  "kanjiReadings": {
+   "on": [
+    "き"
+   ],
+   "kun": [
+    "もと",
+    "もとい"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -71579,6 +73151,14 @@
   "aliases": [
    "v-管-かん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かん"
+   ],
+   "kun": [
+    "くだ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -71654,6 +73234,15 @@
   "readings": [
    "もと"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そ",
+    "す"
+   ],
+   "kun": [
+    "もと"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -72147,6 +73736,17 @@
   "readings": [
    "めん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "めん",
+    "べん"
+   ],
+   "kun": [
+    "おも",
+    "おもて",
+    "つら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -72895,6 +74495,16 @@
   "aliases": [
    "v-柄-がら"
   ],
+  "kanjiReadings": {
+   "on": [
+    "へい"
+   ],
+   "kun": [
+    "がら",
+    "え",
+    "つか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -73014,6 +74624,14 @@
   "readings": [
    "さる"
   ],
+  "kanjiReadings": {
+   "on": [
+    "えん"
+   ],
+   "kun": [
+    "さる"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -73082,6 +74700,14 @@
   "readings": [
    "つばさ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "よく"
+   ],
+   "kun": [
+    "つばさ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -73378,6 +75004,14 @@
   "readings": [
    "なべ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "か"
+   ],
+   "kun": [
+    "なべ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -73558,6 +75192,12 @@
   "readings": [
    "げき"
   ],
+  "kanjiReadings": {
+   "on": [
+    "げき"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -73698,6 +75338,15 @@
   "readings": [
    "みょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "みょう",
+    "びょう"
+   ],
+   "kun": [
+    "たえ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -73786,6 +75435,14 @@
   "readings": [
    "ひざ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しつ"
+   ],
+   "kun": [
+    "ひざ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -73995,6 +75652,15 @@
   "readings": [
    "そん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そん"
+   ],
+   "kun": [
+    "そこ(なう)",
+    "そこな(う)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -74128,6 +75794,17 @@
   "aliases": [
    "v-節-せつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "せつ",
+    "せち"
+   ],
+   "kun": [
+    "ふし",
+    "ぶし",
+    "のっと"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -74188,6 +75865,14 @@
   "readings": [
    "した"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぜつ"
+   ],
+   "kun": [
+    "した"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -74253,6 +75938,15 @@
   "readings": [
    "まめ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "とう",
+    "ず"
+   ],
+   "kun": [
+    "まめ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -74618,6 +76312,14 @@
   "readings": [
    "はか"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぼ"
+   ],
+   "kun": [
+    "はか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -74746,6 +76448,14 @@
   "readings": [
    "はだか"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ら"
+   ],
+   "kun": [
+    "はだか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -74887,6 +76597,14 @@
   "readings": [
    "あと"
   ],
+  "kanjiReadings": {
+   "on": [
+    "せき"
+   ],
+   "kun": [
+    "あと"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -75235,6 +76953,16 @@
   "readings": [
    "かかり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けい"
+   ],
+   "kun": [
+    "かか(る)",
+    "かかり",
+    "がかり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -76217,6 +77945,14 @@
   "readings": [
    "はら"
   ],
+  "kanjiReadings": {
+   "on": [
+    "げん"
+   ],
+   "kun": [
+    "はら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -76290,6 +78026,16 @@
   "readings": [
    "しるし"
   ],
+  "kanjiReadings": {
+   "on": [
+    "いん"
+   ],
+   "kun": [
+    "しるし",
+    "じるし",
+    "しる(す)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -76426,6 +78172,14 @@
   "readings": [
    "たから"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ほう"
+   ],
+   "kun": [
+    "たから"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -76503,6 +78257,15 @@
   "readings": [
    "お"
   ],
+  "kanjiReadings": {
+   "on": [
+    "び"
+   ],
+   "kun": [
+    "お",
+    "ぽ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -76771,6 +78534,14 @@
   "readings": [
    "いずみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "せん"
+   ],
+   "kun": [
+    "いずみ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -76852,6 +78623,12 @@
   "readings": [
    "か"
   ],
+  "kanjiReadings": {
+   "on": [
+    "か"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -77272,6 +79049,14 @@
   "readings": [
    "まご"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そん"
+   ],
+   "kun": [
+    "まご"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -77336,6 +79121,14 @@
   "readings": [
    "くせ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "へき"
+   ],
+   "kun": [
+    "くせ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -78088,6 +79881,14 @@
   "readings": [
    "ね"
   ],
+  "kanjiReadings": {
+   "on": [
+    "こん"
+   ],
+   "kun": [
+    "ね"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -78540,6 +80341,12 @@
   "readings": [
    "はん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "はん"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -78605,6 +80412,14 @@
   "readings": [
    "はたけ"
   ],
+  "kanjiReadings": {
+   "on": [],
+   "kun": [
+    "はた",
+    "はたけ",
+    "ばたけ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -79599,6 +81414,18 @@
   "readings": [
    "あい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "あい"
+   ],
+   "kun": [
+    "いと(しい)",
+    "かな(しい)",
+    "め(でる)",
+    "お(しむ)",
+    "まな"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -79907,6 +81734,15 @@
   "readings": [
    "せつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "せつ",
+    "ぜい"
+   ],
+   "kun": [
+    "と(く)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -80396,6 +82232,14 @@
   "readings": [
    "とら"
   ],
+  "kanjiReadings": {
+   "on": [
+    "こ"
+   ],
+   "kun": [
+    "とら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -81327,6 +83171,12 @@
   "readings": [
    "きん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きん"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -81551,6 +83401,12 @@
   "readings": [
    "とう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "とう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -81678,6 +83534,14 @@
   "readings": [
    "さら"
   ],
+  "kanjiReadings": {
+   "on": [
+    "べい"
+   ],
+   "kun": [
+    "さら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -82260,6 +84124,14 @@
   "readings": [
    "た"
   ],
+  "kanjiReadings": {
+   "on": [
+    "でん"
+   ],
+   "kun": [
+    "た"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -83261,6 +85133,15 @@
   "readings": [
    "たね"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゅ"
+   ],
+   "kun": [
+    "たね",
+    "ぐさ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -84521,6 +86402,12 @@
   "readings": [
    "い"
   ],
+  "kanjiReadings": {
+   "on": [
+    "い"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -84743,6 +86630,18 @@
   "readings": [
    "えさ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じ",
+    "に"
+   ],
+   "kun": [
+    "え",
+    "えば",
+    "えさ",
+    "もち"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -85159,6 +87058,14 @@
   "readings": [
    "ぬの"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ふ"
+   ],
+   "kun": [
+    "ぬの"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -85296,6 +87203,12 @@
   "readings": [
    "がん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "がん"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -85521,6 +87434,16 @@
   "readings": [
    "かみなり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "らい"
+   ],
+   "kun": [
+    "かみなり",
+    "いかずち",
+    "いかづち"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -85962,6 +87885,18 @@
   "readings": [
    "はし"
   ],
+  "kanjiReadings": {
+   "on": [
+    "たん"
+   ],
+   "kun": [
+    "はし",
+    "は",
+    "はた",
+    "ばた",
+    "はな"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -88791,6 +90726,14 @@
   "readings": [
    "はた"
   ],
+  "kanjiReadings": {
+   "on": [
+    "き"
+   ],
+   "kun": [
+    "はた"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -88865,6 +90808,14 @@
   "readings": [
    "うめ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ばい"
+   ],
+   "kun": [
+    "うめ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -88926,6 +90877,14 @@
   "readings": [
    "し"
   ],
+  "kanjiReadings": {
+   "on": [
+    "し"
+   ],
+   "kun": [
+    "うた"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -89181,6 +91140,14 @@
   "readings": [
    "おか"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きゅう"
+   ],
+   "kun": [
+    "おか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -89311,6 +91278,15 @@
   "readings": [
    "ほとけ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぶつ",
+    "ふつ"
+   ],
+   "kun": [
+    "ほとけ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -89452,6 +91428,18 @@
   "readings": [
    "ひ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "とう"
+   ],
+   "kun": [
+    "ひ",
+    "ほ",
+    "ともしび",
+    "とも(す)",
+    "あかり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -90157,6 +92145,14 @@
   "readings": [
    "たて"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じゅん"
+   ],
+   "kun": [
+    "たて"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -90286,6 +92282,15 @@
   "readings": [
    "わき"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きょう"
+   ],
+   "kun": [
+    "わき",
+    "わけ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -90864,6 +92869,18 @@
   "readings": [
    "どろ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "でい",
+    "ない",
+    "で",
+    "に"
+   ],
+   "kun": [
+    "どろ",
+    "なず(む)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -91151,6 +93168,15 @@
   "readings": [
    "けむり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "えん"
+   ],
+   "kun": [
+    "けむ(る)",
+    "けむり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -94242,6 +96268,14 @@
   "readings": [
    "のき"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けん"
+   ],
+   "kun": [
+    "のき"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -94307,6 +96341,14 @@
   "readings": [
    "はり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しん"
+   ],
+   "kun": [
+    "はり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -94602,6 +96644,15 @@
   "readings": [
    "まく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "まく",
+    "ばく"
+   ],
+   "kun": [
+    "とばり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -95173,6 +97224,17 @@
   "readings": [
    "なみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "へい",
+    "ほう"
+   ],
+   "kun": [
+    "な(み)",
+    "なみ",
+    "なら(べる)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -95313,6 +97375,14 @@
   "readings": [
    "ほり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "くつ"
+   ],
+   "kun": [
+    "ほり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -95402,6 +97472,14 @@
   "readings": [
    "さつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さつ"
+   ],
+   "kun": [
+    "ふだ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -95544,6 +97622,17 @@
   "readings": [
    "かご"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ろう",
+    "る"
+   ],
+   "kun": [
+    "かご",
+    "こ(める)",
+    "こも(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -95628,6 +97717,15 @@
   "readings": [
    "ひも"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ちゅう",
+    "じゅう"
+   ],
+   "kun": [
+    "ひも"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -96374,6 +98472,14 @@
   "readings": [
    "つみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ざい"
+   ],
+   "kun": [
+    "つみ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -97669,6 +99775,14 @@
   "readings": [
    "す"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そう"
+   ],
+   "kun": [
+    "す"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -98209,6 +100323,16 @@
   "readings": [
    "こな"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ふん"
+   ],
+   "kun": [
+    "でしめーとる",
+    "こ",
+    "こな"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -98603,6 +100727,12 @@
   "readings": [
    "い"
   ],
+  "kanjiReadings": {
+   "on": [
+    "い"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -98996,6 +101126,12 @@
   "readings": [
    "だい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "だい"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -99065,6 +101201,14 @@
   "readings": [
    "みつ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "みつ"
+   ],
+   "kun": [
+    "ひそ(か)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -99298,6 +101442,17 @@
   "readings": [
    "おき"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ちゅう"
+   ],
+   "kun": [
+    "おき",
+    "おきつ",
+    "ちゅう(する)",
+    "わく"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -99773,6 +101928,14 @@
   "readings": [
    "きし"
   ],
+  "kanjiReadings": {
+   "on": [
+    "がん"
+   ],
+   "kun": [
+    "きし"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -99849,6 +102012,19 @@
   "readings": [
    "なん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "なん"
+   ],
+   "kun": [
+    "かた(い)",
+    "がた(い)",
+    "むずか(しい)",
+    "むづか(しい)",
+    "むつか(しい)",
+    "にく(い)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "synonyms": [
@@ -99994,6 +102170,12 @@
   "readings": [
    "がい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "がい"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun"
   }
@@ -100546,6 +102728,15 @@
   "readings": [
    "さい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さい"
+   ],
+   "kun": [
+    "きわ",
+    "ぎわ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -102063,6 +104254,12 @@
   "readings": [
    "けい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けい"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -102306,6 +104503,12 @@
   "readings": [
    "りょう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "りょう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -102375,6 +104578,15 @@
   "readings": [
    "とう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "とう"
+   ],
+   "kun": [
+    "むね",
+    "むな"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -103036,6 +105248,14 @@
   "readings": [
    "め"
   ],
+  "kanjiReadings": {
+   "on": [
+    "が"
+   ],
+   "kun": [
+    "め"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -103557,6 +105777,16 @@
   "readings": [
    "ちゅう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ちゅう"
+   ],
+   "kun": [
+    "そそ(ぐ)",
+    "さ(す)",
+    "つ(ぐ)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -103688,6 +105918,14 @@
   "readings": [
    "びん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "びん"
+   ],
+   "kun": [
+    "かめ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -103761,6 +105999,15 @@
   "readings": [
    "つゆ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ろ",
+    "ろう"
+   ],
+   "kun": [
+    "つゆ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -104065,6 +106312,12 @@
   "readings": [
    "まく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "まく"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -104212,6 +106465,14 @@
   "readings": [
    "かげ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "いん"
+   ],
+   "kun": [
+    "かげ"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -104284,6 +106545,15 @@
   "readings": [
    "りく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "りく",
+    "ろく"
+   ],
+   "kun": [
+    "おか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -104633,6 +106903,15 @@
   "readings": [
    "はん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "はん",
+    "ばん"
+   ],
+   "kun": [
+    "わか(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -104990,6 +107269,14 @@
   "readings": [
    "けん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "けん"
+   ],
+   "kun": [
+    "くだん"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -106531,6 +108818,14 @@
   "readings": [
    "はい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かい"
+   ],
+   "kun": [
+    "はい"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -107199,6 +109494,14 @@
   "readings": [
    "ふで"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ひつ"
+   ],
+   "kun": [
+    "ふで"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -108040,6 +110343,12 @@
   "readings": [
    "おん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "おん"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -108231,6 +110540,17 @@
   "readings": [
    "から"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かく",
+    "こく",
+    "ばい"
+   ],
+   "kun": [
+    "から",
+    "がら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -108296,6 +110616,15 @@
   "readings": [
    "こと"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きん",
+    "ごん"
+   ],
+   "kun": [
+    "こと"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -108798,6 +111127,16 @@
   "readings": [
    "ぜん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぜん"
+   ],
+   "kun": [
+    "よ(い)",
+    "い(い)",
+    "よし(とする)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -109686,6 +112025,15 @@
   "readings": [
    "ね"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ち"
+   ],
+   "kun": [
+    "ね",
+    "あたい"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -110452,6 +112800,13 @@
   "readings": [
    "しょく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しょく",
+    "そく"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -111311,6 +113666,17 @@
   "readings": [
    "ゆう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ゆう",
+    "う"
+   ],
+   "kun": [
+    "やさ(しい)",
+    "すぐ(れる)",
+    "まさ(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -111904,6 +114270,14 @@
   "readings": [
    "あわ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ほう"
+   ],
+   "kun": [
+    "あわ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -112111,6 +114485,15 @@
   "readings": [
    "くさり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さ"
+   ],
+   "kun": [
+    "くさり",
+    "とざ(す)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -112184,6 +114567,16 @@
   "readings": [
    "きり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "む",
+    "ぼう",
+    "ぶ"
+   ],
+   "kun": [
+    "きり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -112935,6 +115328,14 @@
   "readings": [
    "わん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "わん"
+   ],
+   "kun": [
+    "いりえ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -114012,6 +116413,14 @@
   "readings": [
    "す"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さく"
+   ],
+   "kun": [
+    "す"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -114498,6 +116907,14 @@
   "readings": [
    "さ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さ"
+   ],
+   "kun": [
+    "さ(す)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -115558,6 +117975,12 @@
   "readings": [
    "たく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "たく"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -116057,6 +118480,12 @@
   "readings": [
    "はい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "はい"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -116198,6 +118627,14 @@
   "readings": [
    "かい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ばい"
+   ],
+   "kun": [
+    "かい"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -116331,6 +118768,14 @@
   "readings": [
    "かわ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かく"
+   ],
+   "kun": [
+    "かわ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -116818,6 +119263,14 @@
   "readings": [
    "そで"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゅう"
+   ],
+   "kun": [
+    "そで"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -117450,6 +119903,17 @@
   "readings": [
    "じゅう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じゅう",
+    "ぢゅう",
+    "ちゅう"
+   ],
+   "kun": [
+    "す(む)",
+    "ず(まい)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -117786,6 +120250,14 @@
   "readings": [
    "かわ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "か"
+   ],
+   "kun": [
+    "かわ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -117934,6 +120406,15 @@
   "readings": [
    "ぞう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しょう",
+    "ぞう"
+   ],
+   "kun": [
+    "かたど(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -118478,6 +120959,19 @@
   "readings": [
    "とも"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きょう",
+    "く",
+    "くう",
+    "ぐ"
+   ],
+   "kun": [
+    "そな(える)",
+    "とも",
+    "ども"
+   ]
+  },
   "exam": {
    "pos": "suru-noun"
   }
@@ -121317,6 +123811,15 @@
   "aliases": [
    "v-頬-ほお"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きょう"
+   ],
+   "kun": [
+    "ほお",
+    "ほほ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -121773,6 +124276,12 @@
   "readings": [
    "かん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かん"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -122383,6 +124892,14 @@
   "readings": [
    "か"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぶん"
+   ],
+   "kun": [
+    "か"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -123001,6 +125518,13 @@
   "readings": [
    "だん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "だん",
+    "たん"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -124373,6 +126897,15 @@
   "readings": [
    "また"
   ],
+  "kanjiReadings": {
+   "on": [
+    "こ"
+   ],
+   "kun": [
+    "また",
+    "もも"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -124504,6 +127037,15 @@
   "readings": [
    "うさぎ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "と",
+    "つ"
+   ],
+   "kun": [
+    "うさぎ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -125363,6 +127905,14 @@
   "readings": [
    "ふえ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "てき"
+   ],
+   "kun": [
+    "ふえ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -127305,6 +129855,15 @@
   "readings": [
    "はら"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ふく"
+   ],
+   "kun": [
+    "はら",
+    "なか"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -128213,6 +130772,18 @@
   "readings": [
    "せき"
   ],
+  "kanjiReadings": {
+   "on": [
+    "かい",
+    "がい"
+   ],
+   "kun": [
+    "せ(く)",
+    "しわぶ(く)",
+    "せき",
+    "しわぶき"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -128388,6 +130959,15 @@
   "readings": [
    "さかい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "きょう",
+    "けい"
+   ],
+   "kun": [
+    "さかい"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -128566,6 +131146,14 @@
   "readings": [
    "あぶら"
   ],
+  "kanjiReadings": {
+   "on": [
+    "し"
+   ],
+   "kun": [
+    "あぶら"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -128774,6 +131362,18 @@
   "readings": [
    "さく"
   ],
+  "kanjiReadings": {
+   "on": [
+    "さく",
+    "さん"
+   ],
+   "kun": [
+    "しがら(む)",
+    "しがらみ",
+    "とりで",
+    "やらい"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -128998,6 +131598,14 @@
   "readings": [
    "かね"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しょう"
+   ],
+   "kun": [
+    "かね"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -129426,6 +132034,12 @@
   "readings": [
    "く"
   ],
+  "kanjiReadings": {
+   "on": [
+    "く"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -129604,6 +132218,14 @@
   "aliases": [
    "v-綿-わた"
   ],
+  "kanjiReadings": {
+   "on": [
+    "めん"
+   ],
+   "kun": [
+    "わた"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -129664,6 +132286,15 @@
   "readings": [
    "なわ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "じょう"
+   ],
+   "kun": [
+    "なわ",
+    "ただ(す)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -129810,6 +132441,14 @@
   "readings": [
    "すみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぼく"
+   ],
+   "kun": [
+    "すみ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -131854,6 +134493,12 @@
   "readings": [
    "そう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -131985,6 +134630,13 @@
   "readings": [
    "せい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "せい",
+    "しょう"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -132537,6 +135189,14 @@
   "readings": [
    "いき"
   ],
+  "kanjiReadings": {
+   "on": [
+    "すい"
+   ],
+   "kun": [
+    "いき"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -133779,6 +136439,13 @@
   "readings": [
    "へい"
   ],
+  "kanjiReadings": {
+   "on": [
+    "へい",
+    "べい"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -133863,6 +136530,16 @@
   "readings": [
    "いね"
   ],
+  "kanjiReadings": {
+   "on": [
+    "とう",
+    "て"
+   ],
+   "kun": [
+    "いね",
+    "いな"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -135422,6 +138099,14 @@
   "readings": [
    "ひ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ひ"
+   ],
+   "kun": [
+    "いしぶみ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -135496,6 +138181,15 @@
   "readings": [
    "しゅう"
   ],
+  "kanjiReadings": {
+   "on": [
+    "しゅう",
+    "しゅ"
+   ],
+   "kun": [
+    "おお(い)"
+   ]
+  },
   "exam": {
    "pos": "noun"
   }
@@ -136627,6 +139321,15 @@
   "readings": [
    "ほこり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "あい"
+   ],
+   "kun": [
+    "ほこり",
+    "ちり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -136751,6 +139454,14 @@
   "readings": [
    "うず"
   ],
+  "kanjiReadings": {
+   "on": [
+    "か"
+   ],
+   "kun": [
+    "うず"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -136906,6 +139617,14 @@
   "readings": [
    "あら"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そ"
+   ],
+   "kun": [
+    "あら"
+   ]
+  },
   "exam": {
    "pos": "adverb"
   }
@@ -137202,6 +139921,16 @@
   "readings": [
    "ごみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ちん",
+    "じん"
+   ],
+   "kun": [
+    "ちり",
+    "ごみ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -138243,6 +140972,15 @@
   "readings": [
    "いや"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ひ"
+   ],
+   "kun": [
+    "いな",
+    "いや"
+   ]
+  },
   "exam": {
    "pos": "conjunction",
    "at": [
@@ -138908,6 +141646,18 @@
   "readings": [
    "ある"
   ],
+  "kanjiReadings": {
+   "on": [
+    "わく",
+    "こく",
+    "いき"
+   ],
+   "kun": [
+    "あ(る)",
+    "あるい",
+    "あるいは"
+   ]
+  },
   "exam": {
    "pos": "other",
    "at": [
@@ -139103,6 +141853,16 @@
   "readings": [
    "ぜん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぜん",
+    "せん"
+   ],
+   "kun": [
+    "しずか",
+    "ゆず(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -139399,6 +142159,16 @@
   "readings": [
    "ねずみ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そ",
+    "しょ"
+   ],
+   "kun": [
+    "ねずみ",
+    "ねず"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -140053,6 +142823,17 @@
   "readings": [
    "ぜん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぜん",
+    "せん"
+   ],
+   "kun": [
+    "かしわ",
+    "すす(める)",
+    "そな(える)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -140206,6 +142987,14 @@
   "readings": [
    "しも"
   ],
+  "kanjiReadings": {
+   "on": [
+    "そう"
+   ],
+   "kun": [
+    "しも"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -142364,6 +145153,14 @@
   "readings": [
    "ことわざ"
   ],
+  "kanjiReadings": {
+   "on": [
+    "げん"
+   ],
+   "kun": [
+    "ことわざ"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -142853,6 +145650,17 @@
   "readings": [
    "くん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "くん",
+    "きん"
+   ],
+   "kun": [
+    "おし(える)",
+    "よ(む)",
+    "くん(ずる)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -143532,6 +146340,12 @@
   "readings": [
    "ご"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ご"
+   ],
+   "kun": []
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -144034,6 +146848,14 @@
   "readings": [
    "つり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ちょう"
+   ],
+   "kun": [
+    "つ(る)"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -146136,6 +148958,14 @@
   "readings": [
    "わん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "わん"
+   ],
+   "kun": [
+    "はち"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -148231,6 +151061,14 @@
   "readings": [
    "たま"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ぐう"
+   ],
+   "kun": [
+    "たま"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -149215,6 +152053,15 @@
   "readings": [
    "ほり"
   ],
+  "kanjiReadings": {
+   "on": [
+    "ごう",
+    "こう"
+   ],
+   "kun": [
+    "ほり"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
@@ -149271,6 +152118,14 @@
   "readings": [
    "わん"
   ],
+  "kanjiReadings": {
+   "on": [
+    "わん"
+   ],
+   "kun": [
+    "こばち"
+   ]
+  },
   "exam": {
    "pos": "noun",
    "at": [
