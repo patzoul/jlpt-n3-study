@@ -51,12 +51,12 @@ the Leeds Internet Corpus and ParaCrawl; its README lists them all.
 
 ## Example sentences
 
-Roughly 1,850 of the example sentences come from **[Tatoeba](https://tatoeba.org/)**,
+Roughly 1,270 of the example sentences come from **[Tatoeba](https://tatoeba.org/)**,
 released under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).
 They reached this project via the frequency-tiered Anki deck described in the
 README, and were filtered to N3 level by `content/build_content.py`.
 
-The remaining ~800 sentences, and all 150 grammar explanations, were written for
+The remaining ~1,150 sentences, and all 150 grammar explanations, were written for
 this project and are covered by the repository's MIT licence.
 
 ## A note on the seed deck
