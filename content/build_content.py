@@ -512,6 +512,7 @@ def build_vocab(vocab_rows, kanji_levels, wordmeta, examples, readable, index, a
             'zipf': frequency[word],
             'difficulty': difficulty(word, reading, kanji_all),
             'alsoRead': fix.get('also_read', []),
+            'alsoAWord': fix.get('also_a_word'),
         })
 
     unused = [key for key in corrections if not key.startswith('_') and key not in applied]
@@ -553,6 +554,23 @@ def build_vocab(vocab_rows, kanji_levels, wordmeta, examples, readable, index, a
             'examples': [example] if example else [],
             'alsoRead': entry['alsoRead'],
         })
+        # Another reading that is a word of its own (空: から, そら). It follows
+        # the listed word, so merging keeps that card's id.
+        other = entry['alsoAWord']
+        if other:
+            reading, meanings = other['reading'], split_meanings(other['meaning'])
+            example = pick_example(
+                entry['word'], examples, readable, index, authored, reading
+            )
+            items.append({
+                **items[-1],
+                'id': f"v-{entry['word']}-{reading}",
+                'reading': reading,
+                'meanings': meanings,
+                'primaryMeaning': meanings[0],
+                'examples': [example] if example else [],
+                'alsoRead': [],
+            })
     return merge_homographs(items)
 
 

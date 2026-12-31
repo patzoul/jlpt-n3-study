@@ -182,7 +182,9 @@
   "characters": "日",
   "reading": "にち",
   "meanings": [
-   "day"
+   "day",
+   "sun",
+   "sunshine"
   ],
   "primaryMeaning": "day",
   "componentKanji": [],
@@ -192,51 +194,100 @@
   "difficulty": 2,
   "examples": [
    {
-    "ja": "手形は来月１日が支払日になっている。",
-    "en": "The bill is due on the 1st of next month.",
-    "source": "tatoeba",
+    "ja": "試験は三月十五日です。",
+    "reading": "しけんはさんがつじゅうごにちです。",
+    "en": "The exam is on March 15.",
+    "source": "authored",
     "furigana": [
      [
-      "手形",
-      "てがた"
+      "試験",
+      "しけん"
      ],
      [
       "は",
       null
      ],
      [
-      "来月",
-      "らいげつ"
+      "三月",
+      "さんがつ"
      ],
      [
-      "１",
-      null
+      "十",
+      "じゅう"
+     ],
+     [
+      "五",
+      "ご"
      ],
      [
       "日",
       "にち"
      ],
      [
-      "が",
+      "です。",
+      null
+     ]
+    ]
+   },
+   {
+    "ja": "その日は朝から雨だった。",
+    "reading": "そのひはあさからあめだった。",
+    "en": "It had been raining since morning that day.",
+    "source": "authored",
+    "furigana": [
+     [
+      "その",
       null
      ],
      [
-      "支払",
-      "しはらい"
-     ],
-     [
       "日",
-      "び"
+      "ひ"
      ],
      [
-      "になっている。",
+      "は",
+      null
+     ],
+     [
+      "朝",
+      "あさ"
+     ],
+     [
+      "から",
+      null
+     ],
+     [
+      "雨",
+      "あめ"
+     ],
+     [
+      "だった。",
       null
      ]
     ]
    }
   ],
   "readings": [
-   "にち"
+   "にち",
+   "ひ"
+  ],
+  "senses": [
+   {
+    "reading": "にち",
+    "meanings": [
+     "day"
+    ]
+   },
+   {
+    "reading": "ひ",
+    "meanings": [
+     "day",
+     "sun",
+     "sunshine"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-日-ひ"
   ],
   "kanjiReadings": {
    "on": [
@@ -253,12 +304,7 @@
    "pos": "noun",
    "at": [
     0,
-    6
-   ],
-   "spelling": [
-    "百",
-    "早",
-    "母"
+    7
    ]
   }
  },
@@ -402,10 +448,72 @@
       null
      ]
     ]
+   },
+   {
+    "ja": "箱の中に古い写真がある。",
+    "reading": "はこのなかにふるいしゃしんがある。",
+    "en": "There are old photos in the box.",
+    "source": "authored",
+    "furigana": [
+     [
+      "箱",
+      "はこ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "中",
+      "なか"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "古",
+      "ふる"
+     ],
+     [
+      "い",
+      null
+     ],
+     [
+      "写真",
+      "しゃしん"
+     ],
+     [
+      "がある。",
+      null
+     ]
+    ]
    }
   ],
   "readings": [
-   "ちゅう"
+   "ちゅう",
+   "なか"
+  ],
+  "senses": [
+   {
+    "reading": "ちゅう",
+    "meanings": [
+     "inside",
+     "middle",
+     "among"
+    ]
+   },
+   {
+    "reading": "なか",
+    "meanings": [
+     "inside",
+     "middle",
+     "among"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-中-なか"
   ],
   "kanjiReadings": {
    "on": [
@@ -432,7 +540,9 @@
   "characters": "方",
   "reading": "ほう",
   "meanings": [
-   "side"
+   "side",
+   "person (polite)",
+   "way of doing"
   ],
   "primaryMeaning": "side",
   "componentKanji": [],
@@ -479,10 +589,49 @@
       null
      ]
     ]
+   },
+   {
+    "ja": "あの方はどなたですか。",
+    "reading": "あのかたはどなたですか。",
+    "en": "Who is that person?",
+    "source": "authored",
+    "furigana": [
+     [
+      "あの",
+      null
+     ],
+     [
+      "方",
+      "かた"
+     ],
+     [
+      "はどなたですか。",
+      null
+     ]
+    ]
    }
   ],
   "readings": [
-   "ほう"
+   "ほう",
+   "かた"
+  ],
+  "senses": [
+   {
+    "reading": "ほう",
+    "meanings": [
+     "side"
+    ]
+   },
+   {
+    "reading": "かた",
+    "meanings": [
+     "person (polite)",
+     "way of doing"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-方-かた"
   ],
   "kanjiReadings": {
    "on": [
@@ -783,7 +932,10 @@
   "reading": "ご",
   "meanings": [
    "afterwards",
-   "since then"
+   "since then",
+   "after",
+   "later",
+   "the rest"
   ],
   "primaryMeaning": "afterwards",
   "componentKanji": [],
@@ -829,6 +981,46 @@
     ]
    },
    {
+    "ja": "仕事の後で友達と会う。",
+    "reading": "しごとのあとでともだちとあう。",
+    "en": "I'm meeting a friend after work.",
+    "source": "authored",
+    "furigana": [
+     [
+      "仕事",
+      "しごと"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "後",
+      "あと"
+     ],
+     [
+      "で",
+      null
+     ],
+     [
+      "友達",
+      "ともだち"
+     ],
+     [
+      "と",
+      null
+     ],
+     [
+      "会",
+      "あ"
+     ],
+     [
+      "う。",
+      null
+     ]
+    ]
+   },
+   {
     "ja": "明日は晴れ、後曇りでしょう。",
     "reading": "あしたははれ、のちくもりでしょう。",
     "en": "Tomorrow will be sunny, later cloudy.",
@@ -867,6 +1059,7 @@
   ],
   "readings": [
    "ご",
+   "あと",
    "のち"
   ],
   "senses": [
@@ -878,6 +1071,14 @@
     ]
    },
    {
+    "reading": "あと",
+    "meanings": [
+     "after",
+     "later",
+     "the rest"
+    ]
+   },
+   {
     "reading": "のち",
     "meanings": [
      "afterwards",
@@ -886,6 +1087,7 @@
    }
   ],
   "aliases": [
+   "v-後-あと",
    "v-後-のち"
   ],
   "kanjiReadings": {
@@ -905,7 +1107,7 @@
    "pos": "noun",
    "at": [
     1,
-    6
+    3
    ]
   }
  },
@@ -1008,6 +1210,9 @@
    "first volume",
    "superior quality",
    "governmental",
+   "above",
+   "on top of",
+   "up",
    "upper",
    "outer",
    "surface",
@@ -1074,6 +1279,38 @@
      ],
      [
       "かれている。",
+      null
+     ]
+    ]
+   },
+   {
+    "ja": "机の上に本がある。",
+    "reading": "つくえのうえにほんがある。",
+    "en": "There is a book on the desk.",
+    "source": "authored",
+    "furigana": [
+     [
+      "机",
+      "つくえ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "上",
+      "うえ"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "本",
+      "ほん"
+     ],
+     [
+      "がある。",
       null
      ]
     ]
@@ -1161,6 +1398,7 @@
   ],
   "readings": [
    "じょう",
+   "うえ",
    "うわ",
    "かみ"
   ],
@@ -1171,6 +1409,14 @@
      "first volume",
      "superior quality",
      "governmental"
+    ]
+   },
+   {
+    "reading": "うえ",
+    "meanings": [
+     "above",
+     "on top of",
+     "up"
     ]
    },
    {
@@ -1191,6 +1437,7 @@
    }
   ],
   "aliases": [
+   "v-上-うえ",
    "v-上-うわ",
    "v-上-かみ"
   ],
@@ -1212,7 +1459,7 @@
   "exam": {
    "pos": "noun",
    "at": [
-    2,
+    1,
     2
    ]
   }
@@ -1791,7 +2038,10 @@
   "meanings": [
    "space",
    "room",
-   "pause"
+   "pause",
+   "space between",
+   "interval",
+   "during"
   ],
   "primaryMeaning": "space",
   "componentKanji": [],
@@ -1801,28 +2051,33 @@
   "difficulty": 8,
   "examples": [
    {
-    "ja": "この習慣は日本人の間にすっかり定着した。",
-    "en": "This custom has become firmly established among the Japanese.",
-    "source": "tatoeba",
+    "ja": "次の電車まで少し間がある。",
+    "reading": "つぎのでんしゃまですこしまがある。",
+    "en": "There is a little time before the next train.",
+    "source": "authored",
     "furigana": [
      [
-      "この",
-      null
-     ],
-     [
-      "習慣",
-      "しゅうかん"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "日本人",
-      "にっぽんじん"
+      "次",
+      "つぎ"
      ],
      [
       "の",
+      null
+     ],
+     [
+      "電車",
+      "でんしゃ"
+     ],
+     [
+      "まで",
+      null
+     ],
+     [
+      "少",
+      "すこ"
+     ],
+     [
+      "し",
       null
      ],
      [
@@ -1830,22 +2085,76 @@
       "ま"
      ],
      [
-      "にすっかり",
+      "がある。",
+      null
+     ]
+    ]
+   },
+   {
+    "ja": "駅と学校の間に公園がある。",
+    "reading": "えきとがっこうのあいだにこうえんがある。",
+    "en": "There is a park between the station and the school.",
+    "source": "authored",
+    "furigana": [
+     [
+      "駅",
+      "えき"
+     ],
+     [
+      "と",
       null
      ],
      [
-      "定着",
-      "ていちゃく"
+      "学校",
+      "がっこう"
      ],
      [
-      "した。",
+      "の",
+      null
+     ],
+     [
+      "間",
+      "あいだ"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "公園",
+      "こうえん"
+     ],
+     [
+      "がある。",
       null
      ]
     ]
    }
   ],
   "readings": [
-   "ま"
+   "ま",
+   "あいだ"
+  ],
+  "senses": [
+   {
+    "reading": "ま",
+    "meanings": [
+     "space",
+     "room",
+     "pause"
+    ]
+   },
+   {
+    "reading": "あいだ",
+    "meanings": [
+     "space between",
+     "interval",
+     "during"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-間-あいだ"
   ],
   "kanjiReadings": {
    "on": [
@@ -1862,12 +2171,7 @@
    "pos": "noun",
    "at": [
     0,
-    9
-   ],
-   "spelling": [
-    "時",
-    "開",
-    "問"
+    8
    ],
    "synonyms": [
     "間隔"
@@ -4121,6 +4425,9 @@
    "lower part",
    "downstream",
    "the bottom",
+   "under",
+   "below",
+   "beneath",
    "low grade",
    "inferior",
    "last volume (of a set)"
@@ -4176,6 +4483,26 @@
      ],
      [
       "がある。",
+      null
+     ]
+    ]
+   },
+   {
+    "ja": "いすの下にかばんがある。",
+    "reading": "いすのしたにかばんがある。",
+    "en": "There is a bag under the chair.",
+    "source": "authored",
+    "furigana": [
+     [
+      "いすの",
+      null
+     ],
+     [
+      "下",
+      "した"
+     ],
+     [
+      "にかばんがある。",
       null
      ]
     ]
@@ -4239,6 +4566,7 @@
   ],
   "readings": [
    "しも",
+   "した",
    "げ"
   ],
   "senses": [
@@ -4251,6 +4579,14 @@
     ]
    },
    {
+    "reading": "した",
+    "meanings": [
+     "under",
+     "below",
+     "beneath"
+    ]
+   },
+   {
     "reading": "げ",
     "meanings": [
      "low grade",
@@ -4260,6 +4596,7 @@
    }
   ],
   "aliases": [
+   "v-下-した",
    "v-下-げ"
   ],
   "kanjiReadings": {
@@ -4889,10 +5226,62 @@
       null
      ]
     ]
+   },
+   {
+    "ja": "夜は早く寝るようにしている。",
+    "reading": "よるははやくねるようにしている。",
+    "en": "I try to go to bed early at night.",
+    "source": "authored",
+    "furigana": [
+     [
+      "夜",
+      "よる"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "早",
+      "はや"
+     ],
+     [
+      "く",
+      null
+     ],
+     [
+      "寝",
+      "ね"
+     ],
+     [
+      "るようにしている。",
+      null
+     ]
+    ]
    }
   ],
   "readings": [
-   "よ"
+   "よ",
+   "よる"
+  ],
+  "senses": [
+   {
+    "reading": "よ",
+    "meanings": [
+     "evening",
+     "night"
+    ]
+   },
+   {
+    "reading": "よる",
+    "meanings": [
+     "night",
+     "evening"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-夜-よる"
   ],
   "kanjiReadings": {
    "on": [
@@ -4908,11 +5297,6 @@
    "at": [
     0,
     0
-   ],
-   "spelling": [
-    "似",
-    "国",
-    "政"
    ]
   }
  },
@@ -5357,7 +5741,8 @@
   "reading": "おん",
   "meanings": [
    "sound",
-   "note"
+   "note",
+   "noise"
   ],
   "primaryMeaning": "sound",
   "componentKanji": [],
@@ -5411,6 +5796,42 @@
     ]
    },
    {
+    "ja": "となりの部屋から変な音がする。",
+    "reading": "となりのへやからへんなおとがする。",
+    "en": "There is a strange noise coming from the next room.",
+    "source": "authored",
+    "furigana": [
+     [
+      "となりの",
+      null
+     ],
+     [
+      "部屋",
+      "へや"
+     ],
+     [
+      "から",
+      null
+     ],
+     [
+      "変",
+      "へん"
+     ],
+     [
+      "な",
+      null
+     ],
+     [
+      "音",
+      "おと"
+     ],
+     [
+      "がする。",
+      null
+     ]
+    ]
+   },
+   {
     "ja": "虫の音が聞こえる。",
     "reading": "むしのねがきこえる。",
     "en": "I can hear the insects singing.",
@@ -5445,6 +5866,7 @@
   ],
   "readings": [
    "おん",
+   "おと",
    "ね"
   ],
   "senses": [
@@ -5456,6 +5878,13 @@
     ]
    },
    {
+    "reading": "おと",
+    "meanings": [
+     "sound",
+     "noise"
+    ]
+   },
+   {
     "reading": "ね",
     "meanings": [
      "sound",
@@ -5464,6 +5893,7 @@
    }
   ],
   "aliases": [
+   "v-音-おと",
    "v-音-ね"
   ],
   "kanjiReadings": {
@@ -13497,7 +13927,9 @@
   "characters": "訳",
   "reading": "やく",
   "meanings": [
-   "translation"
+   "translation",
+   "reason",
+   "explanation"
   ],
   "primaryMeaning": "translation",
   "componentKanji": [],
@@ -13507,24 +13939,29 @@
   "difficulty": 32,
   "examples": [
    {
-    "ja": "主体・客体さえ訳せればあとはそこまで難しくないです。",
-    "en": "If you can translate the subject and object then after that it isn't so difficult.",
-    "source": "tatoeba",
+    "ja": "この文の英語の訳を書きなさい。",
+    "reading": "このぶんのえいごのやくをかきなさい。",
+    "en": "Write the English translation of this sentence.",
+    "source": "authored",
     "furigana": [
      [
-      "主体",
-      "しゅたい"
-     ],
-     [
-      "・",
+      "この",
       null
      ],
      [
-      "客体",
-      "かくたい"
+      "文",
+      "ぶん"
      ],
      [
-      "さえ",
+      "の",
+      null
+     ],
+     [
+      "英語",
+      "えいご"
+     ],
+     [
+      "の",
       null
      ],
      [
@@ -13532,22 +13969,73 @@
       "やく"
      ],
      [
-      "せればあとはそこまで",
+      "を",
       null
      ],
      [
-      "難",
-      "むずか"
+      "書",
+      "か"
      ],
      [
-      "しくないです。",
+      "きなさい。",
+      null
+     ]
+    ]
+   },
+   {
+    "ja": "遅れた訳を話してください。",
+    "reading": "おくれたわけをはなしてください。",
+    "en": "Please tell me the reason you were late.",
+    "source": "authored",
+    "furigana": [
+     [
+      "遅",
+      "おく"
+     ],
+     [
+      "れた",
+      null
+     ],
+     [
+      "訳",
+      "わけ"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "話",
+      "はな"
+     ],
+     [
+      "してください。",
       null
      ]
     ]
    }
   ],
   "readings": [
-   "やく"
+   "やく",
+   "わけ"
+  ],
+  "senses": [
+   {
+    "reading": "やく",
+    "meanings": [
+     "translation"
+    ]
+   },
+   {
+    "reading": "わけ",
+    "meanings": [
+     "reason",
+     "explanation"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-訳-わけ"
   ],
   "kanjiReadings": {
    "on": [
@@ -13558,7 +14046,11 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    0,
+    7
+   ]
   }
  },
  {
@@ -15290,7 +15782,8 @@
   "characters": "空",
   "reading": "から",
   "meanings": [
-   "empty"
+   "empty",
+   "sky"
   ],
   "primaryMeaning": "empty",
   "componentKanji": [],
@@ -15326,10 +15819,60 @@
       null
      ]
     ]
+   },
+   {
+    "ja": "今日は空が青い。",
+    "reading": "きょうはそらがあおい。",
+    "en": "The sky is blue today.",
+    "source": "authored",
+    "furigana": [
+     [
+      "今日",
+      "きょう"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "空",
+      "そら"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "青",
+      "あお"
+     ],
+     [
+      "い。",
+      null
+     ]
+    ]
    }
   ],
   "readings": [
-   "から"
+   "から",
+   "そら"
+  ],
+  "senses": [
+   {
+    "reading": "から",
+    "meanings": [
+     "empty"
+    ]
+   },
+   {
+    "reading": "そら",
+    "meanings": [
+     "sky"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-空-そら"
   ],
   "kanjiReadings": {
    "on": [
@@ -15348,11 +15891,6 @@
    "at": [
     0,
     4
-   ],
-   "spelling": [
-    "定",
-    "家",
-    "安"
    ]
   }
  },
@@ -15527,36 +16065,29 @@
   "difficulty": 2,
   "examples": [
    {
-    "ja": "現物がこっちから行っちゃえば、雪花ちゃんも四の五の言わないって。",
-    "en": "I'm saying that if the real thing comes to her, Sekka won't have anything to grumble about.",
-    "source": "tatoeba",
+    "ja": "この問題の答えは四です。",
+    "reading": "このもんだいのこたえはよんです。",
+    "en": "The answer to this question is four.",
+    "source": "authored",
     "furigana": [
      [
-      "現物",
-      "げんぶつ"
-     ],
-     [
-      "がこっちから",
+      "この",
       null
      ],
      [
-      "行",
-      "い"
+      "問題",
+      "もんだい"
      ],
      [
-      "っちゃえば、",
+      "の",
       null
      ],
      [
-      "雪",
-      "ゆき"
+      "答",
+      "こた"
      ],
      [
-      "花",
-      "はな"
-     ],
-     [
-      "ちゃんも",
+      "えは",
       null
      ],
      [
@@ -15564,30 +16095,80 @@
       "よん"
      ],
      [
-      "の",
+      "です。",
+      null
+     ]
+    ]
+   },
+   {
+    "ja": "一、二、三、四と数えた。",
+    "reading": "いち、に、さん、しとかぞえた。",
+    "en": "I counted one, two, three, four.",
+    "source": "authored",
+    "furigana": [
+     [
+      "一",
+      "いち"
+     ],
+     [
+      "、",
       null
      ],
      [
-      "五",
-      "ご"
+      "二",
+      "に"
      ],
      [
-      "の",
+      "、",
       null
      ],
      [
-      "言",
-      "い"
+      "三",
+      "さん"
      ],
      [
-      "わないって。",
+      "、",
+      null
+     ],
+     [
+      "四",
+      "し"
+     ],
+     [
+      "と",
+      null
+     ],
+     [
+      "数",
+      "かぞ"
+     ],
+     [
+      "えた。",
       null
      ]
     ]
    }
   ],
   "readings": [
-   "よん"
+   "よん",
+   "し"
+  ],
+  "senses": [
+   {
+    "reading": "よん",
+    "meanings": [
+     "four"
+    ]
+   },
+   {
+    "reading": "し",
+    "meanings": [
+     "four"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-四-し"
   ],
   "kanjiReadings": {
    "on": [
@@ -15603,12 +16184,7 @@
    "pos": "noun",
    "at": [
     0,
-    21
-   ],
-   "spelling": [
-    "兄",
-    "国",
-    "事"
+    8
    ]
   }
  },
@@ -27285,7 +27861,10 @@
   "meanings": [
    "table (e.g., Tab 1)",
    "chart",
-   "list"
+   "list",
+   "surface",
+   "front",
+   "outside"
   ],
   "primaryMeaning": "table (e.g., Tab 1)",
   "componentKanji": [
@@ -27330,10 +27909,72 @@
       null
      ]
     ]
+   },
+   {
+    "ja": "紙の表に名前を書いてください。",
+    "reading": "かみのおもてになまえをかいてください。",
+    "en": "Please write your name on the front of the paper.",
+    "source": "authored",
+    "furigana": [
+     [
+      "紙",
+      "かみ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "表",
+      "おもて"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "名前",
+      "なまえ"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "書",
+      "か"
+     ],
+     [
+      "いてください。",
+      null
+     ]
+    ]
    }
   ],
   "readings": [
-   "ひょう"
+   "ひょう",
+   "おもて"
+  ],
+  "senses": [
+   {
+    "reading": "ひょう",
+    "meanings": [
+     "table (e.g., Tab 1)",
+     "chart",
+     "list"
+    ]
+   },
+   {
+    "reading": "おもて",
+    "meanings": [
+     "surface",
+     "front",
+     "outside"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-表-おもて"
   ],
   "kanjiReadings": {
    "on": [
@@ -27350,11 +27991,6 @@
    "at": [
     0,
     2
-   ],
-   "spelling": [
-    "制",
-    "産",
-    "責"
    ]
   }
  },
@@ -33541,10 +34177,68 @@
       null
      ]
     ]
+   },
+   {
+    "ja": "私は肉より魚が好きだ。",
+    "reading": "わたしはにくよりさかながすきだ。",
+    "en": "I like fish more than meat.",
+    "source": "authored",
+    "furigana": [
+     [
+      "私",
+      "わたし"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "肉",
+      "にく"
+     ],
+     [
+      "より",
+      null
+     ],
+     [
+      "魚",
+      "さかな"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "好",
+      "す"
+     ],
+     [
+      "きだ。",
+      null
+     ]
+    ]
    }
   ],
   "readings": [
-   "うお"
+   "うお",
+   "さかな"
+  ],
+  "senses": [
+   {
+    "reading": "うお",
+    "meanings": [
+     "fish"
+    ]
+   },
+   {
+    "reading": "さかな",
+    "meanings": [
+     "fish"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-魚-さかな"
   ],
   "kanjiReadings": {
    "on": [
@@ -33557,7 +34251,11 @@
    ]
   },
   "exam": {
-   "pos": "noun"
+   "pos": "noun",
+   "at": [
+    1,
+    5
+   ]
   }
  },
  {
@@ -44062,6 +44760,8 @@
   "reading": "すみ",
   "meanings": [
    "corner",
+   "corner (seen from outside)",
+   "street corner",
    "angle"
   ],
   "primaryMeaning": "corner",
@@ -44112,6 +44812,46 @@
     ]
    },
    {
+    "ja": "次の角を右に曲がってください。",
+    "reading": "つぎのかどをみぎにまがってください。",
+    "en": "Please turn right at the next corner.",
+    "source": "authored",
+    "furigana": [
+     [
+      "次",
+      "つぎ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "角",
+      "かど"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "右",
+      "みぎ"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "曲",
+      "ま"
+     ],
+     [
+      "がってください。",
+      null
+     ]
+    ]
+   },
+   {
     "ja": "この角の大きさを測りなさい。",
     "reading": "このかくのおおきさをはかりなさい。",
     "en": "Measure the size of this angle.",
@@ -44150,6 +44890,7 @@
   ],
   "readings": [
    "すみ",
+   "かど",
    "かく"
   ],
   "senses": [
@@ -44160,6 +44901,13 @@
     ]
    },
    {
+    "reading": "かど",
+    "meanings": [
+     "corner (seen from outside)",
+     "street corner"
+    ]
+   },
+   {
     "reading": "かく",
     "meanings": [
      "angle"
@@ -44167,6 +44915,7 @@
    }
   ],
   "aliases": [
+   "v-角-かど",
    "v-角-かく"
   ],
   "kanjiReadings": {
@@ -47698,7 +48447,9 @@
   "reading": "みやこ",
   "meanings": [
    "city",
-   "capital"
+   "capital",
+   "metropolis (as in 東京都)",
+   "metropolitan"
   ],
   "primaryMeaning": "city",
   "componentKanji": [
@@ -47740,10 +48491,70 @@
       null
      ]
     ]
+   },
+   {
+    "ja": "都の図書館で本を借りた。",
+    "reading": "とのとしょかんでほんをかりた。",
+    "en": "I borrowed a book from the metropolitan library.",
+    "source": "authored",
+    "furigana": [
+     [
+      "都",
+      "と"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "図書館",
+      "としょかん"
+     ],
+     [
+      "で",
+      null
+     ],
+     [
+      "本",
+      "ほん"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "借",
+      "か"
+     ],
+     [
+      "りた。",
+      null
+     ]
+    ]
    }
   ],
   "readings": [
-   "みやこ"
+   "みやこ",
+   "と"
+  ],
+  "senses": [
+   {
+    "reading": "みやこ",
+    "meanings": [
+     "city",
+     "capital"
+    ]
+   },
+   {
+    "reading": "と",
+    "meanings": [
+     "metropolis (as in 東京都)",
+     "metropolitan"
+    ]
+   }
+  ],
+  "aliases": [
+   "v-都-と"
   ],
   "kanjiReadings": {
    "on": [
@@ -47759,11 +48570,6 @@
    "at": [
     0,
     5
-   ],
-   "spelling": [
-    "部",
-    "院",
-    "限"
    ]
   }
  },

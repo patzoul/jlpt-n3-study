@@ -1,5 +1,5 @@
 {
- "_about": "Corrections to the upstream N3 word list, applied by build_content.py. Keys are 'expression|reading' exactly as they appear in oajd_n3.csv. Each entry may replace the expression, the reading or the meaning, or add readings with \"also_read\", and says why.",
+ "_about": "Corrections to the upstream N3 word list, applied by build_content.py. Keys are 'expression|reading' exactly as they appear in oajd_n3.csv. Each entry may replace the expression, the reading or the meaning, add readings with \"also_read\", or add a reading that is a word of its own, with its own meaning and sentence, with \"also_a_word\", and says why.",
 
  "身|み": {
   "also_read": ["しん"],
@@ -26,6 +26,7 @@
   "why": "ぶ only occurs as a prefix, as in 無事 or 無沙汰. Nothing or zero is む."
  },
  "下|しも": {
+  "also_a_word": {"reading": "した", "meaning": "under, below, beneath"},
   "meaning": "lower part, downstream, the bottom",
   "why": "The upstream list gives every reading of 下 the same gloss."
  },
@@ -72,5 +73,65 @@
  "節|せつ": {
   "meaning": "occasion, time, section, clause",
   "why": "The listed 'when, if' is a loose rendering of 'on the occasion of'."
+ },
+ "後|ご": {
+  "also_a_word": {"reading": "あと", "meaning": "after, later, the rest"},
+  "why": "後 alone is also read あと. The N3 list leaves that to the N5 or N4 list."
+ },
+ "上|じょう": {
+  "also_a_word": {"reading": "うえ", "meaning": "above, on top of, up"},
+  "why": "上 alone is also read うえ. The N3 list leaves that to the N5 or N4 list."
+ },
+ "方|ほう": {
+  "also_a_word": {"reading": "かた", "meaning": "person (polite), way of doing"},
+  "why": "方 alone is also read かた. The N3 list leaves that to the N5 or N4 list."
+ },
+ "角|すみ": {
+  "also_a_word": {"reading": "かど", "meaning": "corner (seen from outside), street corner"},
+  "why": "角 alone is also read かど. The N3 list leaves that to the N5 or N4 list."
+ },
+ "魚|うお": {
+  "also_a_word": {"reading": "さかな", "meaning": "fish"},
+  "why": "魚 alone is also read さかな. The N3 list leaves that to the N5 or N4 list."
+ },
+ "四|よん": {
+  "also_a_word": {"reading": "し", "meaning": "four"},
+  "why": "四 alone is also read し. The N3 list leaves that to the N5 or N4 list."
+ },
+ "空|から": {
+  "also_a_word": {"reading": "そら", "meaning": "sky"},
+  "why": "空 alone is also read そら. The N3 list leaves that to the N5 or N4 list."
+ },
+ "中|ちゅう": {
+  "also_a_word": {"reading": "なか", "meaning": "inside, middle, among"},
+  "why": "中 alone is also read なか. The N3 list leaves that to the N5 or N4 list."
+ },
+ "夜|よ": {
+  "also_a_word": {"reading": "よる", "meaning": "night, evening"},
+  "why": "夜 alone is also read よる. The N3 list leaves that to the N5 or N4 list."
+ },
+ "表|ひょう": {
+  "also_a_word": {"reading": "おもて", "meaning": "surface, front, outside"},
+  "why": "表 alone is also read おもて. The N3 list leaves that to the N5 or N4 list."
+ },
+ "日|にち": {
+  "also_a_word": {"reading": "ひ", "meaning": "day, sun, sunshine"},
+  "why": "日 alone is also read ひ. The N3 list leaves that to the N5 or N4 list."
+ },
+ "音|おん": {
+  "also_a_word": {"reading": "おと", "meaning": "sound, noise"},
+  "why": "音 alone is also read おと. The N3 list leaves that to the N5 or N4 list."
+ },
+ "都|みやこ": {
+  "also_a_word": {"reading": "と", "meaning": "metropolis (as in 東京都), metropolitan"},
+  "why": "都 alone is also read と. The N3 list leaves that to the N5 or N4 list."
+ },
+ "間|ま": {
+  "also_a_word": {"reading": "あいだ", "meaning": "space between, interval, during"},
+  "why": "間 alone is also read あいだ. The N3 list leaves that to the N5 or N4 list."
+ },
+ "訳|やく": {
+  "also_a_word": {"reading": "わけ", "meaning": "reason, explanation"},
+  "why": "訳 alone is also read わけ. The N3 list leaves that to the N5 or N4 list."
  }
 }
