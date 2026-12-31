@@ -917,6 +917,16 @@ function subjectDetail(subject) {
     parts.push(`<dl class="detail">${senses}
       ${subject.componentKanji.length ? `<div><dt>Kanji</dt><dd class="jp">${escapeHtml(subject.componentKanji.join(' '))}</dd></div>` : ''}
     </dl>`);
+    // For reference only: 魚 as a word is not read ぎょ, so these are not
+    // accepted as answers unless the card lists them itself.
+    const { on = [], kun = [] } = subject.kanjiReadings || {};
+    if (on.length || kun.length) {
+      parts.push(`<p class="detail-head">All readings of the kanji</p>
+      <dl class="detail">
+        ${on.length ? `<div><dt>On'yomi</dt><dd class="jp">${escapeHtml(on.join('、'))}</dd></div>` : ''}
+        ${kun.length ? `<div><dt>Kun'yomi</dt><dd class="jp">${escapeHtml(kun.join('、'))}</dd></div>` : ''}
+      </dl>`);
+    }
   }
 
   if (subject.type === 'grammar') {

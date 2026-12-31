@@ -331,6 +331,49 @@ def normalise_reading(value):
     return ''.join(out).split('.')[0].strip('-').strip()
 
 
+def kanji_readings(data):
+    """A kanji's on'yomi and kun'yomi, without okurigana."""
+    on = dedupe(normalise_reading(r) for r in data.get('readings_on') or [])
+    kun = dedupe(normalise_reading(r) for r in data.get('readings_kun') or [])
+    # Whatever WaniKani teaches must be gradeable, even if KANJIDIC leaves it
+    # out. A kanji with no kun'yomi keeps it with the on'yomi: 察 has さっ only
+    # as a short form of さつ.
+    for reading in data.get('wk_readings_on') or []:
+        reading = normalise_reading(reading)
+        if reading not in on and reading not in kun:
+            on.append(reading)
+    for reading in data.get('wk_readings_kun') or []:
+        reading = normalise_reading(reading)
+        if reading not in on and reading not in kun:
+            (kun if kun else on).append(reading)
+    return on, kun
+
+
+def add_kanji_readings(vocab_items, kanji_all):
+    """Give each single-kanji word every reading of its kanji, for reference.
+
+    夜 is a card read よ, and most such kanji have no kanji card to say it is
+    also や and よる. These are shown with the card, never accepted as answers:
+    魚 on its own is not read ぎょ.
+    """
+    for item in vocab_items:
+        data = kanji_all.get(item['characters'])
+        if not data:
+            continue
+        on, kun = kanji_readings(data)
+        endings = {}
+        for reading in data.get('readings_kun') or []:
+            _, _, ending = reading.strip('-').partition('.')
+            if ending:
+                endings.setdefault(normalise_reading(reading), ending)
+            elif not reading.startswith('-'):
+                endings[normalise_reading(reading)] = ''
+        item['kanjiReadings'] = {
+            'on': on,
+            'kun': [f'{r}({endings[r]})' if endings.get(r) else r for r in kun],
+        }
+
+
 def build_kanji(n3, ordered, levels, vocab_by_kanji, examples, readable,
                 index=None, authored=None):
     items = []
@@ -347,10 +390,7 @@ def build_kanji(n3, ordered, levels, vocab_by_kanji, examples, readable,
             meanings.remove(primary_meaning)
         meanings.insert(0, primary_meaning)
 
-        readings_on = dedupe(normalise_reading(r) for r in data.get('readings_on') or [])
-        readings_kun = dedupe(
-            normalise_reading(r) for r in data.get('readings_kun') or []
-        )
+        readings_on, readings_kun = kanji_readings(data)
         # The "!"-marked reading is the one WaniKani teaches for this kanji.
         raw_wk = (data.get('wk_readings_on') or []) + (data.get('wk_readings_kun') or [])
         wk_all = dedupe(normalise_reading(r) for r in raw_wk)
@@ -358,14 +398,6 @@ def build_kanji(n3, ordered, levels, vocab_by_kanji, examples, readable,
             (normalise_reading(r) for r in raw_wk if is_primary(r)),
             (wk_all or readings_on or readings_kun or [''])[0],
         )
-
-        # Whatever WaniKani teaches must be gradeable, even if KANJIDIC groups
-        # it differently.
-        for reading in wk_all:
-            if reading not in readings_on and reading not in readings_kun:
-                readings_on.append(reading)
-        if primary and primary not in readings_on and primary not in readings_kun:
-            readings_on.insert(0, primary)
 
         words = vocab_by_kanji.get(char, [])[:3]
 
@@ -694,6 +726,7 @@ def main():
     fold_words_into_kanji(kanji_items, words_on_kanji)
     max_level = max(kanji_levels.values())
     grammar_items = build_grammar(grammar, max_level)
+    add_kanji_readings(vocab_items, kanji_all)
     exam.add_vocab_exam_data(vocab_items, kanji_all)
 
     for name, items in (

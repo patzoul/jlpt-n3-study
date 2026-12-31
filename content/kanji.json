@@ -525,13 +525,13 @@
   "readingsOn": [
    "へい",
    "びょう",
-   "ひょう",
-   "たいら"
+   "ひょう"
   ],
   "readingsKun": [
    "たい",
    "だいら",
-   "ひら"
+   "ひら",
+   "たいら"
   ],
   "primaryReading": "ひょう",
   "strokes": 5,
@@ -4806,11 +4806,11 @@
   ],
   "primaryMeaning": "department",
   "readingsOn": [
-   "ぶ",
-   "へ"
+   "ぶ"
   ],
   "readingsKun": [
-   "べ"
+   "べ",
+   "へ"
   ],
   "primaryReading": "へ",
   "strokes": 11,
@@ -6705,11 +6705,11 @@
   ],
   "primaryMeaning": "leaves",
   "readingsOn": [
-   "よう",
-   "ば"
+   "よう"
   ],
   "readingsKun": [
-   "は"
+   "は",
+   "ば"
   ],
   "primaryReading": "よう",
   "strokes": 12,
@@ -10581,11 +10581,11 @@
   "primaryMeaning": "emotion",
   "readingsOn": [
    "じょう",
-   "せい",
-   "なさけ"
+   "せい"
   ],
   "readingsKun": [
-   "なさ"
+   "なさ",
+   "なさけ"
   ],
   "primaryReading": "なさけ",
   "strokes": 11,
@@ -15041,12 +15041,12 @@
   ],
   "primaryMeaning": "fruit",
   "readingsOn": [
-   "か",
-   "くだ"
+   "か"
   ],
   "readingsKun": [
    "は",
-   "はた"
+   "はた",
+   "くだ"
   ],
   "primaryReading": "くだ",
   "strokes": 8,
@@ -24107,11 +24107,11 @@
   ],
   "primaryMeaning": "abdomen",
   "readingsOn": [
-   "ふく",
-   "なか"
+   "ふく"
   ],
   "readingsKun": [
-   "はら"
+   "はら",
+   "なか"
   ],
   "primaryReading": "はら",
   "strokes": 13,
@@ -25499,12 +25499,12 @@
   ],
   "primaryMeaning": "float",
   "readingsOn": [
-   "ふ",
-   "うわ"
+   "ふ"
   ],
   "readingsKun": [
    "う",
-   "む"
+   "む",
+   "うわ"
   ],
   "primaryReading": "ふ",
   "strokes": 10,
@@ -28341,12 +28341,12 @@
   ],
   "primaryMeaning": "escape",
   "readingsOn": [
-   "とう",
-   "の"
+   "とう"
   ],
   "readingsKun": [
    "に",
-   "のが"
+   "のが",
+   "の"
   ],
   "primaryReading": "に",
   "strokes": 9,
