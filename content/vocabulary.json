@@ -4654,12 +4654,25 @@
   "difficulty": 3,
   "examples": [
    {
-    "ja": "それじゃあ元も子もないじゃないか。",
-    "en": "Then that means I lost everything.",
-    "source": "tatoeba",
+    "ja": "読んだ本を元の場所に戻した。",
+    "reading": "よんだほんをもとのばしょにもどした。",
+    "en": "I put the book I had read back in its original place.",
+    "source": "authored",
     "furigana": [
      [
-      "それじゃあ",
+      "読",
+      "よ"
+     ],
+     [
+      "んだ",
+      null
+     ],
+     [
+      "本",
+      "ほん"
+     ],
+     [
+      "を",
       null
      ],
      [
@@ -4667,15 +4680,23 @@
       "もと"
      ],
      [
-      "も",
+      "の",
       null
      ],
      [
-      "子",
-      "こ"
+      "場所",
+      "ばしょ"
      ],
      [
-      "もないじゃないか。",
+      "に",
+      null
+     ],
+     [
+      "戻",
+      "もど"
+     ],
+     [
+      "した。",
       null
      ]
     ]
@@ -16627,44 +16648,13 @@
   "difficulty": 7,
   "examples": [
    {
-    "ja": "そういうの、先入観っていうんだよっ！体験したこと無いのに、決め付けるのはよくないっ！",
-    "en": "That's what they call 'prejudice'! It's wrong to make your mind up on something you've never experienced!",
-    "source": "tatoeba",
+    "ja": "シャツにボタンを付けるのは難しい。",
+    "reading": "シャツにボタンをつけるのはむずかしい。",
+    "en": "It is difficult to sew a button on a shirt.",
+    "source": "authored",
     "furigana": [
      [
-      "そういうの、",
-      null
-     ],
-     [
-      "先入観",
-      "せんにゅうかん"
-     ],
-     [
-      "っていうんだよっ！",
-      null
-     ],
-     [
-      "体験",
-      "たいけん"
-     ],
-     [
-      "したこと",
-      null
-     ],
-     [
-      "無",
-      "な"
-     ],
-     [
-      "いのに、",
-      null
-     ],
-     [
-      "決",
-      "き"
-     ],
-     [
-      "め",
+      "シャツにボタンを",
       null
      ],
      [
@@ -16672,7 +16662,15 @@
       "つ"
      ],
      [
-      "けるのはよくないっ！",
+      "けるのは",
+      null
+     ],
+     [
+      "難",
+      "むずか"
+     ],
+     [
+      "しい。",
       null
      ]
     ]
@@ -16685,7 +16683,7 @@
    "pos": "verb",
    "at": [
     0,
-    31
+    8
    ],
    "spelling": [
     "対ける",
@@ -19300,25 +19298,22 @@
   "difficulty": 12,
   "examples": [
    {
-    "ja": "いまさら嘆いても、それこそ、後の祭だよ。",
-    "en": "You can regret it all you want, but it won't do you any good now.",
-    "source": "tatoeba",
+    "ja": "家族で夏の祭に行った。",
+    "reading": "かぞくでなつのまつりにいった。",
+    "en": "I went to a summer festival with my family.",
+    "source": "authored",
     "furigana": [
      [
-      "いまさら",
+      "家族",
+      "かぞく"
+     ],
+     [
+      "で",
       null
      ],
      [
-      "嘆",
-      "なげ"
-     ],
-     [
-      "いても、それこそ、",
-      null
-     ],
-     [
-      "後",
-      "あと"
+      "夏",
+      "なつ"
      ],
      [
       "の",
@@ -19329,7 +19324,15 @@
       "まつり"
      ],
      [
-      "だよ。",
+      "に",
+      null
+     ],
+     [
+      "行",
+      "い"
+     ],
+     [
+      "った。",
       null
      ]
     ]
@@ -19351,7 +19354,7 @@
    "pos": "noun",
    "at": [
     0,
-    16
+    5
    ],
    "spelling": [
     "発",
@@ -62608,52 +62611,33 @@
   "difficulty": 4,
   "examples": [
    {
-    "ja": "赤貧戸口に至らば、恋は窓より飛び去る。",
-    "en": "When poverty comes in at the door, love flies out the window.",
-    "source": "tatoeba",
+    "ja": "彼は明日この町を去る。",
+    "reading": "かれはあしたこのまちをさる。",
+    "en": "He is leaving this town tomorrow.",
+    "source": "authored",
     "furigana": [
      [
-      "赤貧",
-      "せきひん"
-     ],
-     [
-      "戸口",
-      "とぐち"
-     ],
-     [
-      "に",
-      null
-     ],
-     [
-      "至",
-      "いた"
-     ],
-     [
-      "らば、",
-      null
-     ],
-     [
-      "恋",
-      "こい"
+      "彼",
+      "かれ"
      ],
      [
       "は",
       null
      ],
      [
-      "窓",
-      "まど"
+      "明日",
+      "あした"
      ],
      [
-      "より",
+      "この",
       null
      ],
      [
-      "飛",
-      "と"
+      "町",
+      "まち"
      ],
      [
-      "び",
+      "を",
       null
      ],
      [
@@ -62674,7 +62658,7 @@
    "pos": "verb",
    "at": [
     0,
-    16
+    8
    ],
    "spelling": [
     "社る",
@@ -77544,28 +77528,13 @@
   "difficulty": 16,
   "examples": [
    {
-    "ja": "最悪でも平均点は取れるだろう。",
-    "en": "At worst, I will get an average mark.",
-    "source": "tatoeba",
+    "ja": "このボタンはすぐに取れる。",
+    "reading": "このボタンはすぐにとれる。",
+    "en": "This button comes off easily.",
+    "source": "authored",
     "furigana": [
      [
-      "最悪",
-      "さいあく"
-     ],
-     [
-      "でも",
-      null
-     ],
-     [
-      "平均",
-      "へいきん"
-     ],
-     [
-      "点",
-      "てん"
-     ],
-     [
-      "は",
+      "このボタンはすぐに",
       null
      ],
      [
@@ -77573,7 +77542,7 @@
       "と"
      ],
      [
-      "れるだろう。",
+      "れる。",
       null
      ]
     ]
@@ -77586,7 +77555,7 @@
    "pos": "verb",
    "at": [
     0,
-    8
+    9
    ],
    "spelling": [
     "受れる",
@@ -149499,32 +149468,33 @@
   "difficulty": 0,
   "examples": [
    {
-    "ja": "下手な職人は道具にけちをつける。",
-    "en": "A bad workman blames his tools.",
-    "source": "tatoeba",
+    "ja": "彼はけちで、だれにもお金を貸さない。",
+    "reading": "かれはけちで、だれにもおかねをかさない。",
+    "en": "He is a miser and won't lend money to anyone.",
+    "source": "authored",
     "furigana": [
      [
-      "下手",
-      "へた"
+      "彼",
+      "かれ"
      ],
      [
-      "な",
+      "はけちで、だれにもお",
       null
      ],
      [
-      "職人",
-      "しょくにん"
+      "金",
+      "かね"
      ],
      [
-      "は",
+      "を",
       null
      ],
      [
-      "道具",
-      "どうぐ"
+      "貸",
+      "か"
      ],
      [
-      "にけちをつける。",
+      "さない。",
       null
      ]
     ]
@@ -149537,7 +149507,7 @@
    "pos": "noun",
    "at": [
     0,
-    9
+    2
    ]
   }
  },
