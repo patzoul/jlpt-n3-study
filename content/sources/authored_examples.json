@@ -863,5 +863,11 @@
  "一言": {"ja": "彼は一言も話さなかった。", "reading": "かれはひとこともはなさなかった。", "en": "He didn't say a single word."},
  "記念": {"ja": "卒業の記念に写真をとった。", "reading": "そつぎょうのきねんにしゃしんをとった。", "en": "We took a photo to commemorate our graduation."},
  "芝生": {"ja": "芝生の上で昼ご飯を食べた。", "reading": "しばふのうえでひるごはんをたべた。", "en": "We ate lunch on the lawn."},
- "刺激": {"ja": "この町の生活は刺激が少ない。", "reading": "このまちのせいかつはしげきがすくない。", "en": "Life in this town has little excitement."}
+ "刺激": {"ja": "この町の生活は刺激が少ない。", "reading": "このまちのせいかつはしげきがすくない。", "en": "Life in this town has little excitement."},
+ "元": {"ja": "読んだ本を元の場所に戻した。", "reading": "よんだほんをもとのばしょにもどした。", "en": "I put the book I had read back in its original place."},
+ "付ける": {"ja": "シャツにボタンを付けるのは難しい。", "reading": "シャツにボタンをつけるのはむずかしい。", "en": "It is difficult to sew a button on a shirt."},
+ "祭": {"ja": "家族で夏の祭に行った。", "reading": "かぞくでなつのまつりにいった。", "en": "I went to a summer festival with my family."},
+ "去る": {"ja": "彼は明日この町を去る。", "reading": "かれはあしたこのまちをさる。", "en": "He is leaving this town tomorrow."},
+ "取れる": {"ja": "このボタンはすぐに取れる。", "reading": "このボタンはすぐにとれる。", "en": "This button comes off easily."},
+ "けち": {"ja": "彼はけちで、だれにもお金を貸さない。", "reading": "かれはけちで、だれにもおかねをかさない。", "en": "He is a miser and won't lend money to anyone."}
 }
